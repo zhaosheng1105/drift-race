@@ -2,7 +2,6 @@
 \usepackage[T1]{fontenc}
 \usepackage{graphicx,amsmath,booktabs,url}
 \usepackage[hidelinks]{hyperref}
-\usepackage{balance}
 \title{When Does Drifting Earn a Pass? Grip and Drift in Competitive Autonomous Racing}
 \author{\IEEEauthorblockN{Anonymous workshop manuscript}}
 \begin{document}\maketitle
@@ -82,7 +81,6 @@ In the recovery experiment, a common post-pass state at 2.965 s receives a yaw-r
 The fixed-rival study identifies a role for high sideslip. In the two long-gap starts a drift reference steers the optimizer to a solution that completes whole-body clearance within the sector. Opening the envelope accounts for most of the observed gain over grip-only search. The reactive study identifies a different cost. A planner can recover more distance yet run out of time to establish a stable lead. Friction feedback changes when the attacker waits or commits, and its value changes with the position of the patch.
 
 A drift-labeled planning choice also needs a physical check. In the two successful combined-planner runs against reactive defense, the longest actual drift intervals were 0.00 and 0.09 s, despite clear excursions beyond the grip envelope. Sustained-drift recovery was observed in the dedicated perturbation replay. These distinctions link each conclusion to the opponent, timing of information, actual tire response and scoring horizon. Additional geometries and opponent policies would establish how these passing windows transfer.
-\balance
 \begin{thebibliography}{3}
 \bibitem{goh} J. Goh, T. Goel, and J. C. Gerdes, \textquotedblleft Towards automated vehicle control beyond the stability limits: Drifting along a general path,\textquotedblright\ \emph{J. Dyn. Syst., Meas., Control}, 2019.
 \bibitem{liniger} A. Liniger and J. Lygeros, \textquotedblleft A noncooperative game approach to autonomous racing,\textquotedblright\ \emph{IEEE Trans. Control Syst. Technol.}, vol. 28, no. 3, pp. 884--897, 2020.
