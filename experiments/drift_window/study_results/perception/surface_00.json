@@ -1,0 +1,165 @@
+{
+  "patch": {
+    "start": 35.55,
+    "end": 39.15,
+    "low": 0.46,
+    "nominal": 0.75,
+    "transition": 0.22
+  },
+  "notice_s": 0.4,
+  "opponent": {
+    "solver": "Solve_Succeeded",
+    "road_margin": 0.015682357379870893,
+    "max_beta_deg": 5.491077752419308
+  },
+  "stale": {
+    "decision": "drift",
+    "seed": "drift_reference",
+    "forecast_pass_s": 1.9500000000000002,
+    "forecast_max_beta_deg": 20.3114480300696,
+    "forecast_terminal_lead": 2.038709035200327,
+    "planning_wall_s": 56.60943314805627,
+    "alternatives": [
+      {
+        "source": "inside",
+        "status": "Maximum_Iterations_Exceeded",
+        "predicted_pass": null,
+        "preview_clean": false,
+        "predicted_terminal_lead": null
+      },
+      {
+        "source": "racing",
+        "status": "Solve_Succeeded",
+        "predicted_pass": 3.25,
+        "preview_clean": true,
+        "predicted_terminal_lead": 0.33492742378842166
+      },
+      {
+        "source": "grip_reference",
+        "status": "Solve_Succeeded",
+        "predicted_pass": 3.25,
+        "preview_clean": true,
+        "predicted_terminal_lead": 0.3353606244656575
+      },
+      {
+        "source": "grip_release",
+        "status": "Solve_Succeeded",
+        "predicted_pass": 1.9500000000000002,
+        "preview_clean": true,
+        "predicted_terminal_lead": 2.0356302942916855
+      },
+      {
+        "source": "entry_inside",
+        "status": "Maximum_Iterations_Exceeded",
+        "predicted_pass": null,
+        "preview_clean": false,
+        "predicted_terminal_lead": null
+      },
+      {
+        "source": "entry_outside",
+        "status": "Infeasible_Problem_Detected",
+        "predicted_pass": null,
+        "preview_clean": false,
+        "predicted_terminal_lead": null
+      },
+      {
+        "source": "drift_reference",
+        "status": "Solve_Succeeded",
+        "predicted_pass": 1.9500000000000002,
+        "preview_clean": true,
+        "predicted_terminal_lead": 2.038709035200327
+      },
+      {
+        "source": "previous_plan",
+        "status": "Solve_Succeeded",
+        "predicted_pass": 1.9500000000000002,
+        "preview_clean": true,
+        "predicted_terminal_lead": 2.0356301598778472
+      }
+    ],
+    "status": "road",
+    "success": false,
+    "pass_time": null,
+    "elapsed": 1.4209453815531594,
+    "exit_gap": -0.05928535845654892,
+    "minimum_body_margin": 0.024190614389230425,
+    "minimum_road_margin": -4.5960032539982265e-05,
+    "impulse_time": null
+  },
+  "informed": {
+    "decision": "drift",
+    "seed": "drift_reference",
+    "forecast_pass_s": 2.825,
+    "forecast_max_beta_deg": 22.468910047530198,
+    "forecast_terminal_lead": 1.4148859113009706,
+    "planning_wall_s": 64.63932558894157,
+    "alternatives": [
+      {
+        "source": "inside",
+        "status": "Maximum_Iterations_Exceeded",
+        "predicted_pass": null,
+        "preview_clean": false,
+        "predicted_terminal_lead": null
+      },
+      {
+        "source": "racing",
+        "status": "Maximum_Iterations_Exceeded",
+        "predicted_pass": null,
+        "preview_clean": false,
+        "predicted_terminal_lead": null
+      },
+      {
+        "source": "grip_reference",
+        "status": "Maximum_Iterations_Exceeded",
+        "predicted_pass": null,
+        "preview_clean": false,
+        "predicted_terminal_lead": null
+      },
+      {
+        "source": "entry_inside",
+        "status": "Maximum_Iterations_Exceeded",
+        "predicted_pass": null,
+        "preview_clean": false,
+        "predicted_terminal_lead": null
+      },
+      {
+        "source": "entry_outside",
+        "status": "Solve_Succeeded",
+        "predicted_pass": 2.95,
+        "preview_clean": true,
+        "predicted_terminal_lead": 1.3044677877094202
+      },
+      {
+        "source": "release_outside",
+        "status": "Solve_Succeeded",
+        "predicted_pass": 2.825,
+        "preview_clean": true,
+        "predicted_terminal_lead": 1.4148858942820794
+      },
+      {
+        "source": "drift_reference",
+        "status": "Solve_Succeeded",
+        "predicted_pass": 2.825,
+        "preview_clean": true,
+        "predicted_terminal_lead": 1.4148859113009706
+      },
+      {
+        "source": "previous_plan",
+        "status": "Solve_Succeeded",
+        "predicted_pass": 2.825,
+        "preview_clean": true,
+        "predicted_terminal_lead": 1.4148859081933338
+      }
+    ],
+    "status": "success",
+    "success": true,
+    "pass_time": 3.214935253193276,
+    "elapsed": 2.8149352531932763,
+    "exit_gap": 0.8974395014967627,
+    "minimum_body_margin": 0.023610645503554906,
+    "minimum_road_margin": 0.12184143193212615,
+    "impulse_time": null
+  },
+  "ego_station_at_notice": 34.28765896497086,
+  "id": "surface_00"
+}

@@ -1,0 +1,179 @@
+{
+  "id": "s33.55_gap0.55",
+  "start": 33.55,
+  "gap": 0.55,
+  "opponent": {
+    "status": "Solve_Succeeded",
+    "max_beta_deg": 5.493310021236903,
+    "min_road_margin": 0.01622550230209363,
+    "initial_inset": 0.975
+  },
+  "methods": {
+    "drift_race": {
+      "status": "contact",
+      "success": false,
+      "pass_time": null,
+      "elapsed": 0.22500000000000012,
+      "exit_gap": -0.684869425085175,
+      "minimum_body_margin": -0.0004546611023979741,
+      "minimum_road_margin": 0.023250100795208506,
+      "impulse_time": null,
+      "wall_s": 0.1586203700862825,
+      "planner_status": "fallback",
+      "candidate": "grip_follow",
+      "strategy": "grip",
+      "candidate_bank_wall_s": 70.13957123272121
+    },
+    "grip_nlp": {
+      "status": "contact",
+      "success": false,
+      "pass_time": null,
+      "elapsed": 0.22500000000000012,
+      "exit_gap": -0.684869425085175,
+      "minimum_body_margin": -0.0004546611023979741,
+      "minimum_road_margin": 0.023250100795208506,
+      "impulse_time": null,
+      "wall_s": 0.15702550299465656,
+      "planner_status": "fallback",
+      "candidate": "grip_follow",
+      "strategy": "grip",
+      "candidate_bank_wall_s": 70.13957123272121
+    },
+    "mppi": {
+      "status": "timeout",
+      "success": false,
+      "pass_time": null,
+      "elapsed": 4.1943491372109944,
+      "exit_gap": -5.602377851896037,
+      "minimum_body_margin": 0.007973282404591275,
+      "minimum_road_margin": 0.02993442395338264,
+      "impulse_time": null,
+      "wall_s": 16.543197805061936,
+      "seed": 731,
+      "solver_calls": 50,
+      "safety_replacements": 3
+    },
+    "sgtp_core": {
+      "status": "timeout",
+      "success": false,
+      "pass_time": null,
+      "elapsed": 4.1943491372109944,
+      "exit_gap": -5.788720388173864,
+      "minimum_body_margin": 0.0054646812865815075,
+      "minimum_road_margin": 0.029934609469150053,
+      "impulse_time": null,
+      "wall_s": 16.778553153853863,
+      "seed": 731,
+      "solver_calls": 50,
+      "safety_replacements": 3
+    },
+    "raceline_feedback": {
+      "status": "contact",
+      "success": false,
+      "pass_time": null,
+      "elapsed": 0.22500000000000012,
+      "exit_gap": -0.684869425085175,
+      "minimum_body_margin": -0.0004546611023979741,
+      "minimum_road_margin": 0.023250100795208506,
+      "impulse_time": null,
+      "wall_s": 0.15754400100558996
+    },
+    "open_nlp": {
+      "status": "contact",
+      "success": false,
+      "pass_time": null,
+      "elapsed": 0.22500000000000012,
+      "exit_gap": -0.684869425085175,
+      "minimum_body_margin": -0.0004546611023979741,
+      "minimum_road_margin": 0.023250100795208506,
+      "impulse_time": null,
+      "candidate": "grip_follow",
+      "candidate_bank_wall_s": 39.188882370945066
+    },
+    "mppi_warm": {
+      "status": "timeout",
+      "success": false,
+      "pass_time": null,
+      "elapsed": 4.1943491372109944,
+      "exit_gap": -1.7962195185528813,
+      "minimum_body_margin": 0.01727542248625849,
+      "minimum_road_margin": 0.014379989736757914,
+      "impulse_time": null,
+      "wall_s": 13.68876097118482,
+      "warm_seed": false,
+      "solver_calls": 50,
+      "safety_replacements": 38
+    },
+    "sgtp_core_warm": {
+      "status": "timeout",
+      "success": false,
+      "pass_time": null,
+      "elapsed": 4.1943491372109944,
+      "exit_gap": -1.5081436414650824,
+      "minimum_body_margin": 0.017459511420120893,
+      "minimum_road_margin": 0.014060346781964883,
+      "impulse_time": null,
+      "wall_s": 13.948942451737821,
+      "warm_seed": false,
+      "solver_calls": 50,
+      "safety_replacements": 47
+    }
+  },
+  "spawn": {
+    "offset_m": 0.03,
+    "nominal_clearance_m": 0.026458106278252846,
+    "actual_clearance_m": 0.037944102015042835
+  },
+  "initial_speed_ratio": 0.9,
+  "candidates": [
+    {
+      "mode": "grip",
+      "seed": "inside",
+      "solver": "Infeasible_Problem_Detected",
+      "preview_pass_s": null,
+      "preview_exit_gap": null
+    },
+    {
+      "mode": "grip",
+      "seed": "outside",
+      "solver": "Infeasible_Problem_Detected",
+      "preview_pass_s": null,
+      "preview_exit_gap": null
+    },
+    {
+      "mode": "grip",
+      "seed": "racing",
+      "solver": "Infeasible_Problem_Detected",
+      "preview_pass_s": null,
+      "preview_exit_gap": null
+    },
+    {
+      "mode": "grip",
+      "seed": "grip_reference",
+      "solver": "Infeasible_Problem_Detected",
+      "preview_pass_s": null,
+      "preview_exit_gap": null
+    },
+    {
+      "mode": "drift",
+      "seed": "entry_inside",
+      "solver": "Maximum_Iterations_Exceeded",
+      "preview_pass_s": null,
+      "preview_exit_gap": null
+    },
+    {
+      "mode": "drift",
+      "seed": "entry_outside",
+      "solver": "Maximum_Iterations_Exceeded",
+      "preview_pass_s": null,
+      "preview_exit_gap": null
+    },
+    {
+      "mode": "drift",
+      "seed": "drift_reference",
+      "solver": "Infeasible_Problem_Detected",
+      "preview_pass_s": null,
+      "preview_exit_gap": null
+    }
+  ]
+}

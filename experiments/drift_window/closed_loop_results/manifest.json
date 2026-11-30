@@ -1,0 +1,31 @@
+{
+  "armpolicy": {
+    "both": [
+      true,
+      true
+    ],
+    "rival_only": [
+      true,
+      false
+    ],
+    "ability_only": [
+      false,
+      true
+    ],
+    "neither": [
+      false,
+      false
+    ]
+  },
+  "goal_station": 47.4,
+  "physics_step_s": 0.005,
+  "plan_period_s": 0.18,
+  "sensor_period_s": 0.09,
+  "assumed_defense_gain": 0.29,
+  "assumed_defense_time_constant": 0.19,
+  "deadline_s": 6.7,
+  "code_sha256": {
+    "experiments/drift_window/closed_loop_experiment.py": "f74cad3d35702d63dece6534726a3b32dd2776aec980d62230686d065455e0dc",
+    "experiments/drift_window/closed_loop_dynamics.py": "5472251da75a1d9e4a9682766ec00874b8819b66766ed2a061866e97be6d7fa2"
+  }
+}

@@ -1,0 +1,188 @@
+{
+  "id": "s34.10_gap0.65",
+  "start": 34.1,
+  "gap": 0.65,
+  "opponent": {
+    "status": "Solve_Succeeded",
+    "max_beta_deg": 5.553394608991511,
+    "min_road_margin": 0.01699346345629238,
+    "initial_inset": 0.975
+  },
+  "methods": {
+    "drift_race": {
+      "status": "success",
+      "success": true,
+      "pass_time": 2.921260487585548,
+      "elapsed": 2.921260487585548,
+      "exit_gap": 0.6951562807269127,
+      "minimum_body_margin": 0.023396289868213183,
+      "minimum_road_margin": 0.08860257311943887,
+      "impulse_time": null,
+      "wall_s": 1.5192850129678845,
+      "planner_status": "Solve_Succeeded",
+      "candidate": "drift_reference",
+      "strategy": "drift",
+      "preview_pass_s": 2.9250000000000003,
+      "candidate_bank_wall_s": 62.610798105597496
+    },
+    "grip_nlp": {
+      "status": "sector_end",
+      "success": false,
+      "pass_time": null,
+      "elapsed": 3.6849057320156757,
+      "exit_gap": -0.20549369374339221,
+      "minimum_body_margin": 0.024488625788979174,
+      "minimum_road_margin": 0.012267821846597693,
+      "impulse_time": null,
+      "wall_s": 1.884653721936047,
+      "planner_status": "Solve_Succeeded",
+      "candidate": "inside",
+      "strategy": "grip",
+      "preview_pass_s": null,
+      "candidate_bank_wall_s": 62.610798105597496
+    },
+    "mppi": {
+      "status": "timeout",
+      "success": false,
+      "pass_time": null,
+      "elapsed": 4.056114206668752,
+      "exit_gap": -2.2983006147303158,
+      "minimum_body_margin": 0.029148129397077782,
+      "minimum_road_margin": 0.08887468109839425,
+      "impulse_time": null,
+      "wall_s": 16.01966878818348,
+      "seed": 731,
+      "solver_calls": 48,
+      "safety_replacements": 3
+    },
+    "sgtp_core": {
+      "status": "timeout",
+      "success": false,
+      "pass_time": null,
+      "elapsed": 4.056114206668752,
+      "exit_gap": -2.8705947319755936,
+      "minimum_body_margin": 0.029148111792106968,
+      "minimum_road_margin": 0.0920900036710155,
+      "impulse_time": null,
+      "wall_s": 16.26471453392878,
+      "seed": 731,
+      "solver_calls": 48,
+      "safety_replacements": 3
+    },
+    "raceline_feedback": {
+      "status": "contact",
+      "success": false,
+      "pass_time": null,
+      "elapsed": 0.2200000000000001,
+      "exit_gap": -0.5686702267170176,
+      "minimum_body_margin": -0.0003817406714247684,
+      "minimum_road_margin": 0.19994845870930622,
+      "impulse_time": null,
+      "wall_s": 0.1639697402715683
+    },
+    "open_nlp": {
+      "status": "success",
+      "success": true,
+      "pass_time": 2.921295147540661,
+      "elapsed": 2.921295147540661,
+      "exit_gap": 0.6950400023746752,
+      "minimum_body_margin": 0.02336907496018989,
+      "minimum_road_margin": 0.08840133819366003,
+      "impulse_time": null,
+      "candidate": "nominal",
+      "candidate_bank_wall_s": 27.41341907903552
+    },
+    "mppi_warm": {
+      "status": "sector_end",
+      "success": false,
+      "pass_time": null,
+      "elapsed": 3.8499999999999392,
+      "exit_gap": -0.6543327205676377,
+      "minimum_body_margin": 0.03233014103895515,
+      "minimum_road_margin": 0.2256113392211685,
+      "impulse_time": null,
+      "wall_s": 12.828884000889957,
+      "warm_seed": true,
+      "solver_calls": 46,
+      "safety_replacements": 41
+    },
+    "sgtp_core_warm": {
+      "status": "sector_end",
+      "success": false,
+      "pass_time": null,
+      "elapsed": 3.914999999999938,
+      "exit_gap": -0.8360282206780951,
+      "minimum_body_margin": 0.03241282101638898,
+      "minimum_road_margin": 0.22551935426474568,
+      "impulse_time": null,
+      "wall_s": 13.60336881596595,
+      "warm_seed": true,
+      "solver_calls": 47,
+      "safety_replacements": 41
+    }
+  },
+  "spawn": {
+    "offset_m": 0.22499999999999998,
+    "nominal_clearance_m": -0.0648664824806005,
+    "actual_clearance_m": 0.03810640650256264
+  },
+  "initial_speed_ratio": 0.9,
+  "candidates": [
+    {
+      "mode": "grip",
+      "seed": "inside",
+      "solver": "Solve_Succeeded",
+      "preview_pass_s": null,
+      "preview_exit_gap": -0.18095973880976857
+    },
+    {
+      "mode": "grip",
+      "seed": "outside",
+      "solver": "Maximum_Iterations_Exceeded",
+      "preview_pass_s": null,
+      "preview_exit_gap": null
+    },
+    {
+      "mode": "grip",
+      "seed": "racing",
+      "solver": "Infeasible_Problem_Detected",
+      "preview_pass_s": null,
+      "preview_exit_gap": null
+    },
+    {
+      "mode": "grip",
+      "seed": "grip_reference",
+      "solver": "Solve_Succeeded",
+      "preview_pass_s": null,
+      "preview_exit_gap": -0.1809599073370407
+    },
+    {
+      "mode": "drift",
+      "seed": "grip_release",
+      "solver": "Solve_Succeeded",
+      "preview_pass_s": null,
+      "preview_exit_gap": 0.2398543942981206
+    },
+    {
+      "mode": "drift",
+      "seed": "entry_inside",
+      "solver": "Infeasible_Problem_Detected",
+      "preview_pass_s": null,
+      "preview_exit_gap": null
+    },
+    {
+      "mode": "drift",
+      "seed": "entry_outside",
+      "solver": "Maximum_Iterations_Exceeded",
+      "preview_pass_s": null,
+      "preview_exit_gap": null
+    },
+    {
+      "mode": "drift",
+      "seed": "drift_reference",
+      "solver": "Solve_Succeeded",
+      "preview_pass_s": 2.9250000000000003,
+      "preview_exit_gap": 0.7970369490703959
+    }
+  ]
+}

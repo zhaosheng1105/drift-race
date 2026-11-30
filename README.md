@@ -1,0 +1,43 @@
+# Drift+Race
+
+**When Does Drifting Earn a Pass? Grip and Drift in Competitive Autonomous Racing**
+
+[Project page and videos](https://drift-race.cozynutmeg2.chatgpt.site) · [Workshop manuscript (PDF)](paper/paper.pdf) · [LaTeX source](paper/paper.tex)
+
+A wider sideslip envelope lets the trailing car search for a different line through a blocked bend. We test whether that line clears the entire rival car, whether the advantage persists at corner exit, and how the car responds to a change in friction or a post-pass disturbance.
+
+| Experiment | Paired comparison | Observed result |
+| --- | --- | --- |
+| Prescribed grip rival, 24 starts | Drift+Race / open-sideslip NLP / grip-constrained NLP | 17 / 15 / 0 confirmed first passes |
+| Reactive defender, four conditions | Full planner / same planner with a 7-degree execution and prediction envelope | 2 / 0 retained passes. All four restricted runs finish cleanly |
+| Advance friction message | Updated / nominal map, identical history to message time | Pass at 3.21 s / track exit at 1.82 s |
+| Matched post-pass disturbance | Drift-reference feedback / immediate grip tracking | Continuous drift for 0.460 / 0.305 s, followed by sustained recovery |
+
+The fixed-rival grid stops at the first 0.40 s of full clearance. Reactive trials run to a common gate at 47.4 m. One reactive condition was used in development. The sampling baselines are local MPPI and SGTP-core adaptations. Each result refers to the recorded lkarting sector and planner budget.
+
+## Reproduce the figures and scores
+
+With Python 3.9 or newer, install NumPy and Matplotlib, then run from the repository root:
+
+    python -m pip install numpy matplotlib
+    python tools/check_results.py
+    python tools/plot_evidence.py
+
+The score checker independently evaluates gate outcomes and the seven-degree cap from the archived physical state arrays. The plot script rebuilds the three vector figures used in the manuscript. Build the PDF with two passes of pdflatex from the paper directory. The project page is a static site in docs; open docs/index.html to browse the videos locally.
+
+## Experiment records
+
+- [All trials in the 24-start grid](experiments/drift_window/study_results/final/episodes.csv), with paired JSON summaries and NPZ trajectories alongside the CSV.
+- [Four-way reactive comparison](experiments/drift_window/closed_loop_results/metrics.csv) and [seven-degree ablation](experiments/drift_window/grip_ablation_results/summary.json).
+- [Friction preview](experiments/drift_window/study_results/perception/summary.json) and [post-pass recovery](experiments/drift_window/study_results/recovery/summary.json).
+- [Simulation configuration and execution commands](experiments/drift_window/study_results/REPORT.md) and [closed-loop protocol](experiments/drift_window/closed_loop_results/REPORT.md).
+
+## Simulation dependencies
+
+Regenerating the original physical simulations requires a compatible local LearningMPCtoDrift checkout. Its Python plant and lkarting map are external dependencies. The recorded plots, scores and videos above are self-contained. Set LEARNING_MPC_TO_DRIFT to that checkout, containing python_lmpc/vehicle_model.py, python_lmpc/track.py and data/lkarting_scaled_centerline.csv. The archived runs used the Fiala force law and the unified low-speed to dynamic model. Install the Python packages listed in requirements-sim.txt and place [SGTP-Racer](https://github.com/zhouhengli/SGTP-Racer) at SGTP-Racer in the repository root (tested revision c1f8cd29ce7e83f336b4f33d220de940c159edf8). Video rendering also uses FFmpeg and Noto Sans CJK.
+
+    export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1
+    python experiments/drift_window/closed_loop_experiment.py /tmp/drift-race-reactive --workers 4
+    python experiments/drift_window/grip_ablation/run.py /tmp/drift-race-envelope --workers 1
+
+Original project software is released under the [MIT license](LICENSE). External dependencies retain their own terms.

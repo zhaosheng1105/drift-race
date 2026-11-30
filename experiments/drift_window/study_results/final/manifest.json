@@ -1,0 +1,172 @@
+{
+  "width": 1.5,
+  "mu": 0.75,
+  "gate": 47.4,
+  "pass_gap": 0.52,
+  "pass_hold": 0.4,
+  "reference_status": [
+    "Solve_Succeeded",
+    "Solve_Succeeded",
+    "Solve_Succeeded"
+  ],
+  "grid": [
+    [
+      32.15,
+      0.55
+    ],
+    [
+      32.15,
+      0.65
+    ],
+    [
+      32.15,
+      1.15
+    ],
+    [
+      32.15,
+      1.7
+    ],
+    [
+      32.6,
+      0.55
+    ],
+    [
+      32.6,
+      0.65
+    ],
+    [
+      32.6,
+      1.15
+    ],
+    [
+      32.6,
+      1.7
+    ],
+    [
+      33.0,
+      0.55
+    ],
+    [
+      33.0,
+      0.65
+    ],
+    [
+      33.0,
+      1.15
+    ],
+    [
+      33.0,
+      1.7
+    ],
+    [
+      33.55,
+      0.55
+    ],
+    [
+      33.55,
+      0.65
+    ],
+    [
+      33.55,
+      1.15
+    ],
+    [
+      33.55,
+      1.7
+    ],
+    [
+      34.1,
+      0.55
+    ],
+    [
+      34.1,
+      0.65
+    ],
+    [
+      34.1,
+      1.15
+    ],
+    [
+      34.1,
+      1.7
+    ],
+    [
+      34.65,
+      0.55
+    ],
+    [
+      34.65,
+      0.65
+    ],
+    [
+      34.65,
+      1.15
+    ],
+    [
+      34.65,
+      1.7
+    ]
+  ],
+  "methods": [
+    "drift_race",
+    "grip_nlp",
+    "mppi",
+    "sgtp_core",
+    "raceline_feedback"
+  ],
+  "seed": 731,
+  "design_reference": "s=33.00, gap=0.65",
+  "strategy_rank": "first confirmed pass, then end gap",
+  "sha256": {
+    "LearningMPCtoDrift/data/lkarting_scaled_centerline.csv": "eafb6c916f15b4619a349e7403fdf19063dfba121bc4457659b490125f4b2080",
+    "LearningMPCtoDrift/python_lmpc/vehicle_model.py": "b8c8f4de765fea178f53ae4034b5e52c12d79290f0cdea7f1430d8fcc54f2420",
+    "experiments/drift_window/results_extended_settled/w1.50_mu0.75_gap0.65_racing_line.npz": "5bd5b9c6405b2735d8d6f85ce005ccb31c5fa727b24bf8d5cfefae436e67f309",
+    "experiments/drift_window/spatial.py": "a0ed0a8decc1b1d8ed50bbe8a0e883be291af19b59ced4836265cfa9d4284b88",
+    "experiments/drift_window/race_rollout.py": "fbaafad7748dc0b032d498ac3b6c190bfb9fe14e2630380fd1fe28e1730f485a",
+    "experiments/drift_window/race_planner.py": "896717492422645b8e7fc5c15dde1f12b90bc4db349f8f77d8a18e12673b136b",
+    "experiments/drift_window/sampling_baselines.py": "a9135368577fd24ed59d99843146262ccd363cab93e3dc6941c08a72e0ddfa96",
+    "experiments/drift_window/race_benchmark.py": "76264ab00789551c68d2db79f8102ec4c04312c220c7abc38ab13de491957260"
+  },
+  "geometric_spawn_repairs": [
+    {
+      "id": "s33.55_gap0.55",
+      "offset_m": 0.03,
+      "nominal_clearance_m": 0.026458106278252846,
+      "actual_clearance_m": 0.037944102015042835
+    },
+    {
+      "id": "s34.10_gap0.55",
+      "offset_m": 0.375,
+      "nominal_clearance_m": -0.1354368324390155,
+      "actual_clearance_m": 0.04500645205779938
+    },
+    {
+      "id": "s34.10_gap0.65",
+      "offset_m": 0.22499999999999998,
+      "nominal_clearance_m": -0.0648664824806005,
+      "actual_clearance_m": 0.03810640650256264
+    },
+    {
+      "id": "s34.65_gap0.55",
+      "offset_m": 0.36,
+      "nominal_clearance_m": -0.07386146008737257,
+      "actual_clearance_m": 0.046519196568627574
+    },
+    {
+      "id": "s34.65_gap0.65",
+      "offset_m": 0.15000000000000002,
+      "nominal_clearance_m": 0.003369632415785806,
+      "actual_clearance_m": 0.036706969792253075
+    }
+  ],
+  "baseline_methods": [
+    "drift_race",
+    "grip_nlp",
+    "mppi",
+    "sgtp_core",
+    "raceline_feedback",
+    "open_nlp",
+    "mppi_warm",
+    "sgtp_core_warm"
+  ]
+}
