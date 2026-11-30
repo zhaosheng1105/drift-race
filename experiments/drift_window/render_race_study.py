@@ -29,7 +29,7 @@ FONT_DIR = Path("/usr/share/fonts/opentype/noto")
 TRACKS = [(55, 154, 783, 637), (817, 154, 1545, 637)]
 
 METHOD_NAMES = {
-    "drift_race":"Drift+Race", "open_nlp":"开放侧偏 NLP", "grip_nlp":"纯抓地 NLP",
+    "drift_race":"Drift2Race", "open_nlp":"开放侧偏 NLP", "grip_nlp":"纯抓地 NLP",
     "mppi_warm":"MPPI（热启动）", "sgtp_core_warm":"SGTP 核心（热启动）",
     "raceline_feedback":"赛车线跟踪",
 }
@@ -219,7 +219,7 @@ def main_card(rows, summary, index):
         if n:
             bar=min(1,index/(FPS*1.1))*n/max(1,eligible)
             d.rounded_rectangle((85,y+39,85+633*bar,y+52),radius=6,fill=color)
-    text(d,(812,176),"Drift+Race 逐场结果",27,INK,True)
+    text(d,(812,176),"Drift2Race 逐场结果",27,INK,True)
     starts=sorted({row["start"] for row in rows})
     gaps=sorted({row["gap"] for row in rows})
     lookup={(r["start"],r["gap"]):r["methods"].get("drift_race") for r in rows}
