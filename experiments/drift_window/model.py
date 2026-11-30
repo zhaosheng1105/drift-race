@@ -11,14 +11,16 @@ from scipy.interpolate import CubicSpline
 from scipy.ndimage import gaussian_filter1d
 from scipy.spatial import cKDTree
 
-DEFAULT_BASE = Path(__file__).resolve().parents[2] / "LearningMPCtoDrift"
-BASE = Path(os.getenv("LEARNING_MPC_TO_DRIFT", str(DEFAULT_BASE)))
-sys.path.insert(0, str(BASE / "python_lmpc"))
-
-from track import Track
-from vehicle_model import CarParams, get_dynamics_derivative, tire_forces
-
-TRACK_FILE = BASE / "data" / "lkarting_scaled_centerline.csv"
+BASE = Path(os.environ["LEARNING_MPC_TO_DRIFT"]) if os.getenv("LEARNING_MPC_TO_DRIFT") else None
+if BASE:
+    sys.path.insert(0, str(BASE / "python_lmpc"))
+    from track import Track
+    from vehicle_model import CarParams, get_dynamics_derivative, tire_forces, longitudinal_dynamics
+    TRACK_FILE = BASE / "data" / "lkarting_scaled_centerline.csv"
+else:
+    from replay_plant import SectorTrack, CarParams, get_dynamics_derivative, tire_forces, longitudinal_dynamics
+    TRACK_FILE = Path(__file__).parent / "sector_geometry.npz"
+PLANT_FILE = BASE / "python_lmpc" / "vehicle_model.py" if BASE else Path(__file__).parent / "replay_plant.py"
 CAR_LENGTH = .48
 CAR_WIDTH = .24
 GRIP = np.deg2rad(7.)
@@ -38,7 +40,7 @@ def tire_force(alpha, normal, capacity, stiffness):
 
 class Bend:
     def __init__(self):
-        self.raw = Track(str(TRACK_FILE), width=.75)
+        self.raw = Track(str(TRACK_FILE), width=.75) if BASE else SectorTrack()
         stations = np.arange(28.0, 53.001, 0.025)
         raw_xy = self.center(stations, raw=True)
         smoothed = gaussian_filter1d(raw_xy, 0.18 / .025, axis=1)

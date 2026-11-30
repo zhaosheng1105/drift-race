@@ -12,7 +12,7 @@ from pathlib import Path
 import casadi as ca
 import numpy as np
 
-from model import (BASE, CAR_LENGTH, CAR_WIDTH, GRIP, TRACK_FILE, Bend, CarParams,
+from model import (PLANT_FILE, CAR_LENGTH, CAR_WIDTH, GRIP, TRACK_FILE, Bend, CarParams,
                    rectangle_margin, road_margin, tire_forces)
 from spatial import (DRIFT_THRESHOLD, GATE, PASS_GAP, PASS_HOLD, REPLAY_STEP, SPEED_RATIO,
                      START, MovingRival, SpatialOptimizer, fastest_reference, replay, slowed_reference)
@@ -233,7 +233,7 @@ def main():
     elif args.stage == "inside":
         shifts = [("inside_robust", -.35)]
     source_dir = Path(__file__).resolve().parent
-    paths = [TRACK_FILE, BASE / "python_lmpc" / "vehicle_model.py",
+    paths = [TRACK_FILE, PLANT_FILE,
              source_dir / "model.py", source_dir / "spatial.py", source_dir / "compare.py"]
     manifest = dict(stage=args.stage, widths_mu=settings, initial_gaps=gaps, rival_strategies=shifts,
                     start=START, gate=GATE, initial_speed_ratio=SPEED_RATIO, max_replay_dt=REPLAY_STEP,

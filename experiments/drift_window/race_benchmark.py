@@ -12,7 +12,7 @@ import time
 
 import numpy as np
 
-from model import BASE, TRACK_FILE, Bend, rectangle_margin, road_margin
+from model import PLANT_FILE, TRACK_FILE, Bend, rectangle_margin, road_margin
 from race_planner import GripFollower, SEED_CASE, archive_seed, candidates
 from race_rollout import GOAL_STATION, NOMINAL_MU, WIDTH, Schedule, initial_state, rollout
 from spatial import PASS_GAP, PASS_HOLD, MovingRival, fastest_reference, position_map, slowed_reference
@@ -169,7 +169,7 @@ def main():
     ref,statuses = fastest_reference(bend,WIDTH,NOMINAL_MU)
     np.savez_compressed(args.output / "grip_reference.npz", station=ref[0], states=ref[1], controls=ref[2])
     here = Path(__file__).resolve().parent
-    files = [TRACK_FILE, BASE/"python_lmpc"/"vehicle_model.py", SEED_CASE,
+    files = [TRACK_FILE, PLANT_FILE, SEED_CASE,
              here/"spatial.py", here/"race_rollout.py", here/"race_planner.py",
              here/"sampling_baselines.py", Path(__file__)]
     manifest = dict(width=WIDTH,mu=NOMINAL_MU,gate=GOAL_STATION,pass_gap=PASS_GAP,pass_hold=PASS_HOLD,

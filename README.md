@@ -23,7 +23,7 @@ With Python 3.9 or newer, install NumPy and Matplotlib, then run from the reposi
     python tools/check_results.py
     python tools/plot_evidence.py
 
-The score checker independently evaluates gate outcomes and the seven-degree cap from the archived physical state arrays. The plot script rebuilds the three vector figures used in the manuscript. Build the PDF with two passes of pdflatex from the paper directory. The project page is a static site in docs; open docs/index.html to browse the videos locally.
+The score checker independently evaluates gate outcomes and the seven-degree cap from the archived physical state arrays. The plot script rebuilds the four vector figures used in the manuscript. Build the PDF with two passes of pdflatex from the paper directory. The project page is a static site in docs; open docs/index.html to browse the videos locally.
 
 ## Experiment records
 
@@ -34,7 +34,11 @@ The score checker independently evaluates gate outcomes and the seven-degree cap
 
 ## Simulation dependencies
 
-Regenerating the original physical simulations requires a compatible local LearningMPCtoDrift checkout. Its Python plant and lkarting map are external dependencies. The recorded plots, scores and videos above are self-contained. Set LEARNING_MPC_TO_DRIFT to that checkout, containing python_lmpc/vehicle_model.py, python_lmpc/track.py and data/lkarting_scaled_centerline.csv. The archived runs used the Fiala force law and the unified low-speed to dynamic model. Install the Python packages listed in requirements-sim.txt and place [SGTP-Racer](https://github.com/zhouhengli/SGTP-Racer) at SGTP-Racer in the repository root (tested revision c1f8cd29ce7e83f336b4f33d220de940c159edf8). Video rendering also uses FFmpeg and Noto Sans CJK.
+The default simulator uses the included Cartesian bicycle plant, vehicle parameters and lkarting sector splines. The public implementation reproduced all four archived unrestricted trajectories on the 17 recorded channels to an absolute tolerance of 1e-10, and reproduced the four restricted outcomes. A separate rerun of all 16 reactive-defense trials had maximum absolute differences below 5e-13 across all recorded NPZ fields. To use the original simulator instead, set LEARNING_MPC_TO_DRIFT to a compatible local checkout. Install the Python packages listed in requirements-sim.txt and place [SGTP-Racer](https://github.com/zhouhengli/SGTP-Racer) at SGTP-Racer in the repository root (tested revision c1f8cd29ce7e83f336b4f33d220de940c159edf8). Video rendering additionally uses FFmpeg and Noto Sans CJK.
+
+    git clone https://github.com/zhouhengli/SGTP-Racer.git SGTP-Racer
+    git -C SGTP-Racer checkout c1f8cd29ce7e83f336b4f33d220de940c159edf8
+    python -m pip install -r requirements-sim.txt
 
     export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1
     python experiments/drift_window/closed_loop_experiment.py /tmp/drift-race-reactive --workers 4

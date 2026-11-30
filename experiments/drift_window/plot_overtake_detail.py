@@ -17,7 +17,7 @@ import numpy as np
 from model import Bend, CAR_LENGTH, CAR_WIDTH, CarParams, tire_forces
 from plot_results import DRIFT_COLOR, GRIP_COLOR, RIVAL_COLOR
 from spatial import DRIFT_THRESHOLD, PASS_GAP, START, MovingRival, fastest_reference, slowed_reference
-from vehicle_model import longitudinal_dynamics
+from model import longitudinal_dynamics
 
 
 STYLE = {

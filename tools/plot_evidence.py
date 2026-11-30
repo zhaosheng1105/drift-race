@@ -71,6 +71,26 @@ def main():
         fig.savefig(OUT/"feedback.pdf")
         plt.close(fig)
 
+    fig, axs = plt.subplots(2, 2, figsize=(7.1, 3.0), sharex=True, sharey="row", layout="constrained")
+    for col, (scene, title) in enumerate((("wet", "Representative low friction"), ("dry", "Uniform dry pavement"))):
+        with np.load(DATA / "grip_ablation_results" / f"{scene}.npz") as data:
+            for arm, name, color, style in (("both", "Open envelope", GREEN, "-"), ("grip_envelope", "7° cap", BLUE, "--")):
+                t = data[arm+"_t"]
+                gap = -np.diff(data[arm+"_progress"], axis=1)[:, 0]
+                beta = abs(np.rad2deg(data[arm+"_ego"][:, 5]))
+                for ax, values in zip(axs[:, col], [gap, beta]):
+                    ax.plot(t, values, style, color=color, lw=1.5, label=name)
+                    ax.plot(t[-1], values[-1], "o", ms=3, color=color)
+        axs[0, col].set_title(title, fontsize=9)
+        axs[0, col].axhline(.52, ls=":", lw=.8, color="#888")
+        axs[1, col].axhline(7., ls=":", lw=.8, color="#888")
+        axs[1, col].set_xlabel("Time from start (s)")
+    axs[0, 0].set_ylabel("Δs (m)")
+    axs[1, 0].set_ylabel("|β| (deg)")
+    axs[0, 0].legend(fontsize=7, frameon=False)
+    fig.savefig(OUT / "envelope.pdf")
+    plt.close(fig)
+
 
 if __name__ == "__main__":
     main()

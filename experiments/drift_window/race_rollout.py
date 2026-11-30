@@ -7,7 +7,7 @@ import numpy as np
 from model import (CAR_LENGTH, CAR_WIDTH, CarParams, get_dynamics_derivative,
                    rectangle_margin, road_margin, tire_forces)
 from spatial import PASS_GAP, PASS_HOLD, REPLAY_STEP, position_map
-from vehicle_model import longitudinal_dynamics
+from model import longitudinal_dynamics
 
 WIDTH = 1.50
 NOMINAL_MU = .75
