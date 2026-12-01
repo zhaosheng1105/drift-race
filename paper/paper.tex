@@ -109,7 +109,7 @@ Mirroring the wet lane changes the first selected reference family in all twelve
 
 \begin{figure*}[t]\centering
 \includegraphics[width=\textwidth]{agent_defense_recovery.pdf}
-\caption{Defending and recovering. (a) Leader sideslip in the 1.22-speed-ratio duel. Shading marks projected longitudinal overlap and the thick orange segment marks measured drift. (b) Lead from the two matched outside-attack replays. The challenger completed the same-pose solo sector 0.151 s sooner than the full ego. (c) After a common post-pass impulse in the revised controller, both feedback branches reach the gate (circles) and the nominal-input replay leaves the road (cross).}
+\caption{Defending and recovering. (a) Leader sideslip when the challenger starts at 1.22 times its speed. Shading marks projected longitudinal overlap and the thick orange segment marks measured drift. (b) Lead from the two matched outside-attack replays. The challenger completed the same-pose solo sector 0.151 s sooner than the full ego. (c) After a common post-pass impulse in the revised controller, both feedback branches reach the gate (circles) and the nominal-input replay leaves the road (cross).}
 \label{fig:agentdef}\end{figure*}
 
 \subsection{Can a slower leader defend by drifting?}
@@ -125,6 +125,7 @@ On two recorded passing trajectories, one from each controller revision, we inje
 \section{Discussion and Conclusion}
 A drift reference opens two long-gap starts by steering optimization toward a line with sufficient downstream clearance. Against a defender, the timing of that clearance matters: a larger instantaneous lead can still fail the hold criterion. In the two successful reactive runs, sideslip exceeded the grip envelope but the longest measured drift intervals were 0.00 and 0.09 s. The split-grip study connects a spatial road observation to a changed steering command upstream of the patch and to a downstream change in race position. The defensive trials add a distinct use for the same motion repertoire, preserving a lead while a faster pursuer closes. The recovery tests identify a trade-off between returning to nominal motion and retaining race position. Transfer to other corners and opponent policies remains open.
 
+\newpage
 \section*{Acknowledgment}
 OpenAI Codex assisted in drafting the abstract and Sections I--VI, implementing the planners and paired simulations, generating plots from the archived trajectories, and independently recomputing the reported outcomes in a second session.
 \begin{thebibliography}{4}
