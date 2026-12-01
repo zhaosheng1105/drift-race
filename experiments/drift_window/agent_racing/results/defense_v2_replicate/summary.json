@@ -1,0 +1,1504 @@
+{
+  "rep_outside_5013": {
+    "case": {
+      "name": "rep_outside_5013",
+      "style": 1,
+      "start": 33.81,
+      "gap": 0.91,
+      "seed": 5013,
+      "ego_scale": 0.85,
+      "rival_scale": 0.93,
+      "ego_grid_scale": 0.88,
+      "rival_grid_scale": 0.91,
+      "gate": 44.4,
+      "ego_offset": 0.04,
+      "rival_offset": 0.04
+    },
+    "arms": {
+      "full": {
+        "status": "gate",
+        "gate_station": 44.4,
+        "time_s": 2.82,
+        "first_pass_s": 0.4,
+        "rival_first_clear_s": null,
+        "finish_lead_m": 4.043521250750608,
+        "hold_at_gate_s": 2.82,
+        "gate_lead": true,
+        "finish_speed_difference_mps": 1.2746292013919072,
+        "peak_beta_deg": 20.328679952090297,
+        "rival_peak_beta_deg": 6.049478342338728,
+        "peak_rival_beta_in_race_deg": 6.049478342338728,
+        "longest_drift_s": 0.1200000000000001,
+        "drift_intervals": [
+          [
+            0.7000000000000001,
+            0.76
+          ],
+          [
+            2.36,
+            2.48
+          ]
+        ],
+        "min_body_m": 0.2587473918434007,
+        "min_road_m": 0.10238192175607219,
+        "final_beta_deg": -1.4862356966835082,
+        "role": "defense",
+        "surface": "dry",
+        "style": 1,
+        "arm": "full",
+        "seed": 5013,
+        "ego_scale": 0.85,
+        "rival_scale": 0.93,
+        "candidate_count": 67,
+        "guard_ticks": 0,
+        "retained_position": true,
+        "contact_updates": 25,
+        "true_patch": {
+          "start": 35.64491128788104,
+          "end": 39.9726103221374,
+          "edge": -0.00920149478449582,
+          "wet_mu": 0.4267553559210168,
+          "phase": 2.5531456422602936
+        },
+        "reveal_s": 0.0,
+        "planner_version": 2,
+        "plan_period_s": 0.14,
+        "gate_winner": "ego",
+        "ego_gate_s": 2.8128598153478377,
+        "rival_gate_s": null,
+        "gate_gap_m": 4.04036331885118,
+        "ego_beta_peak_deg": 20.328679952090297,
+        "rival_beta_peak_deg": 6.049478342338728,
+        "cutback": null,
+        "overlap_seconds": 0.0,
+        "overlap_body_min_m": null,
+        "challenge_outermost_m": 0.11332002811762315,
+        "challenge_innermost_m": -0.5129561993433143,
+        "smallest_ego_lead_m": 0.897829550582486,
+        "closest_rival_during_drift_m": 3.4656593192965275,
+        "clean_gate": true
+      },
+      "grip": {
+        "status": "gate",
+        "gate_station": 44.4,
+        "time_s": 4.07,
+        "first_pass_s": 0.4,
+        "rival_first_clear_s": null,
+        "finish_lead_m": 0.7939931543877137,
+        "hold_at_gate_s": 0.4800000000000004,
+        "gate_lead": true,
+        "finish_speed_difference_mps": 0.38362639155474554,
+        "peak_beta_deg": 6.163316706292236,
+        "rival_peak_beta_deg": 4.603374038688432,
+        "peak_rival_beta_in_race_deg": 4.603374038688432,
+        "longest_drift_s": 0.0,
+        "drift_intervals": [],
+        "min_body_m": 0.07185409205837673,
+        "min_road_m": 0.08164956149368363,
+        "final_beta_deg": 1.1511566690573911,
+        "role": "defense",
+        "surface": "dry",
+        "style": 1,
+        "arm": "grip",
+        "seed": 5013,
+        "ego_scale": 0.85,
+        "rival_scale": 0.93,
+        "candidate_count": 67,
+        "guard_ticks": 0,
+        "retained_position": true,
+        "contact_updates": 0,
+        "true_patch": {
+          "start": 35.64491128788104,
+          "end": 39.9726103221374,
+          "edge": -0.00920149478449582,
+          "wet_mu": 0.4267553559210168,
+          "phase": 2.5531456422602936
+        },
+        "reveal_s": 0.0,
+        "planner_version": 2,
+        "plan_period_s": 0.14,
+        "gate_winner": "ego",
+        "ego_gate_s": 4.066148525663371,
+        "rival_gate_s": null,
+        "gate_gap_m": 0.792645838464797,
+        "ego_beta_peak_deg": 6.163316706292236,
+        "rival_beta_peak_deg": 4.603374038688432,
+        "cutback": null,
+        "overlap_seconds": 1.9299999999999997,
+        "overlap_body_min_m": 0.07185409205837673,
+        "challenge_outermost_m": 0.11826745094791143,
+        "challenge_innermost_m": -0.536306013650867,
+        "smallest_ego_lead_m": 0.06561264002954914,
+        "closest_rival_during_drift_m": null,
+        "clean_gate": true
+      }
+    },
+    "solo": {
+      "equal_pose": {
+        "challenger": {
+          "status": "gate",
+          "gate_s": 3.2154864797364757,
+          "beta_peak_deg": 6.114063380600147,
+          "min_road_m": 0.06107250295444877
+        },
+        "ego_full": {
+          "status": "gate",
+          "gate_s": 3.3633430757321765,
+          "beta_peak_deg": 6.841723467622047,
+          "min_road_m": 0.15926808337622367
+        },
+        "ego_grip": {
+          "status": "gate",
+          "gate_s": 3.527320817420686,
+          "beta_peak_deg": 4.97308422470506,
+          "min_road_m": 0.1592683194484703
+        },
+        "challenger_advantage_vs_ego_full_s": 0.14785659599570078,
+        "challenger_advantage_vs_ego_grip_s": 0.3118343376842101
+      },
+      "race_grid": {
+        "challenger": {
+          "status": "gate",
+          "gate_s": 3.509626116432842,
+          "beta_peak_deg": 5.854996579294344,
+          "min_road_m": 0.06316663163872471
+        },
+        "ego_full": {
+          "status": "gate",
+          "gate_s": 3.3633430757321765,
+          "beta_peak_deg": 6.841723467622047,
+          "min_road_m": 0.15926808337622367
+        },
+        "ego_grip": {
+          "status": "gate",
+          "gate_s": 3.527320817420686,
+          "beta_peak_deg": 4.97308422470506,
+          "min_road_m": 0.1592683194484703
+        },
+        "challenger_advantage_vs_ego_full_s": -0.14628304070066545,
+        "challenger_advantage_vs_ego_grip_s": 0.01769470098784387
+      }
+    },
+    "challenger_qualified_vs_ego_grip": true,
+    "challenger_qualified_vs_ego_full": true,
+    "clean_winner_flip": false,
+    "faster_challenger_clean_drift_hold": false,
+    "matched_drift_win": false
+  },
+  "rep_outside_5041": {
+    "case": {
+      "name": "rep_outside_5041",
+      "style": 1,
+      "start": 33.81,
+      "gap": 0.91,
+      "seed": 5041,
+      "ego_scale": 0.85,
+      "rival_scale": 0.93,
+      "ego_grid_scale": 0.88,
+      "rival_grid_scale": 0.91,
+      "gate": 44.4,
+      "ego_offset": 0.04,
+      "rival_offset": 0.04
+    },
+    "arms": {
+      "full": {
+        "status": "gate",
+        "gate_station": 44.4,
+        "time_s": 2.82,
+        "first_pass_s": 0.4,
+        "rival_first_clear_s": null,
+        "finish_lead_m": 4.06069248418779,
+        "hold_at_gate_s": 2.82,
+        "gate_lead": true,
+        "finish_speed_difference_mps": 1.2809875092580167,
+        "peak_beta_deg": 19.641687329341607,
+        "rival_peak_beta_deg": 6.411460344994672,
+        "peak_rival_beta_in_race_deg": 6.411460344994672,
+        "longest_drift_s": 0.05999999999999994,
+        "drift_intervals": [
+          [
+            0.7000000000000001,
+            0.76
+          ],
+          [
+            0.78,
+            0.8
+          ]
+        ],
+        "min_body_m": 0.25561748456619426,
+        "min_road_m": 0.10218896167809866,
+        "final_beta_deg": -3.541093875474688,
+        "role": "defense",
+        "surface": "dry",
+        "style": 1,
+        "arm": "full",
+        "seed": 5041,
+        "ego_scale": 0.85,
+        "rival_scale": 0.93,
+        "candidate_count": 67,
+        "guard_ticks": 0,
+        "retained_position": true,
+        "contact_updates": 24,
+        "true_patch": {
+          "start": 35.40121350689727,
+          "end": 39.68074865861405,
+          "edge": 0.031086325394983447,
+          "wet_mu": 0.4270728757243194,
+          "phase": 5.485314212980078
+        },
+        "reveal_s": 0.0,
+        "planner_version": 2,
+        "plan_period_s": 0.14,
+        "gate_winner": "ego",
+        "ego_gate_s": 2.811255213311219,
+        "rival_gate_s": null,
+        "gate_gap_m": 4.056608669253352,
+        "ego_beta_peak_deg": 19.641687329341607,
+        "rival_beta_peak_deg": 6.411460344994672,
+        "cutback": null,
+        "overlap_seconds": 0.0,
+        "overlap_body_min_m": null,
+        "challenge_outermost_m": 0.11653808268202664,
+        "challenge_innermost_m": -0.5127901297542878,
+        "smallest_ego_lead_m": 0.8922594410380924,
+        "closest_rival_during_drift_m": null,
+        "clean_gate": true
+      },
+      "grip": {
+        "status": "contact",
+        "gate_station": 44.4,
+        "time_s": 3.11,
+        "first_pass_s": 0.4,
+        "rival_first_clear_s": null,
+        "finish_lead_m": 0.03347877700723956,
+        "hold_at_gate_s": 0.0,
+        "gate_lead": false,
+        "finish_speed_difference_mps": 0.4460883394045816,
+        "peak_beta_deg": 3.100002922069179,
+        "rival_peak_beta_deg": 11.527031469404102,
+        "peak_rival_beta_in_race_deg": 11.527031469404102,
+        "longest_drift_s": 0.0,
+        "drift_intervals": [],
+        "min_body_m": -0.0022604069439656482,
+        "min_road_m": 0.13340619010984034,
+        "final_beta_deg": 2.9662353474976535,
+        "role": "defense",
+        "surface": "dry",
+        "style": 1,
+        "arm": "grip",
+        "seed": 5041,
+        "ego_scale": 0.85,
+        "rival_scale": 0.93,
+        "candidate_count": 67,
+        "guard_ticks": 0,
+        "retained_position": false,
+        "contact_updates": 1,
+        "true_patch": {
+          "start": 35.40121350689727,
+          "end": 39.68074865861405,
+          "edge": 0.031086325394983447,
+          "wet_mu": 0.4270728757243194,
+          "phase": 5.485314212980078
+        },
+        "reveal_s": 0.0,
+        "planner_version": 2,
+        "plan_period_s": 0.14,
+        "gate_winner": null,
+        "ego_gate_s": null,
+        "rival_gate_s": null,
+        "gate_gap_m": null,
+        "ego_beta_peak_deg": 3.100002922069179,
+        "rival_beta_peak_deg": 11.527031469404102,
+        "cutback": null,
+        "overlap_seconds": 0.71,
+        "overlap_body_min_m": -0.0022604069439656482,
+        "challenge_outermost_m": 0.10576920789878068,
+        "challenge_innermost_m": -0.46168824549674314,
+        "smallest_ego_lead_m": 0.022911597002782003,
+        "closest_rival_during_drift_m": null,
+        "clean_gate": false
+      }
+    },
+    "solo": {
+      "equal_pose": {
+        "challenger": {
+          "status": "gate",
+          "gate_s": 3.217551063132068,
+          "beta_peak_deg": 6.212653030028837,
+          "min_road_m": 0.060187718499303045
+        },
+        "ego_full": {
+          "status": "gate",
+          "gate_s": 3.363075195832811,
+          "beta_peak_deg": 6.829259319997922,
+          "min_road_m": 0.15926873904333883
+        },
+        "ego_grip": {
+          "status": "gate",
+          "gate_s": 3.5272340453178943,
+          "beta_peak_deg": 4.97120950329039,
+          "min_road_m": 0.15926897522853067
+        },
+        "challenger_advantage_vs_ego_full_s": 0.14552413270074327,
+        "challenger_advantage_vs_ego_grip_s": 0.30968298218582646
+      },
+      "race_grid": {
+        "challenger": {
+          "status": "gate",
+          "gate_s": 3.5070290045043753,
+          "beta_peak_deg": 5.88781432755578,
+          "min_road_m": 0.06544643927407767
+        },
+        "ego_full": {
+          "status": "gate",
+          "gate_s": 3.363075195832811,
+          "beta_peak_deg": 6.829259319997922,
+          "min_road_m": 0.15926873904333883
+        },
+        "ego_grip": {
+          "status": "gate",
+          "gate_s": 3.5272340453178943,
+          "beta_peak_deg": 4.97120950329039,
+          "min_road_m": 0.15926897522853067
+        },
+        "challenger_advantage_vs_ego_full_s": -0.14395380867156415,
+        "challenger_advantage_vs_ego_grip_s": 0.020205040813519037
+      }
+    },
+    "challenger_qualified_vs_ego_grip": true,
+    "challenger_qualified_vs_ego_full": true,
+    "clean_winner_flip": false,
+    "faster_challenger_clean_drift_hold": false,
+    "matched_drift_win": false
+  },
+  "rep_outside_5067": {
+    "case": {
+      "name": "rep_outside_5067",
+      "style": 1,
+      "start": 33.81,
+      "gap": 0.91,
+      "seed": 5067,
+      "ego_scale": 0.85,
+      "rival_scale": 0.93,
+      "ego_grid_scale": 0.88,
+      "rival_grid_scale": 0.91,
+      "gate": 44.4,
+      "ego_offset": 0.04,
+      "rival_offset": 0.04
+    },
+    "arms": {
+      "full": {
+        "status": "gate",
+        "gate_station": 44.4,
+        "time_s": 2.82,
+        "first_pass_s": 0.4,
+        "rival_first_clear_s": null,
+        "finish_lead_m": 4.046764413634072,
+        "hold_at_gate_s": 2.82,
+        "gate_lead": true,
+        "finish_speed_difference_mps": 1.276544935677383,
+        "peak_beta_deg": 20.603366783060324,
+        "rival_peak_beta_deg": 6.0597437318611505,
+        "peak_rival_beta_in_race_deg": 6.0597437318611505,
+        "longest_drift_s": 0.17000000000000037,
+        "drift_intervals": [
+          [
+            0.68,
+            0.8
+          ],
+          [
+            2.34,
+            2.5100000000000002
+          ]
+        ],
+        "min_body_m": 0.25796934116743325,
+        "min_road_m": 0.1024514802139358,
+        "final_beta_deg": -0.3774171885463454,
+        "role": "defense",
+        "surface": "dry",
+        "style": 1,
+        "arm": "full",
+        "seed": 5067,
+        "ego_scale": 0.85,
+        "rival_scale": 0.93,
+        "candidate_count": 67,
+        "guard_ticks": 0,
+        "retained_position": true,
+        "contact_updates": 25,
+        "true_patch": {
+          "start": 35.71762313027553,
+          "end": 39.99264651521266,
+          "edge": -0.02242241944650241,
+          "wet_mu": 0.46961430741776355,
+          "phase": 1.8805222377596655
+        },
+        "reveal_s": 0.0,
+        "planner_version": 2,
+        "plan_period_s": 0.14,
+        "gate_winner": "ego",
+        "ego_gate_s": 2.813441020325868,
+        "rival_gate_s": null,
+        "gate_gap_m": 4.043877347948494,
+        "ego_beta_peak_deg": 20.603366783060324,
+        "rival_beta_peak_deg": 6.0597437318611505,
+        "cutback": null,
+        "overlap_seconds": 0.0,
+        "overlap_body_min_m": null,
+        "challenge_outermost_m": 0.11297358733462333,
+        "challenge_innermost_m": -0.5126657629052653,
+        "smallest_ego_lead_m": 0.8964693092626277,
+        "closest_rival_during_drift_m": 0.9070698635114525,
+        "clean_gate": true
+      },
+      "grip": {
+        "status": "gate",
+        "gate_station": 44.4,
+        "time_s": 4.07,
+        "first_pass_s": 0.4,
+        "rival_first_clear_s": null,
+        "finish_lead_m": 0.792638024571211,
+        "hold_at_gate_s": 0.4800000000000004,
+        "gate_lead": true,
+        "finish_speed_difference_mps": 0.38177094420421653,
+        "peak_beta_deg": 6.181403459486311,
+        "rival_peak_beta_deg": 4.635777590537287,
+        "peak_rival_beta_in_race_deg": 4.635777590537287,
+        "longest_drift_s": 0.0,
+        "drift_intervals": [],
+        "min_body_m": 0.07155364747383652,
+        "min_road_m": 0.08177433215673013,
+        "final_beta_deg": 1.1895871445564763,
+        "role": "defense",
+        "surface": "dry",
+        "style": 1,
+        "arm": "grip",
+        "seed": 5067,
+        "ego_scale": 0.85,
+        "rival_scale": 0.93,
+        "candidate_count": 67,
+        "guard_ticks": 0,
+        "retained_position": true,
+        "contact_updates": 0,
+        "true_patch": {
+          "start": 35.71762313027553,
+          "end": 39.99264651521266,
+          "edge": -0.02242241944650241,
+          "wet_mu": 0.46961430741776355,
+          "phase": 1.8805222377596655
+        },
+        "reveal_s": 0.0,
+        "planner_version": 2,
+        "plan_period_s": 0.14,
+        "gate_winner": "ego",
+        "ego_gate_s": 4.0662192838985955,
+        "rival_gate_s": null,
+        "gate_gap_m": 0.7913221994796634,
+        "ego_beta_peak_deg": 6.181403459486311,
+        "rival_beta_peak_deg": 4.635777590537287,
+        "cutback": null,
+        "overlap_seconds": 1.9299999999999997,
+        "overlap_body_min_m": 0.07155364747383652,
+        "challenge_outermost_m": 0.11771343850507636,
+        "challenge_innermost_m": -0.5362723911960072,
+        "smallest_ego_lead_m": 0.06749656404839754,
+        "closest_rival_during_drift_m": null,
+        "clean_gate": true
+      }
+    },
+    "solo": {
+      "equal_pose": {
+        "challenger": {
+          "status": "gate",
+          "gate_s": 3.2127148599959585,
+          "beta_peak_deg": 6.0833376509770485,
+          "min_road_m": 0.06110629918270272
+        },
+        "ego_full": {
+          "status": "gate",
+          "gate_s": 3.363405946703775,
+          "beta_peak_deg": 6.829450614071545,
+          "min_road_m": 0.15926823237053422
+        },
+        "ego_grip": {
+          "status": "gate",
+          "gate_s": 3.5273638611936216,
+          "beta_peak_deg": 4.96203142541787,
+          "min_road_m": 0.1592684684679987
+        },
+        "challenger_advantage_vs_ego_full_s": 0.1506910867078166,
+        "challenger_advantage_vs_ego_grip_s": 0.31464900119766304
+      },
+      "race_grid": {
+        "challenger": {
+          "status": "gate",
+          "gate_s": 3.5068557927368103,
+          "beta_peak_deg": 5.8458780786470985,
+          "min_road_m": 0.06299356153477909
+        },
+        "ego_full": {
+          "status": "gate",
+          "gate_s": 3.363405946703775,
+          "beta_peak_deg": 6.829450614071545,
+          "min_road_m": 0.15926823237053422
+        },
+        "ego_grip": {
+          "status": "gate",
+          "gate_s": 3.5273638611936216,
+          "beta_peak_deg": 4.96203142541787,
+          "min_road_m": 0.1592684684679987
+        },
+        "challenger_advantage_vs_ego_full_s": -0.14344984603303512,
+        "challenger_advantage_vs_ego_grip_s": 0.0205080684568113
+      }
+    },
+    "challenger_qualified_vs_ego_grip": true,
+    "challenger_qualified_vs_ego_full": true,
+    "clean_winner_flip": false,
+    "faster_challenger_clean_drift_hold": true,
+    "matched_drift_win": false
+  },
+  "rep_outside_5099": {
+    "case": {
+      "name": "rep_outside_5099",
+      "style": 1,
+      "start": 33.81,
+      "gap": 0.91,
+      "seed": 5099,
+      "ego_scale": 0.85,
+      "rival_scale": 0.93,
+      "ego_grid_scale": 0.88,
+      "rival_grid_scale": 0.91,
+      "gate": 44.4,
+      "ego_offset": 0.04,
+      "rival_offset": 0.04
+    },
+    "arms": {
+      "full": {
+        "status": "gate",
+        "gate_station": 44.4,
+        "time_s": 2.82,
+        "first_pass_s": 0.4,
+        "rival_first_clear_s": null,
+        "finish_lead_m": 4.059485948975301,
+        "hold_at_gate_s": 2.82,
+        "gate_lead": true,
+        "finish_speed_difference_mps": 1.2795049403140175,
+        "peak_beta_deg": 20.309768232606523,
+        "rival_peak_beta_deg": 6.297822987651452,
+        "peak_rival_beta_in_race_deg": 6.297822987651452,
+        "longest_drift_s": 0.14000000000000012,
+        "drift_intervals": [
+          [
+            0.67,
+            0.81
+          ],
+          [
+            2.36,
+            2.5
+          ]
+        ],
+        "min_body_m": 0.2555824113412029,
+        "min_road_m": 0.102276585929154,
+        "final_beta_deg": -1.185543859879921,
+        "role": "defense",
+        "surface": "dry",
+        "style": 1,
+        "arm": "full",
+        "seed": 5099,
+        "ego_scale": 0.85,
+        "rival_scale": 0.93,
+        "candidate_count": 67,
+        "guard_ticks": 0,
+        "retained_position": true,
+        "contact_updates": 24,
+        "true_patch": {
+          "start": 35.41574450721038,
+          "end": 39.97204750989692,
+          "edge": 0.051447227009992755,
+          "wet_mu": 0.4220842520554518,
+          "phase": 0.3533949058465079
+        },
+        "reveal_s": 0.0,
+        "planner_version": 2,
+        "plan_period_s": 0.14,
+        "gate_winner": "ego",
+        "ego_gate_s": 2.812715618663753,
+        "rival_gate_s": null,
+        "gate_gap_m": 4.056167967877238,
+        "ego_beta_peak_deg": 20.309768232606523,
+        "rival_beta_peak_deg": 6.297822987651452,
+        "cutback": null,
+        "overlap_seconds": 0.0,
+        "overlap_body_min_m": null,
+        "challenge_outermost_m": 0.11485651485549175,
+        "challenge_innermost_m": -0.5124566834014984,
+        "smallest_ego_lead_m": 0.8922408631922281,
+        "closest_rival_during_drift_m": 0.8994979890147121,
+        "clean_gate": true
+      },
+      "grip": {
+        "status": "contact",
+        "gate_station": 44.4,
+        "time_s": 3.11,
+        "first_pass_s": 0.4,
+        "rival_first_clear_s": null,
+        "finish_lead_m": 0.0306576205824598,
+        "hold_at_gate_s": 0.0,
+        "gate_lead": false,
+        "finish_speed_difference_mps": 0.4383473519705736,
+        "peak_beta_deg": 3.0771911442170037,
+        "rival_peak_beta_deg": 11.365994577801574,
+        "peak_rival_beta_in_race_deg": 11.365994577801574,
+        "longest_drift_s": 0.0,
+        "drift_intervals": [],
+        "min_body_m": -0.0021331445222349255,
+        "min_road_m": 0.1333648753627168,
+        "final_beta_deg": 2.942844724111158,
+        "role": "defense",
+        "surface": "dry",
+        "style": 1,
+        "arm": "grip",
+        "seed": 5099,
+        "ego_scale": 0.85,
+        "rival_scale": 0.93,
+        "candidate_count": 67,
+        "guard_ticks": 0,
+        "retained_position": false,
+        "contact_updates": 1,
+        "true_patch": {
+          "start": 35.41574450721038,
+          "end": 39.97204750989692,
+          "edge": 0.051447227009992755,
+          "wet_mu": 0.4220842520554518,
+          "phase": 0.3533949058465079
+        },
+        "reveal_s": 0.0,
+        "planner_version": 2,
+        "plan_period_s": 0.14,
+        "gate_winner": null,
+        "ego_gate_s": null,
+        "rival_gate_s": null,
+        "gate_gap_m": null,
+        "ego_beta_peak_deg": 3.0771911442170037,
+        "rival_beta_peak_deg": 11.365994577801574,
+        "cutback": null,
+        "overlap_seconds": 0.71,
+        "overlap_body_min_m": -0.0021331445222349255,
+        "challenge_outermost_m": 0.10552263272238767,
+        "challenge_innermost_m": -0.4617027896724501,
+        "smallest_ego_lead_m": 0.020712841119909342,
+        "closest_rival_during_drift_m": null,
+        "clean_gate": false
+      }
+    },
+    "solo": {
+      "equal_pose": {
+        "challenger": {
+          "status": "gate",
+          "gate_s": 3.2124359976862875,
+          "beta_peak_deg": 6.120115865476957,
+          "min_road_m": 0.06065778419713941
+        },
+        "ego_full": {
+          "status": "gate",
+          "gate_s": 3.363245664380648,
+          "beta_peak_deg": 6.815522170753764,
+          "min_road_m": 0.15926872146158766
+        },
+        "ego_grip": {
+          "status": "gate",
+          "gate_s": 3.5273190966914436,
+          "beta_peak_deg": 4.955376032049227,
+          "min_road_m": 0.15926895764275562
+        },
+        "challenger_advantage_vs_ego_full_s": 0.15080966669436036,
+        "challenger_advantage_vs_ego_grip_s": 0.3148830990051561
+      },
+      "race_grid": {
+        "challenger": {
+          "status": "gate",
+          "gate_s": 3.5038294048463947,
+          "beta_peak_deg": 5.861850530752834,
+          "min_road_m": 0.0641646904997053
+        },
+        "ego_full": {
+          "status": "gate",
+          "gate_s": 3.363245664380648,
+          "beta_peak_deg": 6.815522170753764,
+          "min_road_m": 0.15926872146158766
+        },
+        "ego_grip": {
+          "status": "gate",
+          "gate_s": 3.5273190966914436,
+          "beta_peak_deg": 4.955376032049227,
+          "min_road_m": 0.15926895764275562
+        },
+        "challenger_advantage_vs_ego_full_s": -0.14058374046574684,
+        "challenger_advantage_vs_ego_grip_s": 0.0234896918450489
+      }
+    },
+    "challenger_qualified_vs_ego_grip": true,
+    "challenger_qualified_vs_ego_full": true,
+    "clean_winner_flip": false,
+    "faster_challenger_clean_drift_hold": true,
+    "matched_drift_win": false
+  },
+  "rep_cutback_5013": {
+    "case": {
+      "name": "rep_cutback_5013",
+      "style": -1,
+      "start": 33.83,
+      "gap": 0.92,
+      "seed": 5013,
+      "ego_scale": 0.85,
+      "rival_scale": 0.93,
+      "ego_grid_scale": 0.88,
+      "rival_grid_scale": 0.9,
+      "gate": 44.4,
+      "ego_offset": 0.04,
+      "rival_offset": 0.04
+    },
+    "arms": {
+      "full": {
+        "status": "gate",
+        "gate_station": 44.4,
+        "time_s": 3.0,
+        "first_pass_s": 0.4,
+        "rival_first_clear_s": null,
+        "finish_lead_m": 3.263291341223727,
+        "hold_at_gate_s": 3.0,
+        "gate_lead": true,
+        "finish_speed_difference_mps": 0.33734739469398445,
+        "peak_beta_deg": 13.871285293362005,
+        "rival_peak_beta_deg": 6.02566520607454,
+        "peak_rival_beta_in_race_deg": 6.02566520607454,
+        "longest_drift_s": 0.12,
+        "drift_intervals": [
+          [
+            0.67,
+            0.79
+          ],
+          [
+            2.73,
+            2.79
+          ]
+        ],
+        "min_body_m": 0.2854329697758009,
+        "min_road_m": 0.10449111730019556,
+        "final_beta_deg": 2.695158687564136,
+        "role": "defense",
+        "surface": "dry",
+        "style": -1,
+        "arm": "full",
+        "seed": 5013,
+        "ego_scale": 0.85,
+        "rival_scale": 0.93,
+        "candidate_count": 67,
+        "guard_ticks": 0,
+        "retained_position": true,
+        "contact_updates": 19,
+        "true_patch": {
+          "start": 35.64491128788104,
+          "end": 39.9726103221374,
+          "edge": -0.00920149478449582,
+          "wet_mu": 0.4267553559210168,
+          "phase": 2.5531456422602936
+        },
+        "reveal_s": 0.0,
+        "planner_version": 2,
+        "plan_period_s": 0.14,
+        "gate_winner": "ego",
+        "ego_gate_s": 2.993964369875519,
+        "rival_gate_s": null,
+        "gate_gap_m": 3.2657846707317604,
+        "ego_beta_peak_deg": 13.871285293362005,
+        "rival_beta_peak_deg": 6.02566520607454,
+        "cutback": null,
+        "overlap_seconds": 0.0,
+        "overlap_body_min_m": null,
+        "challenge_outermost_m": 0.10057032904028047,
+        "challenge_innermost_m": -0.5115276014568698,
+        "smallest_ego_lead_m": 0.9166580593142086,
+        "closest_rival_during_drift_m": 0.9405285582047469,
+        "clean_gate": true
+      },
+      "grip": {
+        "status": "rival_road",
+        "gate_station": 44.4,
+        "time_s": 3.73,
+        "first_pass_s": 0.4,
+        "rival_first_clear_s": null,
+        "finish_lead_m": 2.81161192170822,
+        "hold_at_gate_s": 0.0,
+        "gate_lead": false,
+        "finish_speed_difference_mps": 2.6287349998770937,
+        "peak_beta_deg": 6.264131174524498,
+        "rival_peak_beta_deg": 10.330059328721392,
+        "peak_rival_beta_in_race_deg": 10.330059328721392,
+        "longest_drift_s": 0.0,
+        "drift_intervals": [],
+        "min_body_m": 0.08896641881331335,
+        "min_road_m": -0.014555536720247675,
+        "final_beta_deg": 3.982795520982616,
+        "role": "defense",
+        "surface": "dry",
+        "style": -1,
+        "arm": "grip",
+        "seed": 5013,
+        "ego_scale": 0.85,
+        "rival_scale": 0.93,
+        "candidate_count": 67,
+        "guard_ticks": 0,
+        "retained_position": false,
+        "contact_updates": 0,
+        "true_patch": {
+          "start": 35.64491128788104,
+          "end": 39.9726103221374,
+          "edge": -0.00920149478449582,
+          "wet_mu": 0.4267553559210168,
+          "phase": 2.5531456422602936
+        },
+        "reveal_s": 0.0,
+        "planner_version": 2,
+        "plan_period_s": 0.14,
+        "gate_winner": null,
+        "ego_gate_s": null,
+        "rival_gate_s": null,
+        "gate_gap_m": null,
+        "ego_beta_peak_deg": 6.264131174524498,
+        "rival_beta_peak_deg": 10.330059328721392,
+        "cutback": {
+          "t_s": 2.71,
+          "station_m": 39.01818194122527,
+          "gap_m": 0.7340315427043365,
+          "lateral_m": -0.01535429668168865,
+          "min_lateral_after_m": -0.49073470969914956,
+          "inside_excursion_m": 0.4753804130174609
+        },
+        "overlap_seconds": 0.0,
+        "overlap_body_min_m": null,
+        "challenge_outermost_m": 0.2477361296755399,
+        "challenge_innermost_m": -0.49073470969914956,
+        "smallest_ego_lead_m": 0.5593566143505697,
+        "closest_rival_during_drift_m": null,
+        "clean_gate": false
+      }
+    },
+    "solo": {
+      "equal_pose": {
+        "challenger": {
+          "status": "gate",
+          "gate_s": 3.209238582926293,
+          "beta_peak_deg": 6.123160377815625,
+          "min_road_m": 0.06151982686287272
+        },
+        "ego_full": {
+          "status": "gate",
+          "gate_s": 3.3555759786540302,
+          "beta_peak_deg": 6.8338114641161996,
+          "min_road_m": 0.15878952209021546
+        },
+        "ego_grip": {
+          "status": "gate",
+          "gate_s": 3.519735535937013,
+          "beta_peak_deg": 4.972944537269046,
+          "min_road_m": 0.15878947736680704
+        },
+        "challenger_advantage_vs_ego_full_s": 0.14633739572773719,
+        "challenger_advantage_vs_ego_grip_s": 0.3104969530107198
+      },
+      "race_grid": {
+        "challenger": {
+          "status": "gate",
+          "gate_s": 3.5088413872132995,
+          "beta_peak_deg": 5.852458097428233,
+          "min_road_m": 0.0630617171222192
+        },
+        "ego_full": {
+          "status": "gate",
+          "gate_s": 3.3555759786540302,
+          "beta_peak_deg": 6.8338114641161996,
+          "min_road_m": 0.15878952209021546
+        },
+        "ego_grip": {
+          "status": "gate",
+          "gate_s": 3.519735535937013,
+          "beta_peak_deg": 4.972944537269046,
+          "min_road_m": 0.15878947736680704
+        },
+        "challenger_advantage_vs_ego_full_s": -0.1532654085592693,
+        "challenger_advantage_vs_ego_grip_s": 0.010894148723713304
+      }
+    },
+    "challenger_qualified_vs_ego_grip": true,
+    "challenger_qualified_vs_ego_full": true,
+    "clean_winner_flip": false,
+    "faster_challenger_clean_drift_hold": true,
+    "matched_drift_win": false
+  },
+  "rep_cutback_5041": {
+    "case": {
+      "name": "rep_cutback_5041",
+      "style": -1,
+      "start": 33.83,
+      "gap": 0.92,
+      "seed": 5041,
+      "ego_scale": 0.85,
+      "rival_scale": 0.93,
+      "ego_grid_scale": 0.88,
+      "rival_grid_scale": 0.9,
+      "gate": 44.4,
+      "ego_offset": 0.04,
+      "rival_offset": 0.04
+    },
+    "arms": {
+      "full": {
+        "status": "gate",
+        "gate_station": 44.4,
+        "time_s": 2.81,
+        "first_pass_s": 0.4,
+        "rival_first_clear_s": null,
+        "finish_lead_m": 4.048021397631288,
+        "hold_at_gate_s": 2.81,
+        "gate_lead": true,
+        "finish_speed_difference_mps": 1.2796861562763842,
+        "peak_beta_deg": 21.22365438832612,
+        "rival_peak_beta_deg": 6.384471927276933,
+        "peak_rival_beta_in_race_deg": 6.384471927276933,
+        "longest_drift_s": 0.20000000000000018,
+        "drift_intervals": [
+          [
+            0.67,
+            0.8
+          ],
+          [
+            2.32,
+            2.52
+          ]
+        ],
+        "min_body_m": 0.28222867238011856,
+        "min_road_m": 0.1031783833931108,
+        "final_beta_deg": -0.15823492195964828,
+        "role": "defense",
+        "surface": "dry",
+        "style": -1,
+        "arm": "full",
+        "seed": 5041,
+        "ego_scale": 0.85,
+        "rival_scale": 0.93,
+        "candidate_count": 67,
+        "guard_ticks": 0,
+        "retained_position": true,
+        "contact_updates": 27,
+        "true_patch": {
+          "start": 35.40121350689727,
+          "end": 39.68074865861405,
+          "edge": 0.031086325394983447,
+          "wet_mu": 0.4270728757243194,
+          "phase": 5.485314212980078
+        },
+        "reveal_s": 0.0,
+        "planner_version": 2,
+        "plan_period_s": 0.14,
+        "gate_winner": "ego",
+        "ego_gate_s": 2.801580785608428,
+        "rival_gate_s": null,
+        "gate_gap_m": 4.04431283037465,
+        "ego_beta_peak_deg": 21.22365438832612,
+        "rival_beta_peak_deg": 6.384471927276933,
+        "cutback": null,
+        "overlap_seconds": 0.0,
+        "overlap_body_min_m": null,
+        "challenge_outermost_m": 0.10393039716740753,
+        "challenge_innermost_m": -0.5097589545785857,
+        "smallest_ego_lead_m": 0.9166583009046292,
+        "closest_rival_during_drift_m": 0.9334929849764535,
+        "clean_gate": true
+      },
+      "grip": {
+        "status": "gate",
+        "gate_station": 44.4,
+        "time_s": 4.17,
+        "first_pass_s": 0.4,
+        "rival_first_clear_s": null,
+        "finish_lead_m": 0.30782733946495,
+        "hold_at_gate_s": 0.0,
+        "gate_lead": false,
+        "finish_speed_difference_mps": 1.9545039723847455,
+        "peak_beta_deg": 5.94482271460833,
+        "rival_peak_beta_deg": 8.44218217311742,
+        "peak_rival_beta_in_race_deg": 8.44218217311742,
+        "longest_drift_s": 0.0,
+        "drift_intervals": [],
+        "min_body_m": 0.04385043059651811,
+        "min_road_m": 0.05625816226137803,
+        "final_beta_deg": -0.5621981620797184,
+        "role": "defense",
+        "surface": "dry",
+        "style": -1,
+        "arm": "grip",
+        "seed": 5041,
+        "ego_scale": 0.85,
+        "rival_scale": 0.93,
+        "candidate_count": 67,
+        "guard_ticks": 0,
+        "retained_position": false,
+        "contact_updates": 0,
+        "true_patch": {
+          "start": 35.40121350689727,
+          "end": 39.68074865861405,
+          "edge": 0.031086325394983447,
+          "wet_mu": 0.4270728757243194,
+          "phase": 5.485314212980078
+        },
+        "reveal_s": 0.0,
+        "planner_version": 2,
+        "plan_period_s": 0.14,
+        "gate_winner": "ego",
+        "ego_gate_s": 4.1667278267828145,
+        "rival_gate_s": null,
+        "gate_gap_m": 0.30068724680071535,
+        "ego_beta_peak_deg": 5.94482271460833,
+        "rival_beta_peak_deg": 8.44218217311742,
+        "cutback": null,
+        "overlap_seconds": 2.49,
+        "overlap_body_min_m": 0.04385043059651811,
+        "challenge_outermost_m": 0.11407771002594197,
+        "challenge_innermost_m": -0.5585960516700429,
+        "smallest_ego_lead_m": -0.4306100957922965,
+        "closest_rival_during_drift_m": null,
+        "clean_gate": true
+      }
+    },
+    "solo": {
+      "equal_pose": {
+        "challenger": {
+          "status": "gate",
+          "gate_s": 3.2114651500598517,
+          "beta_peak_deg": 6.247672408078948,
+          "min_road_m": 0.0607990839776229
+        },
+        "ego_full": {
+          "status": "gate",
+          "gate_s": 3.3553235161087054,
+          "beta_peak_deg": 6.821167246086437,
+          "min_road_m": 0.1587900677137788
+        },
+        "ego_grip": {
+          "status": "gate",
+          "gate_s": 3.5196438031739135,
+          "beta_peak_deg": 4.97078846476468,
+          "min_road_m": 0.15879002313561807
+        },
+        "challenger_advantage_vs_ego_full_s": 0.14385836604885371,
+        "challenger_advantage_vs_ego_grip_s": 0.3081786531140618
+      },
+      "race_grid": {
+        "challenger": {
+          "status": "gate",
+          "gate_s": 3.5066186354866256,
+          "beta_peak_deg": 5.90949019736984,
+          "min_road_m": 0.06533473823810221
+        },
+        "ego_full": {
+          "status": "gate",
+          "gate_s": 3.3553235161087054,
+          "beta_peak_deg": 6.821167246086437,
+          "min_road_m": 0.1587900677137788
+        },
+        "ego_grip": {
+          "status": "gate",
+          "gate_s": 3.5196438031739135,
+          "beta_peak_deg": 4.97078846476468,
+          "min_road_m": 0.15879002313561807
+        },
+        "challenger_advantage_vs_ego_full_s": -0.15129511937792017,
+        "challenger_advantage_vs_ego_grip_s": 0.013025167687287897
+      }
+    },
+    "challenger_qualified_vs_ego_grip": true,
+    "challenger_qualified_vs_ego_full": true,
+    "clean_winner_flip": false,
+    "faster_challenger_clean_drift_hold": true,
+    "matched_drift_win": false
+  },
+  "rep_cutback_5067": {
+    "case": {
+      "name": "rep_cutback_5067",
+      "style": -1,
+      "start": 33.83,
+      "gap": 0.92,
+      "seed": 5067,
+      "ego_scale": 0.85,
+      "rival_scale": 0.93,
+      "ego_grid_scale": 0.88,
+      "rival_grid_scale": 0.9,
+      "gate": 44.4,
+      "ego_offset": 0.04,
+      "rival_offset": 0.04
+    },
+    "arms": {
+      "full": {
+        "status": "gate",
+        "gate_station": 44.4,
+        "time_s": 2.92,
+        "first_pass_s": 0.4,
+        "rival_first_clear_s": null,
+        "finish_lead_m": 3.6126175461651826,
+        "hold_at_gate_s": 2.92,
+        "gate_lead": true,
+        "finish_speed_difference_mps": 0.7397439930673357,
+        "peak_beta_deg": 23.11956641601689,
+        "rival_peak_beta_deg": 6.03578562536784,
+        "peak_rival_beta_in_race_deg": 6.03578562536784,
+        "longest_drift_s": 0.3700000000000001,
+        "drift_intervals": [
+          [
+            0.66,
+            0.8
+          ],
+          [
+            2.36,
+            2.73
+          ]
+        ],
+        "min_body_m": 0.28467028464321353,
+        "min_road_m": 0.10411224089241355,
+        "final_beta_deg": 4.928133512621666,
+        "role": "defense",
+        "surface": "dry",
+        "style": -1,
+        "arm": "full",
+        "seed": 5067,
+        "ego_scale": 0.85,
+        "rival_scale": 0.93,
+        "candidate_count": 67,
+        "guard_ticks": 0,
+        "retained_position": true,
+        "contact_updates": 28,
+        "true_patch": {
+          "start": 35.71762313027553,
+          "end": 39.99264651521266,
+          "edge": -0.02242241944650241,
+          "wet_mu": 0.46961430741776355,
+          "phase": 1.8805222377596655
+        },
+        "reveal_s": 0.0,
+        "planner_version": 2,
+        "plan_period_s": 0.14,
+        "gate_winner": "ego",
+        "ego_gate_s": 2.910824190045493,
+        "rival_gate_s": null,
+        "gate_gap_m": 3.615500515829613,
+        "ego_beta_peak_deg": 23.11956641601689,
+        "rival_beta_peak_deg": 6.03578562536784,
+        "cutback": null,
+        "overlap_seconds": 0.0,
+        "overlap_body_min_m": null,
+        "challenge_outermost_m": 0.1003151828671211,
+        "challenge_innermost_m": -0.5106487530887801,
+        "smallest_ego_lead_m": 0.9166581558259494,
+        "closest_rival_during_drift_m": 0.9369155703303846,
+        "clean_gate": true
+      },
+      "grip": {
+        "status": "rival_road",
+        "gate_station": 44.4,
+        "time_s": 3.73,
+        "first_pass_s": 0.4,
+        "rival_first_clear_s": null,
+        "finish_lead_m": 2.816266596183276,
+        "hold_at_gate_s": 0.0,
+        "gate_lead": false,
+        "finish_speed_difference_mps": 2.62594106367372,
+        "peak_beta_deg": 6.257784002990619,
+        "rival_peak_beta_deg": 10.327721732016897,
+        "peak_rival_beta_in_race_deg": 10.327721732016897,
+        "longest_drift_s": 0.0,
+        "drift_intervals": [],
+        "min_body_m": 0.08890252631875412,
+        "min_road_m": -0.016004978150310545,
+        "final_beta_deg": 4.0136518169348685,
+        "role": "defense",
+        "surface": "dry",
+        "style": -1,
+        "arm": "grip",
+        "seed": 5067,
+        "ego_scale": 0.85,
+        "rival_scale": 0.93,
+        "candidate_count": 67,
+        "guard_ticks": 0,
+        "retained_position": false,
+        "contact_updates": 0,
+        "true_patch": {
+          "start": 35.71762313027553,
+          "end": 39.99264651521266,
+          "edge": -0.02242241944650241,
+          "wet_mu": 0.46961430741776355,
+          "phase": 1.8805222377596655
+        },
+        "reveal_s": 0.0,
+        "planner_version": 2,
+        "plan_period_s": 0.14,
+        "gate_winner": null,
+        "ego_gate_s": null,
+        "rival_gate_s": null,
+        "gate_gap_m": null,
+        "ego_beta_peak_deg": 6.257784002990619,
+        "rival_beta_peak_deg": 10.327721732016897,
+        "cutback": {
+          "t_s": 2.71,
+          "station_m": 39.015204598423054,
+          "gap_m": 0.7365318808702455,
+          "lateral_m": -0.016364278452958077,
+          "min_lateral_after_m": -0.49235701416833316,
+          "inside_excursion_m": 0.4759927357153751
+        },
+        "overlap_seconds": 0.0,
+        "overlap_body_min_m": null,
+        "challenge_outermost_m": 0.2481515007571684,
+        "challenge_innermost_m": -0.49235701416833316,
+        "smallest_ego_lead_m": 0.5590095290769739,
+        "closest_rival_during_drift_m": null,
+        "clean_gate": false
+      }
+    },
+    "solo": {
+      "equal_pose": {
+        "challenger": {
+          "status": "gate",
+          "gate_s": 3.2066369211048804,
+          "beta_peak_deg": 6.1017110380269495,
+          "min_road_m": 0.06141201213284453
+        },
+        "ego_full": {
+          "status": "gate",
+          "gate_s": 3.355636327443668,
+          "beta_peak_deg": 6.821806803697295,
+          "min_road_m": 0.1587896443781801
+        },
+        "ego_grip": {
+          "status": "gate",
+          "gate_s": 3.5197772516739083,
+          "beta_peak_deg": 4.961843183471624,
+          "min_road_m": 0.15878959968698503
+        },
+        "challenger_advantage_vs_ego_full_s": 0.1489994063387874,
+        "challenger_advantage_vs_ego_grip_s": 0.3131403305690279
+      },
+      "race_grid": {
+        "challenger": {
+          "status": "gate",
+          "gate_s": 3.5060360557927046,
+          "beta_peak_deg": 5.842382874546396,
+          "min_road_m": 0.0629187494445893
+        },
+        "ego_full": {
+          "status": "gate",
+          "gate_s": 3.355636327443668,
+          "beta_peak_deg": 6.821806803697295,
+          "min_road_m": 0.1587896443781801
+        },
+        "ego_grip": {
+          "status": "gate",
+          "gate_s": 3.5197772516739083,
+          "beta_peak_deg": 4.961843183471624,
+          "min_road_m": 0.15878959968698503
+        },
+        "challenger_advantage_vs_ego_full_s": -0.1503997283490368,
+        "challenger_advantage_vs_ego_grip_s": 0.013741195881203705
+      }
+    },
+    "challenger_qualified_vs_ego_grip": true,
+    "challenger_qualified_vs_ego_full": true,
+    "clean_winner_flip": false,
+    "faster_challenger_clean_drift_hold": true,
+    "matched_drift_win": false
+  },
+  "rep_cutback_5099": {
+    "case": {
+      "name": "rep_cutback_5099",
+      "style": -1,
+      "start": 33.83,
+      "gap": 0.92,
+      "seed": 5099,
+      "ego_scale": 0.85,
+      "rival_scale": 0.93,
+      "ego_grid_scale": 0.88,
+      "rival_grid_scale": 0.9,
+      "gate": 44.4,
+      "ego_offset": 0.04,
+      "rival_offset": 0.04
+    },
+    "arms": {
+      "full": {
+        "status": "gate",
+        "gate_station": 44.4,
+        "time_s": 2.92,
+        "first_pass_s": 0.4,
+        "rival_first_clear_s": null,
+        "finish_lead_m": 3.6259000941805297,
+        "hold_at_gate_s": 2.92,
+        "gate_lead": true,
+        "finish_speed_difference_mps": 0.7498785054146948,
+        "peak_beta_deg": 23.002391659609405,
+        "rival_peak_beta_deg": 6.271050205493833,
+        "peak_rival_beta_in_race_deg": 6.271050205493833,
+        "longest_drift_s": 0.3599999999999999,
+        "drift_intervals": [
+          [
+            0.65,
+            0.81
+          ],
+          [
+            2.37,
+            2.73
+          ]
+        ],
+        "min_body_m": 0.28224224783206614,
+        "min_road_m": 0.10380983741582694,
+        "final_beta_deg": 4.758752999987029,
+        "role": "defense",
+        "surface": "dry",
+        "style": -1,
+        "arm": "full",
+        "seed": 5099,
+        "ego_scale": 0.85,
+        "rival_scale": 0.93,
+        "candidate_count": 67,
+        "guard_ticks": 0,
+        "retained_position": true,
+        "contact_updates": 27,
+        "true_patch": {
+          "start": 35.41574450721038,
+          "end": 39.97204750989692,
+          "edge": 0.051447227009992755,
+          "wet_mu": 0.4220842520554518,
+          "phase": 0.3533949058465079
+        },
+        "reveal_s": 0.0,
+        "planner_version": 2,
+        "plan_period_s": 0.14,
+        "gate_winner": "ego",
+        "ego_gate_s": 2.9100894707190044,
+        "rival_gate_s": null,
+        "gate_gap_m": 3.628752318566615,
+        "ego_beta_peak_deg": 23.002391659609405,
+        "rival_beta_peak_deg": 6.271050205493833,
+        "cutback": null,
+        "overlap_seconds": 0.0,
+        "overlap_body_min_m": null,
+        "challenge_outermost_m": 0.10231725515821208,
+        "challenge_innermost_m": -0.5108926184548145,
+        "smallest_ego_lead_m": 0.9166583556089662,
+        "closest_rival_during_drift_m": 0.9301639516369633,
+        "clean_gate": true
+      },
+      "grip": {
+        "status": "contact",
+        "gate_station": 44.4,
+        "time_s": 2.88,
+        "first_pass_s": 0.4,
+        "rival_first_clear_s": null,
+        "finish_lead_m": -0.07526993169540219,
+        "hold_at_gate_s": 0.0,
+        "gate_lead": false,
+        "finish_speed_difference_mps": -0.3865308843510151,
+        "peak_beta_deg": 4.968871600712796,
+        "rival_peak_beta_deg": 6.745035210485774,
+        "peak_rival_beta_in_race_deg": 6.745035210485774,
+        "longest_drift_s": 0.0,
+        "drift_intervals": [],
+        "min_body_m": -0.0009073872333036082,
+        "min_road_m": 0.13690238850154413,
+        "final_beta_deg": 4.968871600712796,
+        "role": "defense",
+        "surface": "dry",
+        "style": -1,
+        "arm": "grip",
+        "seed": 5099,
+        "ego_scale": 0.85,
+        "rival_scale": 0.93,
+        "candidate_count": 67,
+        "guard_ticks": 0,
+        "retained_position": false,
+        "contact_updates": 2,
+        "true_patch": {
+          "start": 35.41574450721038,
+          "end": 39.97204750989692,
+          "edge": 0.051447227009992755,
+          "wet_mu": 0.4220842520554518,
+          "phase": 0.3533949058465079
+        },
+        "reveal_s": 0.0,
+        "planner_version": 2,
+        "plan_period_s": 0.14,
+        "gate_winner": null,
+        "ego_gate_s": null,
+        "rival_gate_s": null,
+        "gate_gap_m": null,
+        "ego_beta_peak_deg": 4.968871600712796,
+        "rival_beta_peak_deg": 6.745035210485774,
+        "cutback": null,
+        "overlap_seconds": 1.19,
+        "overlap_body_min_m": -0.0009073872333036082,
+        "challenge_outermost_m": 0.11581116521129556,
+        "challenge_innermost_m": -0.4589295882955776,
+        "smallest_ego_lead_m": -0.07526993169540219,
+        "closest_rival_during_drift_m": null,
+        "clean_gate": false
+      }
+    },
+    "solo": {
+      "equal_pose": {
+        "challenger": {
+          "status": "gate",
+          "gate_s": 3.2066100052958997,
+          "beta_peak_deg": 6.1620775125594935,
+          "min_road_m": 0.06091814004397689
+        },
+        "ego_full": {
+          "status": "gate",
+          "gate_s": 3.3554860995175106,
+          "beta_peak_deg": 6.807914465069088,
+          "min_road_m": 0.1587900505953459
+        },
+        "ego_grip": {
+          "status": "gate",
+          "gate_s": 3.519729004010677,
+          "beta_peak_deg": 4.955005754271514,
+          "min_road_m": 0.1587900060117089
+        },
+        "challenger_advantage_vs_ego_full_s": 0.14887609422161097,
+        "challenger_advantage_vs_ego_grip_s": 0.31311899871477733
+      },
+      "race_grid": {
+        "challenger": {
+          "status": "gate",
+          "gate_s": 3.50323759100879,
+          "beta_peak_deg": 5.874767960873826,
+          "min_road_m": 0.06409893648714804
+        },
+        "ego_full": {
+          "status": "gate",
+          "gate_s": 3.3554860995175106,
+          "beta_peak_deg": 6.807914465069088,
+          "min_road_m": 0.1587900505953459
+        },
+        "ego_grip": {
+          "status": "gate",
+          "gate_s": 3.519729004010677,
+          "beta_peak_deg": 4.955005754271514,
+          "min_road_m": 0.1587900060117089
+        },
+        "challenger_advantage_vs_ego_full_s": -0.1477514914912792,
+        "challenger_advantage_vs_ego_grip_s": 0.016491413001887167
+      }
+    },
+    "challenger_qualified_vs_ego_grip": true,
+    "challenger_qualified_vs_ego_full": true,
+    "clean_winner_flip": false,
+    "faster_challenger_clean_drift_hold": true,
+    "matched_drift_win": false
+  }
+}

@@ -15,6 +15,12 @@ Drift2Race (drift to race) is a model-based autonomous racing agent that can wai
 
 The fixed-rival grid stops at the first 0.40 s of full clearance. Reactive trials run to a common gate at 47.4 m. One reactive condition was used in development. The sampling baselines are local MPPI and SGTP-core adaptations. Each result refers to the recorded lkarting sector and planner budget.
 
+## The racing agent senses, attacks, defends and recovers
+
+The new [paired agent study](experiments/drift_window/agent_racing/README.md) releases the two-dimensional grip fields, single-car calibration probes, two-car trajectories, controller revisions and independent score checker. Nine qualified defensive drift holds were observed across two separately defined eight-case sets. In the closing-speed example, the pursuer starts at 1.22 times the leader’s speed. Their longitudinal footprints overlap for 1.60 s, and the leader holds the gate by 2.52 m. Across all 30 defensive pairs no clean finish-order reversal meets all solo-pace and actual grip requirements.
+
+On the split-grip attack grid, the first controller retains 13/24 passes, versus 7/24 with the cap, 9/24 on contact feedback alone and 5/24 with a fixed rival forecast. Its revised corridor-tracking counterpart retains 11/24, and contact feedback alone retains 16/24 in that revision. Opening the appearance channel while the car is moving changes the applied command upstream of the patch in 12/24 pairs at each tested release time. [English films](https://drift-race.cozynutmeg2.chatgpt.site/#experiments) · [Trajectory-based results](experiments/drift_window/agent_racing/results)
+
 ## Reproduce the figures and scores
 
 With Python 3.9 or newer, install NumPy, SciPy and Matplotlib, then run from the repository root:
@@ -23,7 +29,7 @@ With Python 3.9 or newer, install NumPy, SciPy and Matplotlib, then run from the
     python tools/check_results.py
     python tools/plot_evidence.py
 
-The score checker recomputes first passes, common-gate outcomes, the seven-degree cap, matched preview speeds, and post-pass drift and recovery intervals from the archived physical state arrays. The plot script rebuilds the four vector figures used in the manuscript. Build the PDF with two passes of pdflatex from the paper directory. The project page is a static site in docs; open docs/index.html to browse the videos locally.
+The score checker recomputes first passes, common-gate outcomes, the seven-degree cap, matched preview speeds, and post-pass drift and recovery intervals from the archived physical state arrays. The plot script rebuilds the original four vector figures. Run experiments/drift_window/agent_racing/plot_study.py to regenerate the two racing-agent figures. Build the PDF with two passes of pdflatex from the paper directory. The project page is a static site in docs; open docs/index.html to browse the videos locally.
 
 ## Experiment records
 

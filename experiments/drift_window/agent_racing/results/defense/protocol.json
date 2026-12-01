@@ -1,0 +1,104 @@
+{
+  "phase": "evaluation",
+  "cases": [
+    {
+      "name": "eval_outside_92",
+      "style": 1,
+      "start": 33.835,
+      "gap": 0.925,
+      "seed": 2091,
+      "ego_scale": 0.848,
+      "rival_scale": 0.9,
+      "ego_grid_scale": 0.88,
+      "rival_grid_scale": 0.9,
+      "gate": 44.4,
+      "ego_offset": 0.042,
+      "rival_offset": 0.042
+    },
+    {
+      "name": "eval_outside_85",
+      "style": 1,
+      "start": 33.755,
+      "gap": 0.855,
+      "seed": 2094,
+      "ego_scale": 0.845,
+      "rival_scale": 0.915,
+      "ego_grid_scale": 0.88,
+      "rival_grid_scale": 0.895,
+      "gate": 44.4,
+      "ego_offset": 0.047,
+      "rival_offset": 0.041
+    },
+    {
+      "name": "eval_cutback_94",
+      "style": -1,
+      "start": 33.805,
+      "gap": 0.945,
+      "seed": 2098,
+      "ego_scale": 0.851,
+      "rival_scale": 0.903,
+      "ego_grid_scale": 0.885,
+      "rival_grid_scale": 0.902,
+      "gate": 44.4,
+      "ego_offset": 0.045,
+      "rival_offset": 0.041
+    },
+    {
+      "name": "eval_cutback_76",
+      "style": -1,
+      "start": 35.545,
+      "gap": 0.765,
+      "seed": 2102,
+      "ego_scale": 0.9,
+      "rival_scale": 0.902,
+      "ego_grid_scale": 0.872,
+      "rival_grid_scale": 0.843,
+      "gate": 44.4,
+      "ego_offset": 0.078,
+      "rival_offset": 0.075
+    },
+    {
+      "name": "eval_outside_90_extended",
+      "style": 1,
+      "start": 33.825,
+      "gap": 0.905,
+      "seed": 2117,
+      "ego_scale": 0.858,
+      "rival_scale": 0.917,
+      "ego_grid_scale": 0.878,
+      "rival_grid_scale": 0.895,
+      "gate": 47.4,
+      "ego_offset": 0.035,
+      "rival_offset": 0.037
+    },
+    {
+      "name": "eval_cutback_78_extended",
+      "style": -1,
+      "start": 38.635,
+      "gap": 0.785,
+      "seed": 2121,
+      "ego_scale": 0.83,
+      "rival_scale": 0.914,
+      "ego_grid_scale": 0.826,
+      "rival_grid_scale": 0.868,
+      "gate": 47.4,
+      "ego_offset": 0.375,
+      "rival_offset": 0.411
+    }
+  ],
+  "matched_arms": [
+    "full",
+    "grip"
+  ],
+  "source_sha256": {
+    "defense.py": "0ee7debb4e68b7c0f353b6fb4071cf3f6b94bb5460a2a544b08343c79e4379eb",
+    "defense_policy.py": "b55ddecdade47aeec0c641fb47633774e5bcfbcff5d27f8c6f0b74a5cfba71b8",
+    "engine.py": "4099743c5419bf8a6a54061ec80823a75bc1dbc94d3433779a0baa2b8f4f4d14",
+    "surface.py": "8af8e1a9f545635cf10ccc8a160c02b46bb31e5b2137dc7a5771379f7b37e9bc"
+  },
+  "minimum_pace_advantage_s": 0.03,
+  "gate_order_tolerance_m": 0.02,
+  "beta_limit_deg": 7.0,
+  "minimum_drift_duration_s": 0.12,
+  "maximum_rival_gap_during_drift_m": 1.25
+}

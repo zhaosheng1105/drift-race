@@ -1,0 +1,624 @@
+{
+  "phase": "fixed development diagnostics",
+  "conditions": {
+    "beta_deg": 7.0,
+    "yaw_error_rad_s": 0.65,
+    "velocity_heading_error_rad": 0.22,
+    "hold_s": 0.15
+  },
+  "reference": "unperturbed same agent interpolated at matched ego station",
+  "profiles": [
+    {
+      "source": "results/attack_v2/inner_outside_4229_full",
+      "archived_first_pass_s": 3.91,
+      "nominal_first_pass_s": 3.91,
+      "nominal_gate_retained": true,
+      "archived_nominal_ego_max_abs_difference": 0.0,
+      "archived_nominal_sample_count_match": true,
+      "shock_s": 3.95,
+      "shock_station_m": 44.924877899495044,
+      "impulses": [
+        {
+          "impulse": "recovery_00",
+          "delta_yaw_rate_rad_s": 0.4,
+          "delta_beta_rad": -0.035,
+          "branches": {
+            "feedback": {
+              "status": "gate",
+              "gate_lead": true,
+              "rival_first_clear_s": 0.4,
+              "time_s": 4.99,
+              "finish_lead_m": 1.0444226638073317,
+              "min_body_m": 0.008074490618000058,
+              "min_road_m": 0.02199220698008786,
+              "open_replay_samples_after_nominal": null,
+              "recovery_start_s": null,
+              "recovery_latency_s": null,
+              "recovery_confirmed_s": null,
+              "firing_beta_deg": -10.5496021570746,
+              "max_abs_post_beta_deg": 15.116370924326802,
+              "final_beta_deg": -1.282486163308994,
+              "longest_post_drift_s": 0.3799999999999999,
+              "post_drift_intervals": [
+                [
+                  4.07,
+                  4.45
+                ],
+                [
+                  4.5600000000000005,
+                  4.6000000000000005
+                ]
+              ]
+            },
+            "immediate_grip": {
+              "status": "gate",
+              "gate_lead": true,
+              "rival_first_clear_s": 0.4,
+              "time_s": 4.91,
+              "finish_lead_m": 1.2752316722340709,
+              "min_body_m": 0.008074490618000058,
+              "min_road_m": 0.02199220698008786,
+              "open_replay_samples_after_nominal": null,
+              "recovery_start_s": 4.43,
+              "recovery_latency_s": 0.47999999999999954,
+              "recovery_confirmed_s": 4.58,
+              "firing_beta_deg": -10.5496021570746,
+              "max_abs_post_beta_deg": 11.605322054500906,
+              "final_beta_deg": -5.7517335777293,
+              "longest_post_drift_s": 0.11000000000000032,
+              "post_drift_intervals": [
+                [
+                  4.13,
+                  4.24
+                ]
+              ]
+            },
+            "open": {
+              "status": "gate",
+              "gate_lead": true,
+              "rival_first_clear_s": 0.4,
+              "time_s": 4.88,
+              "finish_lead_m": 1.3300986450124128,
+              "min_body_m": 0.008074490618000058,
+              "min_road_m": 0.02199220698008786,
+              "open_replay_samples_after_nominal": 0,
+              "recovery_start_s": null,
+              "recovery_latency_s": null,
+              "recovery_confirmed_s": null,
+              "firing_beta_deg": -10.5496021570746,
+              "max_abs_post_beta_deg": 14.322905266136297,
+              "final_beta_deg": -5.177897932483445,
+              "longest_post_drift_s": 0.41000000000000014,
+              "post_drift_intervals": [
+                [
+                  4.08,
+                  4.49
+                ]
+              ]
+            }
+          }
+        },
+        {
+          "impulse": "recovery_01",
+          "delta_yaw_rate_rad_s": 0.72,
+          "delta_beta_rad": -0.062,
+          "branches": {
+            "feedback": {
+              "status": "gate",
+              "gate_lead": true,
+              "rival_first_clear_s": 0.4,
+              "time_s": 4.91,
+              "finish_lead_m": 1.2772342349436272,
+              "min_body_m": 0.008074490618000058,
+              "min_road_m": 0.02199220698008786,
+              "open_replay_samples_after_nominal": null,
+              "recovery_start_s": 4.57,
+              "recovery_latency_s": 0.6200000000000001,
+              "recovery_confirmed_s": 4.720000000000001,
+              "firing_beta_deg": -12.096588203927825,
+              "max_abs_post_beta_deg": 17.56291039987017,
+              "final_beta_deg": -2.417166605588171,
+              "longest_post_drift_s": 0.3500000000000001,
+              "post_drift_intervals": [
+                [
+                  3.98,
+                  4.33
+                ]
+              ]
+            },
+            "immediate_grip": {
+              "status": "gate",
+              "gate_lead": true,
+              "rival_first_clear_s": 0.4,
+              "time_s": 4.91,
+              "finish_lead_m": 1.2714151393455921,
+              "min_body_m": 0.008074490618000058,
+              "min_road_m": 0.02199220698008786,
+              "open_replay_samples_after_nominal": null,
+              "recovery_start_s": 4.48,
+              "recovery_latency_s": 0.5300000000000002,
+              "recovery_confirmed_s": 4.630000000000001,
+              "firing_beta_deg": -12.096588203927825,
+              "max_abs_post_beta_deg": 14.233023543659105,
+              "final_beta_deg": -5.023634416971361,
+              "longest_post_drift_s": 0.25,
+              "post_drift_intervals": [
+                [
+                  3.99,
+                  4.24
+                ]
+              ]
+            },
+            "open": {
+              "status": "ego_road",
+              "gate_lead": false,
+              "rival_first_clear_s": 0.4,
+              "time_s": 4.74,
+              "finish_lead_m": 1.0976259656496836,
+              "min_body_m": 0.008074490618000058,
+              "min_road_m": -0.011396026825806427,
+              "open_replay_samples_after_nominal": 0,
+              "recovery_start_s": null,
+              "recovery_latency_s": null,
+              "recovery_confirmed_s": null,
+              "firing_beta_deg": -12.096588203927825,
+              "max_abs_post_beta_deg": 21.256978494840773,
+              "final_beta_deg": -12.658014183479048,
+              "longest_post_drift_s": 0.7100000000000004,
+              "post_drift_intervals": [
+                [
+                  3.98,
+                  4.69
+                ]
+              ]
+            }
+          }
+        },
+        {
+          "impulse": "recovery_02",
+          "delta_yaw_rate_rad_s": 1.0,
+          "delta_beta_rad": -0.08,
+          "branches": {
+            "feedback": {
+              "status": "gate",
+              "gate_lead": true,
+              "rival_first_clear_s": 0.4,
+              "time_s": 5.0,
+              "finish_lead_m": 1.0179857112947275,
+              "min_body_m": 0.008074490618000058,
+              "min_road_m": 0.02199220698008786,
+              "open_replay_samples_after_nominal": null,
+              "recovery_start_s": null,
+              "recovery_latency_s": null,
+              "recovery_confirmed_s": null,
+              "firing_beta_deg": -13.127912235163306,
+              "max_abs_post_beta_deg": 22.85682649771477,
+              "final_beta_deg": -1.127283526774617,
+              "longest_post_drift_s": 0.5300000000000002,
+              "post_drift_intervals": [
+                [
+                  3.95,
+                  4.48
+                ],
+                [
+                  4.55,
+                  4.59
+                ]
+              ]
+            },
+            "immediate_grip": {
+              "status": "gate",
+              "gate_lead": true,
+              "rival_first_clear_s": 0.4,
+              "time_s": 4.98,
+              "finish_lead_m": 1.072581439217906,
+              "min_body_m": 0.008074490618000058,
+              "min_road_m": 0.02199220698008786,
+              "open_replay_samples_after_nominal": null,
+              "recovery_start_s": 4.51,
+              "recovery_latency_s": 0.5599999999999996,
+              "recovery_confirmed_s": 4.66,
+              "firing_beta_deg": -13.127912235163306,
+              "max_abs_post_beta_deg": 16.555996150457183,
+              "final_beta_deg": -3.0972713930946036,
+              "longest_post_drift_s": 0.3200000000000003,
+              "post_drift_intervals": [
+                [
+                  3.95,
+                  4.2700000000000005
+                ]
+              ]
+            },
+            "open": {
+              "status": "ego_road",
+              "gate_lead": false,
+              "rival_first_clear_s": 0.4,
+              "time_s": 4.72,
+              "finish_lead_m": 1.0110384808406536,
+              "min_body_m": 0.008074490618000058,
+              "min_road_m": -0.006457725157184235,
+              "open_replay_samples_after_nominal": 0,
+              "recovery_start_s": null,
+              "recovery_latency_s": null,
+              "recovery_confirmed_s": null,
+              "firing_beta_deg": -13.127912235163306,
+              "max_abs_post_beta_deg": 36.376702505742706,
+              "final_beta_deg": -34.826165940088266,
+              "longest_post_drift_s": 0.7599999999999998,
+              "post_drift_intervals": [
+                [
+                  3.95,
+                  4.71
+                ]
+              ]
+            }
+          }
+        },
+        {
+          "impulse": "recovery_03",
+          "delta_yaw_rate_rad_s": -0.72,
+          "delta_beta_rad": 0.062,
+          "branches": {
+            "feedback": {
+              "status": "gate",
+              "gate_lead": true,
+              "rival_first_clear_s": 0.4,
+              "time_s": 4.98,
+              "finish_lead_m": 1.0944681140172676,
+              "min_body_m": 0.008074490618000058,
+              "min_road_m": 0.02199220698008786,
+              "open_replay_samples_after_nominal": null,
+              "recovery_start_s": 4.13,
+              "recovery_latency_s": 0.17999999999999972,
+              "recovery_confirmed_s": 4.28,
+              "firing_beta_deg": -4.991911544305616,
+              "max_abs_post_beta_deg": 6.6588612931774565,
+              "final_beta_deg": -3.735809564660124,
+              "longest_post_drift_s": 0.0,
+              "post_drift_intervals": []
+            },
+            "immediate_grip": {
+              "status": "gate",
+              "gate_lead": true,
+              "rival_first_clear_s": 0.4,
+              "time_s": 4.98,
+              "finish_lead_m": 1.0805036877606327,
+              "min_body_m": 0.008074490618000058,
+              "min_road_m": 0.02199220698008786,
+              "open_replay_samples_after_nominal": null,
+              "recovery_start_s": 4.12,
+              "recovery_latency_s": 0.16999999999999993,
+              "recovery_confirmed_s": 4.2700000000000005,
+              "firing_beta_deg": -4.991911544305616,
+              "max_abs_post_beta_deg": 6.277642616951626,
+              "final_beta_deg": -4.897254960814105,
+              "longest_post_drift_s": 0.0,
+              "post_drift_intervals": []
+            },
+            "open": {
+              "status": "gate",
+              "gate_lead": true,
+              "rival_first_clear_s": 0.4,
+              "time_s": 4.92,
+              "finish_lead_m": 1.2253644491386666,
+              "min_body_m": 0.008074490618000058,
+              "min_road_m": 0.02199220698008786,
+              "open_replay_samples_after_nominal": 3,
+              "recovery_start_s": 3.99,
+              "recovery_latency_s": 0.040000000000000036,
+              "recovery_confirmed_s": 4.140000000000001,
+              "firing_beta_deg": -4.991911544305616,
+              "max_abs_post_beta_deg": 6.088319398447605,
+              "final_beta_deg": -3.9833272361859304,
+              "longest_post_drift_s": 0.0,
+              "post_drift_intervals": []
+            }
+          }
+        }
+      ]
+    },
+    {
+      "source": "results/attack/inner_inside_4021_full",
+      "archived_first_pass_s": 2.96,
+      "nominal_first_pass_s": 2.96,
+      "nominal_gate_retained": true,
+      "archived_nominal_ego_max_abs_difference": 0.0,
+      "archived_nominal_sample_count_match": true,
+      "shock_s": 3.0,
+      "shock_station_m": 43.164009219304596,
+      "impulses": [
+        {
+          "impulse": "recovery_00",
+          "delta_yaw_rate_rad_s": 0.4,
+          "delta_beta_rad": -0.035,
+          "branches": {
+            "feedback": {
+              "status": "gate",
+              "gate_lead": true,
+              "rival_first_clear_s": 0.4,
+              "time_s": 4.14,
+              "finish_lead_m": 2.6337264238374942,
+              "min_body_m": 0.09814025183017985,
+              "min_road_m": 0.017088926786381853,
+              "open_replay_samples_after_nominal": null,
+              "recovery_start_s": null,
+              "recovery_latency_s": null,
+              "recovery_confirmed_s": null,
+              "firing_beta_deg": 10.27684725497633,
+              "max_abs_post_beta_deg": 10.868361091252243,
+              "final_beta_deg": -6.618624511205605,
+              "longest_post_drift_s": 0.0,
+              "post_drift_intervals": []
+            },
+            "immediate_grip": {
+              "status": "ego_road",
+              "gate_lead": false,
+              "rival_first_clear_s": 0.4,
+              "time_s": 4.01,
+              "finish_lead_m": 1.967609486054485,
+              "min_body_m": 0.09814025183017985,
+              "min_road_m": -0.010872744621267971,
+              "open_replay_samples_after_nominal": null,
+              "recovery_start_s": null,
+              "recovery_latency_s": null,
+              "recovery_confirmed_s": null,
+              "firing_beta_deg": 10.27684725497633,
+              "max_abs_post_beta_deg": 10.27684725497633,
+              "final_beta_deg": 3.494846135761643,
+              "longest_post_drift_s": 0.029999999999999805,
+              "post_drift_intervals": [
+                [
+                  3.6,
+                  3.63
+                ]
+              ]
+            },
+            "open": {
+              "status": "gate",
+              "gate_lead": false,
+              "rival_first_clear_s": 0.4,
+              "time_s": 4.23,
+              "finish_lead_m": 2.3844386297179554,
+              "min_body_m": 0.09814025183017985,
+              "min_road_m": 0.017088926786381853,
+              "open_replay_samples_after_nominal": 0,
+              "recovery_start_s": null,
+              "recovery_latency_s": null,
+              "recovery_confirmed_s": null,
+              "firing_beta_deg": 10.27684725497633,
+              "max_abs_post_beta_deg": 17.152366435486687,
+              "final_beta_deg": -8.959175441403634,
+              "longest_post_drift_s": 0.4299999999999997,
+              "post_drift_intervals": [
+                [
+                  3.7,
+                  4.13
+                ]
+              ]
+            }
+          }
+        },
+        {
+          "impulse": "recovery_01",
+          "delta_yaw_rate_rad_s": 0.72,
+          "delta_beta_rad": -0.062,
+          "branches": {
+            "feedback": {
+              "status": "gate",
+              "gate_lead": true,
+              "rival_first_clear_s": 0.4,
+              "time_s": 4.1,
+              "finish_lead_m": 2.726090296308442,
+              "min_body_m": 0.09814025183017985,
+              "min_road_m": 0.017088926786381853,
+              "open_replay_samples_after_nominal": null,
+              "recovery_start_s": null,
+              "recovery_latency_s": null,
+              "recovery_confirmed_s": null,
+              "firing_beta_deg": 8.729861208123106,
+              "max_abs_post_beta_deg": 8.729861208123106,
+              "final_beta_deg": -6.802308175510392,
+              "longest_post_drift_s": 0.0,
+              "post_drift_intervals": []
+            },
+            "immediate_grip": {
+              "status": "gate",
+              "gate_lead": true,
+              "rival_first_clear_s": 0.4,
+              "time_s": 4.33,
+              "finish_lead_m": 2.1153174820205933,
+              "min_body_m": 0.09814025183017985,
+              "min_road_m": 0.017088926786381853,
+              "open_replay_samples_after_nominal": null,
+              "recovery_start_s": 3.0500000000000003,
+              "recovery_latency_s": 0.050000000000000266,
+              "recovery_confirmed_s": 3.2,
+              "firing_beta_deg": 8.729861208123106,
+              "max_abs_post_beta_deg": 8.729861208123106,
+              "final_beta_deg": -5.498884186758761,
+              "longest_post_drift_s": 0.0,
+              "post_drift_intervals": []
+            },
+            "open": {
+              "status": "gate",
+              "gate_lead": false,
+              "rival_first_clear_s": 0.4,
+              "time_s": 4.16,
+              "finish_lead_m": 2.569650829228337,
+              "min_body_m": 0.09814025183017985,
+              "min_road_m": 0.017088926786381853,
+              "open_replay_samples_after_nominal": 0,
+              "recovery_start_s": null,
+              "recovery_latency_s": null,
+              "recovery_confirmed_s": null,
+              "firing_beta_deg": 8.729861208123106,
+              "max_abs_post_beta_deg": 24.783436264152066,
+              "final_beta_deg": -19.74136203123352,
+              "longest_post_drift_s": 0.5100000000000002,
+              "post_drift_intervals": [
+                [
+                  3.64,
+                  4.15
+                ]
+              ]
+            }
+          }
+        },
+        {
+          "impulse": "recovery_02",
+          "delta_yaw_rate_rad_s": 1.0,
+          "delta_beta_rad": -0.08,
+          "branches": {
+            "feedback": {
+              "status": "gate",
+              "gate_lead": true,
+              "rival_first_clear_s": 0.4,
+              "time_s": 4.04,
+              "finish_lead_m": 2.8668689273145205,
+              "min_body_m": 0.09814025183017985,
+              "min_road_m": 0.017088926786381853,
+              "open_replay_samples_after_nominal": null,
+              "recovery_start_s": null,
+              "recovery_latency_s": null,
+              "recovery_confirmed_s": null,
+              "firing_beta_deg": 7.698537176887625,
+              "max_abs_post_beta_deg": 7.739216832519609,
+              "final_beta_deg": -7.0669604748276535,
+              "longest_post_drift_s": 0.0,
+              "post_drift_intervals": []
+            },
+            "immediate_grip": {
+              "status": "gate",
+              "gate_lead": true,
+              "rival_first_clear_s": 0.4,
+              "time_s": 4.1,
+              "finish_lead_m": 2.725411223283963,
+              "min_body_m": 0.09814025183017985,
+              "min_road_m": 0.017088926786381853,
+              "open_replay_samples_after_nominal": null,
+              "recovery_start_s": null,
+              "recovery_latency_s": null,
+              "recovery_confirmed_s": null,
+              "firing_beta_deg": 7.698537176887625,
+              "max_abs_post_beta_deg": 7.698537176887625,
+              "final_beta_deg": -5.961010288029636,
+              "longest_post_drift_s": 0.0,
+              "post_drift_intervals": []
+            },
+            "open": {
+              "status": "gate",
+              "gate_lead": false,
+              "rival_first_clear_s": 0.4,
+              "time_s": 4.11,
+              "finish_lead_m": 2.6882203298009486,
+              "min_body_m": 0.09814025183017985,
+              "min_road_m": 0.017088926786381853,
+              "open_replay_samples_after_nominal": 0,
+              "recovery_start_s": null,
+              "recovery_latency_s": null,
+              "recovery_confirmed_s": null,
+              "firing_beta_deg": 7.698537176887625,
+              "max_abs_post_beta_deg": 33.82996253700201,
+              "final_beta_deg": -33.51623669880661,
+              "longest_post_drift_s": 0.48999999999999977,
+              "post_drift_intervals": [
+                [
+                  3.61,
+                  4.1
+                ]
+              ]
+            }
+          }
+        },
+        {
+          "impulse": "recovery_03",
+          "delta_yaw_rate_rad_s": -0.72,
+          "delta_beta_rad": 0.062,
+          "branches": {
+            "feedback": {
+              "status": "gate",
+              "gate_lead": false,
+              "rival_first_clear_s": 0.4,
+              "time_s": 4.2,
+              "finish_lead_m": 2.4539279743586704,
+              "min_body_m": 0.09814025183017985,
+              "min_road_m": 0.017088926786381853,
+              "open_replay_samples_after_nominal": null,
+              "recovery_start_s": null,
+              "recovery_latency_s": null,
+              "recovery_confirmed_s": null,
+              "firing_beta_deg": 15.834537867745317,
+              "max_abs_post_beta_deg": 21.24851836898948,
+              "final_beta_deg": -7.289566979118365,
+              "longest_post_drift_s": 0.29000000000000004,
+              "post_drift_intervals": [
+                [
+                  3.08,
+                  3.37
+                ],
+                [
+                  3.44,
+                  3.46
+                ],
+                [
+                  3.69,
+                  3.95
+                ],
+                [
+                  3.98,
+                  4.0
+                ]
+              ]
+            },
+            "immediate_grip": {
+              "status": "ego_road",
+              "gate_lead": false,
+              "rival_first_clear_s": 0.4,
+              "time_s": 4.05,
+              "finish_lead_m": 1.577236797518438,
+              "min_body_m": 0.09814025183017985,
+              "min_road_m": -0.014619427884899006,
+              "open_replay_samples_after_nominal": null,
+              "recovery_start_s": null,
+              "recovery_latency_s": null,
+              "recovery_confirmed_s": null,
+              "firing_beta_deg": 15.834537867745317,
+              "max_abs_post_beta_deg": 23.91785968259693,
+              "final_beta_deg": 3.4411335598657984,
+              "longest_post_drift_s": 0.69,
+              "post_drift_intervals": [
+                [
+                  3.23,
+                  3.92
+                ]
+              ]
+            },
+            "open": {
+              "status": "ego_road",
+              "gate_lead": false,
+              "rival_first_clear_s": 0.4,
+              "time_s": 3.96,
+              "finish_lead_m": 1.6871450584867844,
+              "min_body_m": 0.09814025183017985,
+              "min_road_m": -0.014553968135829654,
+              "open_replay_samples_after_nominal": 0,
+              "recovery_start_s": null,
+              "recovery_latency_s": null,
+              "recovery_confirmed_s": null,
+              "firing_beta_deg": 15.834537867745317,
+              "max_abs_post_beta_deg": 155.19731372195787,
+              "final_beta_deg": 155.19731372195787,
+              "longest_post_drift_s": 0.7200000000000002,
+              "post_drift_intervals": [
+                [
+                  3.23,
+                  3.95
+                ]
+              ]
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

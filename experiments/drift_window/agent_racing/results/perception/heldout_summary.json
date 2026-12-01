@@ -1,0 +1,1089 @@
+{
+  "heldout_scenes": 48,
+  "wet_scenes": 32,
+  "dry_scenes": 16,
+  "scenes_with_true_wet_detection": 31,
+  "first_wet_detection_range_m": {
+    "median": 4.731577879816221,
+    "minimum": 2.2855013222376668,
+    "maximum": 4.7983875025913205
+  },
+  "median_station_lead_to_patch_m": 3.712981581869304,
+  "wet_scenes_detected_before_patch": 31,
+  "confirmed_patch_rule": "At least three four-connected visible cells with wet probability >= 0.8",
+  "scenes_with_true_wet_patch_detection": 31,
+  "wet_scenes_with_patch_detection_before_entry": 30,
+  "first_wet_patch_detection_median_range_m": 4.289762657594927,
+  "first_wet_patch_detection_median_station_lead_m": 3.3270635814274954,
+  "dry_scenes_with_false_patch_alarm": 0,
+  "dry_scene_false_patch_alarm_frame_rate": 0.0,
+  "dry_scenes_with_false_alarm": 13,
+  "dry_scene_false_alarm_frame_rate": 0.07552083333333333,
+  "visible_dry_core_cell_false_alarm_rate": 0.0002957653961364785,
+  "visible_wet_core_cell_recall": 0.8657953769628401,
+  "visible_cells": 332160,
+  "occluded_cells": 99962,
+  "visible_fraction_of_in_fov": 0.7686718102758018,
+  "wet_core_visible_fraction_of_in_fov": 0.7843482252141983,
+  "visible_nominal_mu_mae": 0.036358240245904574,
+  "visible_wet_core_nominal_mu_mae": 0.2896365121630053,
+  "visible_mu_mae": 0.02712289729225674,
+  "visible_wet_core_mu_mae": 0.05920157665001861,
+  "visible_dry_core_mu_mae": 0.021020032865684036,
+  "visible_mu_lower_bound_coverage": 0.978386921965318,
+  "visible_wet_core_lower_bound_coverage": 0.9210637536981047,
+  "visible_dry_core_lower_bound_coverage": 1.0,
+  "visible_semantic_brier_score": 0.009705413926159843,
+  "semantic_reliability": [
+    {
+      "lower": 0.0,
+      "upper": 0.2,
+      "n": 291672,
+      "predicted": 0.0049050131179769136,
+      "empirical": 0.006322170108889438
+    },
+    {
+      "lower": 0.2,
+      "upper": 0.4,
+      "n": 2272,
+      "predicted": 0.2879798276004914,
+      "empirical": 0.6685739436619719
+    },
+    {
+      "lower": 0.4,
+      "upper": 0.6000000000000001,
+      "n": 1757,
+      "predicted": 0.49974375506517515,
+      "empirical": 0.912919749573136
+    },
+    {
+      "lower": 0.6000000000000001,
+      "upper": 0.8,
+      "n": 2448,
+      "predicted": 0.70683762001533,
+      "empirical": 0.9865196078431373
+    },
+    {
+      "lower": 0.8,
+      "upper": 1.0,
+      "n": 23381,
+      "predicted": 0.9742481408068794,
+      "empirical": 0.9998289209186947
+    }
+  ],
+  "scenes": [
+    {
+      "scene": 0,
+      "kind": "dry",
+      "field_seed": 720021,
+      "sensor_seed": 810001,
+      "pose_seed": 910001,
+      "rival_present": false,
+      "first_wet_visible": null,
+      "first_true_wet_detection": null,
+      "first_true_wet_patch_detection": null,
+      "frames_with_false_alarm": 0,
+      "frames_with_false_patch_alarm": 0,
+      "frames": 24
+    },
+    {
+      "scene": 1,
+      "kind": "inner",
+      "field_seed": 720022,
+      "sensor_seed": 810002,
+      "pose_seed": 910002,
+      "rival_present": true,
+      "first_wet_visible": {
+        "station": 31.8,
+        "distance": 4.557981175153703
+      },
+      "first_true_wet_detection": {
+        "station": 31.8,
+        "distance": 4.53140959820577,
+        "lead_to_patch_start_m": 3.804399421592219
+      },
+      "first_true_wet_patch_detection": {
+        "station": 32.2,
+        "distance": 4.0954487524562895,
+        "lead_to_patch_start_m": 3.404399421592217
+      },
+      "frames_with_false_alarm": 1,
+      "frames_with_false_patch_alarm": 0,
+      "frames": 24
+    },
+    {
+      "scene": 2,
+      "kind": "outer",
+      "field_seed": 720023,
+      "sensor_seed": 810003,
+      "pose_seed": 910003,
+      "rival_present": true,
+      "first_wet_visible": {
+        "station": 31.8,
+        "distance": 4.053526608798238
+      },
+      "first_true_wet_detection": {
+        "station": 33.80000000000001,
+        "distance": 2.2855013222376668,
+        "lead_to_patch_start_m": 1.637854875566596
+      },
+      "first_true_wet_patch_detection": {
+        "station": 34.20000000000002,
+        "distance": 2.409805098196421,
+        "lead_to_patch_start_m": 1.2378548755665904
+      },
+      "frames_with_false_alarm": 0,
+      "frames_with_false_patch_alarm": 0,
+      "frames": 24
+    },
+    {
+      "scene": 3,
+      "kind": "dry",
+      "field_seed": 720024,
+      "sensor_seed": 810004,
+      "pose_seed": 910004,
+      "rival_present": true,
+      "first_wet_visible": null,
+      "first_true_wet_detection": null,
+      "first_true_wet_patch_detection": null,
+      "frames_with_false_alarm": 4,
+      "frames_with_false_patch_alarm": 0,
+      "frames": 24
+    },
+    {
+      "scene": 4,
+      "kind": "inner",
+      "field_seed": 720025,
+      "sensor_seed": 810005,
+      "pose_seed": 910005,
+      "rival_present": false,
+      "first_wet_visible": {
+        "station": 31.8,
+        "distance": 4.669217260273702
+      },
+      "first_true_wet_detection": {
+        "station": 31.8,
+        "distance": 4.669217260273702,
+        "lead_to_patch_start_m": 3.7928482859485335
+      },
+      "first_true_wet_patch_detection": {
+        "station": 31.8,
+        "distance": 3.867397671808744,
+        "lead_to_patch_start_m": 3.7928482859485335
+      },
+      "frames_with_false_alarm": 1,
+      "frames_with_false_patch_alarm": 0,
+      "frames": 24
+    },
+    {
+      "scene": 5,
+      "kind": "outer",
+      "field_seed": 720026,
+      "sensor_seed": 810006,
+      "pose_seed": 910006,
+      "rival_present": true,
+      "first_wet_visible": {
+        "station": 31.8,
+        "distance": 4.7950505328320085
+      },
+      "first_true_wet_detection": {
+        "station": 31.8,
+        "distance": 4.782873941505803,
+        "lead_to_patch_start_m": 3.7128781128803716
+      },
+      "first_true_wet_patch_detection": {
+        "station": 32.2,
+        "distance": 4.291806443428318,
+        "lead_to_patch_start_m": 3.3128781128803695
+      },
+      "frames_with_false_alarm": 2,
+      "frames_with_false_patch_alarm": 0,
+      "frames": 24
+    },
+    {
+      "scene": 6,
+      "kind": "dry",
+      "field_seed": 720027,
+      "sensor_seed": 810007,
+      "pose_seed": 910007,
+      "rival_present": true,
+      "first_wet_visible": null,
+      "first_true_wet_detection": null,
+      "first_true_wet_patch_detection": null,
+      "frames_with_false_alarm": 0,
+      "frames_with_false_patch_alarm": 0,
+      "frames": 24
+    },
+    {
+      "scene": 7,
+      "kind": "inner",
+      "field_seed": 720028,
+      "sensor_seed": 810008,
+      "pose_seed": 910008,
+      "rival_present": true,
+      "first_wet_visible": {
+        "station": 31.8,
+        "distance": 4.731577879816221
+      },
+      "first_true_wet_detection": {
+        "station": 31.8,
+        "distance": 4.731577879816221,
+        "lead_to_patch_start_m": 3.9084874949702844
+      },
+      "first_true_wet_patch_detection": {
+        "station": 31.8,
+        "distance": 3.747365749634698,
+        "lead_to_patch_start_m": 3.9084874949702844
+      },
+      "frames_with_false_alarm": 3,
+      "frames_with_false_patch_alarm": 0,
+      "frames": 24
+    },
+    {
+      "scene": 8,
+      "kind": "outer",
+      "field_seed": 720029,
+      "sensor_seed": 810009,
+      "pose_seed": 910009,
+      "rival_present": false,
+      "first_wet_visible": {
+        "station": 31.8,
+        "distance": 4.796457152722669
+      },
+      "first_true_wet_detection": {
+        "station": 31.8,
+        "distance": 4.735077883028868,
+        "lead_to_patch_start_m": 3.7055132766444565
+      },
+      "first_true_wet_patch_detection": {
+        "station": 32.2,
+        "distance": 4.337176412174638,
+        "lead_to_patch_start_m": 3.3055132766444544
+      },
+      "frames_with_false_alarm": 3,
+      "frames_with_false_patch_alarm": 0,
+      "frames": 24
+    },
+    {
+      "scene": 9,
+      "kind": "dry",
+      "field_seed": 720030,
+      "sensor_seed": 810010,
+      "pose_seed": 910010,
+      "rival_present": true,
+      "first_wet_visible": null,
+      "first_true_wet_detection": null,
+      "first_true_wet_patch_detection": null,
+      "frames_with_false_alarm": 0,
+      "frames_with_false_patch_alarm": 0,
+      "frames": 24
+    },
+    {
+      "scene": 10,
+      "kind": "inner",
+      "field_seed": 720031,
+      "sensor_seed": 810011,
+      "pose_seed": 910011,
+      "rival_present": true,
+      "first_wet_visible": null,
+      "first_true_wet_detection": null,
+      "first_true_wet_patch_detection": null,
+      "frames_with_false_alarm": 2,
+      "frames_with_false_patch_alarm": 0,
+      "frames": 24
+    },
+    {
+      "scene": 11,
+      "kind": "outer",
+      "field_seed": 720032,
+      "sensor_seed": 810012,
+      "pose_seed": 910012,
+      "rival_present": true,
+      "first_wet_visible": {
+        "station": 31.8,
+        "distance": 4.79093992491531
+      },
+      "first_true_wet_detection": {
+        "station": 31.8,
+        "distance": 4.740754872908688,
+        "lead_to_patch_start_m": 3.6094332085085377
+      },
+      "first_true_wet_patch_detection": {
+        "station": 32.2,
+        "distance": 4.235125088119879,
+        "lead_to_patch_start_m": 3.2094332085085355
+      },
+      "frames_with_false_alarm": 2,
+      "frames_with_false_patch_alarm": 0,
+      "frames": 24
+    },
+    {
+      "scene": 12,
+      "kind": "dry",
+      "field_seed": 720033,
+      "sensor_seed": 810013,
+      "pose_seed": 910013,
+      "rival_present": false,
+      "first_wet_visible": null,
+      "first_true_wet_detection": null,
+      "first_true_wet_patch_detection": null,
+      "frames_with_false_alarm": 1,
+      "frames_with_false_patch_alarm": 0,
+      "frames": 24
+    },
+    {
+      "scene": 13,
+      "kind": "inner",
+      "field_seed": 720034,
+      "sensor_seed": 810014,
+      "pose_seed": 910014,
+      "rival_present": true,
+      "first_wet_visible": {
+        "station": 32.60000000000001,
+        "distance": 4.0251365224153055
+      },
+      "first_true_wet_detection": {
+        "station": 32.60000000000001,
+        "distance": 3.786814959144376,
+        "lead_to_patch_start_m": 2.959615716007832
+      },
+      "first_true_wet_patch_detection": {
+        "station": 37.00000000000003,
+        "distance": 0.7437412721491143,
+        "lead_to_patch_start_m": -1.4403842839921879
+      },
+      "frames_with_false_alarm": 2,
+      "frames_with_false_patch_alarm": 0,
+      "frames": 24
+    },
+    {
+      "scene": 14,
+      "kind": "outer",
+      "field_seed": 720035,
+      "sensor_seed": 810015,
+      "pose_seed": 910015,
+      "rival_present": true,
+      "first_wet_visible": {
+        "station": 31.8,
+        "distance": 4.776937962757001
+      },
+      "first_true_wet_detection": {
+        "station": 32.2,
+        "distance": 4.732765677119313,
+        "lead_to_patch_start_m": 3.4211511241493824
+      },
+      "first_true_wet_patch_detection": {
+        "station": 32.60000000000001,
+        "distance": 4.509419095527266,
+        "lead_to_patch_start_m": 3.0211511241493767
+      },
+      "frames_with_false_alarm": 0,
+      "frames_with_false_patch_alarm": 0,
+      "frames": 24
+    },
+    {
+      "scene": 15,
+      "kind": "dry",
+      "field_seed": 720036,
+      "sensor_seed": 810016,
+      "pose_seed": 910016,
+      "rival_present": true,
+      "first_wet_visible": null,
+      "first_true_wet_detection": null,
+      "first_true_wet_patch_detection": null,
+      "frames_with_false_alarm": 1,
+      "frames_with_false_patch_alarm": 0,
+      "frames": 24
+    },
+    {
+      "scene": 16,
+      "kind": "inner",
+      "field_seed": 720037,
+      "sensor_seed": 810017,
+      "pose_seed": 910017,
+      "rival_present": false,
+      "first_wet_visible": {
+        "station": 31.8,
+        "distance": 4.415562881151802
+      },
+      "first_true_wet_detection": {
+        "station": 31.8,
+        "distance": 4.40417518743312,
+        "lead_to_patch_start_m": 3.864782692857464
+      },
+      "first_true_wet_patch_detection": {
+        "station": 31.8,
+        "distance": 3.82073823074718,
+        "lead_to_patch_start_m": 3.864782692857464
+      },
+      "frames_with_false_alarm": 3,
+      "frames_with_false_patch_alarm": 0,
+      "frames": 24
+    },
+    {
+      "scene": 17,
+      "kind": "outer",
+      "field_seed": 720038,
+      "sensor_seed": 810018,
+      "pose_seed": 910018,
+      "rival_present": true,
+      "first_wet_visible": {
+        "station": 31.8,
+        "distance": 4.79762070058402
+      },
+      "first_true_wet_detection": {
+        "station": 31.8,
+        "distance": 4.782904128523743,
+        "lead_to_patch_start_m": 3.7270635814274975
+      },
+      "first_true_wet_patch_detection": {
+        "station": 32.2,
+        "distance": 4.174457978164045,
+        "lead_to_patch_start_m": 3.3270635814274954
+      },
+      "frames_with_false_alarm": 1,
+      "frames_with_false_patch_alarm": 0,
+      "frames": 24
+    },
+    {
+      "scene": 18,
+      "kind": "dry",
+      "field_seed": 720039,
+      "sensor_seed": 810019,
+      "pose_seed": 910019,
+      "rival_present": true,
+      "first_wet_visible": null,
+      "first_true_wet_detection": null,
+      "first_true_wet_patch_detection": null,
+      "frames_with_false_alarm": 1,
+      "frames_with_false_patch_alarm": 0,
+      "frames": 24
+    },
+    {
+      "scene": 19,
+      "kind": "inner",
+      "field_seed": 720040,
+      "sensor_seed": 810020,
+      "pose_seed": 910020,
+      "rival_present": true,
+      "first_wet_visible": {
+        "station": 31.8,
+        "distance": 4.475742784729105
+      },
+      "first_true_wet_detection": {
+        "station": 31.8,
+        "distance": 4.367340580802352,
+        "lead_to_patch_start_m": 3.611791886184566
+      },
+      "first_true_wet_patch_detection": {
+        "station": 31.8,
+        "distance": 3.53833165544483,
+        "lead_to_patch_start_m": 3.611791886184566
+      },
+      "frames_with_false_alarm": 2,
+      "frames_with_false_patch_alarm": 0,
+      "frames": 24
+    },
+    {
+      "scene": 20,
+      "kind": "outer",
+      "field_seed": 720041,
+      "sensor_seed": 810021,
+      "pose_seed": 910021,
+      "rival_present": false,
+      "first_wet_visible": {
+        "station": 31.8,
+        "distance": 4.797880855841489
+      },
+      "first_true_wet_detection": {
+        "station": 31.8,
+        "distance": 4.797880855841489,
+        "lead_to_patch_start_m": 3.6255776366639303
+      },
+      "first_true_wet_patch_detection": {
+        "station": 32.2,
+        "distance": 4.396765779737367,
+        "lead_to_patch_start_m": 3.225577636663928
+      },
+      "frames_with_false_alarm": 3,
+      "frames_with_false_patch_alarm": 0,
+      "frames": 24
+    },
+    {
+      "scene": 21,
+      "kind": "dry",
+      "field_seed": 720042,
+      "sensor_seed": 810022,
+      "pose_seed": 910022,
+      "rival_present": true,
+      "first_wet_visible": null,
+      "first_true_wet_detection": null,
+      "first_true_wet_patch_detection": null,
+      "frames_with_false_alarm": 3,
+      "frames_with_false_patch_alarm": 0,
+      "frames": 24
+    },
+    {
+      "scene": 22,
+      "kind": "inner",
+      "field_seed": 720043,
+      "sensor_seed": 810023,
+      "pose_seed": 910023,
+      "rival_present": true,
+      "first_wet_visible": {
+        "station": 31.8,
+        "distance": 4.791054882057244
+      },
+      "first_true_wet_detection": {
+        "station": 31.8,
+        "distance": 4.744884526708332,
+        "lead_to_patch_start_m": 3.8101056402777083
+      },
+      "first_true_wet_patch_detection": {
+        "station": 32.2,
+        "distance": 4.468451972807411,
+        "lead_to_patch_start_m": 3.410105640277706
+      },
+      "frames_with_false_alarm": 1,
+      "frames_with_false_patch_alarm": 0,
+      "frames": 24
+    },
+    {
+      "scene": 23,
+      "kind": "outer",
+      "field_seed": 720044,
+      "sensor_seed": 810024,
+      "pose_seed": 910024,
+      "rival_present": true,
+      "first_wet_visible": {
+        "station": 31.8,
+        "distance": 4.751997127095362
+      },
+      "first_true_wet_detection": {
+        "station": 31.8,
+        "distance": 4.751997127095362,
+        "lead_to_patch_start_m": 3.770407477246774
+      },
+      "first_true_wet_patch_detection": {
+        "station": 32.2,
+        "distance": 4.382749610166218,
+        "lead_to_patch_start_m": 3.370407477246772
+      },
+      "frames_with_false_alarm": 1,
+      "frames_with_false_patch_alarm": 0,
+      "frames": 24
+    },
+    {
+      "scene": 24,
+      "kind": "dry",
+      "field_seed": 720045,
+      "sensor_seed": 810025,
+      "pose_seed": 910025,
+      "rival_present": false,
+      "first_wet_visible": null,
+      "first_true_wet_detection": null,
+      "first_true_wet_patch_detection": null,
+      "frames_with_false_alarm": 1,
+      "frames_with_false_patch_alarm": 0,
+      "frames": 24
+    },
+    {
+      "scene": 25,
+      "kind": "inner",
+      "field_seed": 720046,
+      "sensor_seed": 810026,
+      "pose_seed": 910026,
+      "rival_present": true,
+      "first_wet_visible": {
+        "station": 31.8,
+        "distance": 4.705699061334806
+      },
+      "first_true_wet_detection": {
+        "station": 31.8,
+        "distance": 4.666214330567805,
+        "lead_to_patch_start_m": 3.6467577723092184
+      },
+      "first_true_wet_patch_detection": {
+        "station": 32.2,
+        "distance": 4.289762657594927,
+        "lead_to_patch_start_m": 3.2467577723092163
+      },
+      "frames_with_false_alarm": 3,
+      "frames_with_false_patch_alarm": 0,
+      "frames": 24
+    },
+    {
+      "scene": 26,
+      "kind": "outer",
+      "field_seed": 720047,
+      "sensor_seed": 810027,
+      "pose_seed": 910027,
+      "rival_present": true,
+      "first_wet_visible": {
+        "station": 31.8,
+        "distance": 4.771922717177792
+      },
+      "first_true_wet_detection": {
+        "station": 31.8,
+        "distance": 4.727614413892638,
+        "lead_to_patch_start_m": 3.7601222655036715
+      },
+      "first_true_wet_patch_detection": {
+        "station": 32.2,
+        "distance": 4.356220089414734,
+        "lead_to_patch_start_m": 3.3601222655036693
+      },
+      "frames_with_false_alarm": 1,
+      "frames_with_false_patch_alarm": 0,
+      "frames": 24
+    },
+    {
+      "scene": 27,
+      "kind": "dry",
+      "field_seed": 720048,
+      "sensor_seed": 810028,
+      "pose_seed": 910028,
+      "rival_present": true,
+      "first_wet_visible": null,
+      "first_true_wet_detection": null,
+      "first_true_wet_patch_detection": null,
+      "frames_with_false_alarm": 1,
+      "frames_with_false_patch_alarm": 0,
+      "frames": 24
+    },
+    {
+      "scene": 28,
+      "kind": "inner",
+      "field_seed": 720049,
+      "sensor_seed": 810029,
+      "pose_seed": 910029,
+      "rival_present": false,
+      "first_wet_visible": {
+        "station": 31.8,
+        "distance": 4.654212683533203
+      },
+      "first_true_wet_detection": {
+        "station": 31.8,
+        "distance": 4.637103715635082,
+        "lead_to_patch_start_m": 3.9084592085365593
+      },
+      "first_true_wet_patch_detection": {
+        "station": 31.8,
+        "distance": 3.6969525547323805,
+        "lead_to_patch_start_m": 3.9084592085365593
+      },
+      "frames_with_false_alarm": 1,
+      "frames_with_false_patch_alarm": 0,
+      "frames": 24
+    },
+    {
+      "scene": 29,
+      "kind": "outer",
+      "field_seed": 720050,
+      "sensor_seed": 810030,
+      "pose_seed": 910030,
+      "rival_present": true,
+      "first_wet_visible": {
+        "station": 31.8,
+        "distance": 4.796165190880287
+      },
+      "first_true_wet_detection": {
+        "station": 31.8,
+        "distance": 4.796165190880287,
+        "lead_to_patch_start_m": 3.6422615795418913
+      },
+      "first_true_wet_patch_detection": {
+        "station": 32.2,
+        "distance": 4.3771818212526545,
+        "lead_to_patch_start_m": 3.242261579541889
+      },
+      "frames_with_false_alarm": 1,
+      "frames_with_false_patch_alarm": 0,
+      "frames": 24
+    },
+    {
+      "scene": 30,
+      "kind": "dry",
+      "field_seed": 720051,
+      "sensor_seed": 810031,
+      "pose_seed": 910031,
+      "rival_present": true,
+      "first_wet_visible": null,
+      "first_true_wet_detection": null,
+      "first_true_wet_patch_detection": null,
+      "frames_with_false_alarm": 1,
+      "frames_with_false_patch_alarm": 0,
+      "frames": 24
+    },
+    {
+      "scene": 31,
+      "kind": "inner",
+      "field_seed": 720052,
+      "sensor_seed": 810032,
+      "pose_seed": 910032,
+      "rival_present": true,
+      "first_wet_visible": {
+        "station": 31.8,
+        "distance": 4.610056201578192
+      },
+      "first_true_wet_detection": {
+        "station": 31.8,
+        "distance": 4.610056201578192,
+        "lead_to_patch_start_m": 3.8152029597570554
+      },
+      "first_true_wet_patch_detection": {
+        "station": 31.8,
+        "distance": 3.754262250080344,
+        "lead_to_patch_start_m": 3.8152029597570554
+      },
+      "frames_with_false_alarm": 2,
+      "frames_with_false_patch_alarm": 0,
+      "frames": 24
+    },
+    {
+      "scene": 32,
+      "kind": "outer",
+      "field_seed": 720053,
+      "sensor_seed": 810033,
+      "pose_seed": 910033,
+      "rival_present": false,
+      "first_wet_visible": {
+        "station": 31.8,
+        "distance": 4.796152366362857
+      },
+      "first_true_wet_detection": {
+        "station": 31.8,
+        "distance": 4.770952781488532,
+        "lead_to_patch_start_m": 3.8819094529824163
+      },
+      "first_true_wet_patch_detection": {
+        "station": 32.2,
+        "distance": 4.385535704322595,
+        "lead_to_patch_start_m": 3.481909452982414
+      },
+      "frames_with_false_alarm": 0,
+      "frames_with_false_patch_alarm": 0,
+      "frames": 24
+    },
+    {
+      "scene": 33,
+      "kind": "dry",
+      "field_seed": 720054,
+      "sensor_seed": 810034,
+      "pose_seed": 910034,
+      "rival_present": true,
+      "first_wet_visible": null,
+      "first_true_wet_detection": null,
+      "first_true_wet_patch_detection": null,
+      "frames_with_false_alarm": 4,
+      "frames_with_false_patch_alarm": 0,
+      "frames": 24
+    },
+    {
+      "scene": 34,
+      "kind": "inner",
+      "field_seed": 720055,
+      "sensor_seed": 810035,
+      "pose_seed": 910035,
+      "rival_present": true,
+      "first_wet_visible": {
+        "station": 31.8,
+        "distance": 4.796357122926002
+      },
+      "first_true_wet_detection": {
+        "station": 31.8,
+        "distance": 4.774247980910241,
+        "lead_to_patch_start_m": 3.7900336695673893
+      },
+      "first_true_wet_patch_detection": {
+        "station": 32.2,
+        "distance": 4.440928051139169,
+        "lead_to_patch_start_m": 3.390033669567387
+      },
+      "frames_with_false_alarm": 0,
+      "frames_with_false_patch_alarm": 0,
+      "frames": 24
+    },
+    {
+      "scene": 35,
+      "kind": "outer",
+      "field_seed": 720056,
+      "sensor_seed": 810036,
+      "pose_seed": 910036,
+      "rival_present": true,
+      "first_wet_visible": {
+        "station": 31.8,
+        "distance": 4.7881370210547916
+      },
+      "first_true_wet_detection": {
+        "station": 31.8,
+        "distance": 4.7881370210547916,
+        "lead_to_patch_start_m": 3.6965792387158025
+      },
+      "first_true_wet_patch_detection": {
+        "station": 32.60000000000001,
+        "distance": 4.4134473349632914,
+        "lead_to_patch_start_m": 2.8965792387157947
+      },
+      "frames_with_false_alarm": 2,
+      "frames_with_false_patch_alarm": 0,
+      "frames": 24
+    },
+    {
+      "scene": 36,
+      "kind": "dry",
+      "field_seed": 720057,
+      "sensor_seed": 810037,
+      "pose_seed": 910037,
+      "rival_present": false,
+      "first_wet_visible": null,
+      "first_true_wet_detection": null,
+      "first_true_wet_patch_detection": null,
+      "frames_with_false_alarm": 5,
+      "frames_with_false_patch_alarm": 0,
+      "frames": 24
+    },
+    {
+      "scene": 37,
+      "kind": "inner",
+      "field_seed": 720058,
+      "sensor_seed": 810038,
+      "pose_seed": 910038,
+      "rival_present": true,
+      "first_wet_visible": {
+        "station": 31.8,
+        "distance": 4.391225569646641
+      },
+      "first_true_wet_detection": {
+        "station": 31.8,
+        "distance": 4.380975896435085,
+        "lead_to_patch_start_m": 3.658850210092435
+      },
+      "first_true_wet_patch_detection": {
+        "station": 32.2,
+        "distance": 4.095284423415507,
+        "lead_to_patch_start_m": 3.258850210092433
+      },
+      "frames_with_false_alarm": 3,
+      "frames_with_false_patch_alarm": 0,
+      "frames": 24
+    },
+    {
+      "scene": 38,
+      "kind": "outer",
+      "field_seed": 720059,
+      "sensor_seed": 810039,
+      "pose_seed": 910039,
+      "rival_present": true,
+      "first_wet_visible": {
+        "station": 31.8,
+        "distance": 4.79370529184508
+      },
+      "first_true_wet_detection": {
+        "station": 31.8,
+        "distance": 4.763483994063195,
+        "lead_to_patch_start_m": 3.8497040161476868
+      },
+      "first_true_wet_patch_detection": {
+        "station": 32.2,
+        "distance": 4.335804054745493,
+        "lead_to_patch_start_m": 3.4497040161476846
+      },
+      "frames_with_false_alarm": 2,
+      "frames_with_false_patch_alarm": 0,
+      "frames": 24
+    },
+    {
+      "scene": 39,
+      "kind": "dry",
+      "field_seed": 720060,
+      "sensor_seed": 810040,
+      "pose_seed": 910040,
+      "rival_present": true,
+      "first_wet_visible": null,
+      "first_true_wet_detection": null,
+      "first_true_wet_patch_detection": null,
+      "frames_with_false_alarm": 3,
+      "frames_with_false_patch_alarm": 0,
+      "frames": 24
+    },
+    {
+      "scene": 40,
+      "kind": "inner",
+      "field_seed": 720061,
+      "sensor_seed": 810041,
+      "pose_seed": 910041,
+      "rival_present": false,
+      "first_wet_visible": {
+        "station": 31.8,
+        "distance": 4.604214748036592
+      },
+      "first_true_wet_detection": {
+        "station": 31.8,
+        "distance": 4.573461452186862,
+        "lead_to_patch_start_m": 3.806681629423604
+      },
+      "first_true_wet_patch_detection": {
+        "station": 32.2,
+        "distance": 4.228489330569483,
+        "lead_to_patch_start_m": 3.406681629423602
+      },
+      "frames_with_false_alarm": 4,
+      "frames_with_false_patch_alarm": 0,
+      "frames": 24
+    },
+    {
+      "scene": 41,
+      "kind": "outer",
+      "field_seed": 720062,
+      "sensor_seed": 810042,
+      "pose_seed": 910042,
+      "rival_present": true,
+      "first_wet_visible": {
+        "station": 32.2,
+        "distance": 4.791160656532545
+      },
+      "first_true_wet_detection": {
+        "station": 32.2,
+        "distance": 4.758401717711808,
+        "lead_to_patch_start_m": 3.4187427723158805
+      },
+      "first_true_wet_patch_detection": {
+        "station": 32.60000000000001,
+        "distance": 4.548081432441019,
+        "lead_to_patch_start_m": 3.018742772315875
+      },
+      "frames_with_false_alarm": 0,
+      "frames_with_false_patch_alarm": 0,
+      "frames": 24
+    },
+    {
+      "scene": 42,
+      "kind": "dry",
+      "field_seed": 720063,
+      "sensor_seed": 810043,
+      "pose_seed": 910043,
+      "rival_present": true,
+      "first_wet_visible": null,
+      "first_true_wet_detection": null,
+      "first_true_wet_patch_detection": null,
+      "frames_with_false_alarm": 3,
+      "frames_with_false_patch_alarm": 0,
+      "frames": 24
+    },
+    {
+      "scene": 43,
+      "kind": "inner",
+      "field_seed": 720064,
+      "sensor_seed": 810044,
+      "pose_seed": 910044,
+      "rival_present": true,
+      "first_wet_visible": {
+        "station": 31.8,
+        "distance": 4.532761146544758
+      },
+      "first_true_wet_detection": {
+        "station": 31.8,
+        "distance": 4.532761146544758,
+        "lead_to_patch_start_m": 3.712981581869304
+      },
+      "first_true_wet_patch_detection": {
+        "station": 32.2,
+        "distance": 4.1346891994438595,
+        "lead_to_patch_start_m": 3.312981581869302
+      },
+      "frames_with_false_alarm": 0,
+      "frames_with_false_patch_alarm": 0,
+      "frames": 24
+    },
+    {
+      "scene": 44,
+      "kind": "outer",
+      "field_seed": 720065,
+      "sensor_seed": 810045,
+      "pose_seed": 910045,
+      "rival_present": false,
+      "first_wet_visible": {
+        "station": 31.8,
+        "distance": 4.7983875025913205
+      },
+      "first_true_wet_detection": {
+        "station": 31.8,
+        "distance": 4.7983875025913205,
+        "lead_to_patch_start_m": 3.6062218362675544
+      },
+      "first_true_wet_patch_detection": {
+        "station": 32.2,
+        "distance": 4.077310259690882,
+        "lead_to_patch_start_m": 3.2062218362675523
+      },
+      "frames_with_false_alarm": 2,
+      "frames_with_false_patch_alarm": 0,
+      "frames": 24
+    },
+    {
+      "scene": 45,
+      "kind": "dry",
+      "field_seed": 720066,
+      "sensor_seed": 810046,
+      "pose_seed": 910046,
+      "rival_present": true,
+      "first_wet_visible": null,
+      "first_true_wet_detection": null,
+      "first_true_wet_patch_detection": null,
+      "frames_with_false_alarm": 1,
+      "frames_with_false_patch_alarm": 0,
+      "frames": 24
+    },
+    {
+      "scene": 46,
+      "kind": "inner",
+      "field_seed": 720067,
+      "sensor_seed": 810047,
+      "pose_seed": 910047,
+      "rival_present": true,
+      "first_wet_visible": {
+        "station": 31.8,
+        "distance": 4.715657303029688
+      },
+      "first_true_wet_detection": {
+        "station": 31.8,
+        "distance": 4.616240565088961,
+        "lead_to_patch_start_m": 3.737856775255384
+      },
+      "first_true_wet_patch_detection": {
+        "station": 32.2,
+        "distance": 4.416593632908162,
+        "lead_to_patch_start_m": 3.337856775255382
+      },
+      "frames_with_false_alarm": 2,
+      "frames_with_false_patch_alarm": 0,
+      "frames": 24
+    },
+    {
+      "scene": 47,
+      "kind": "outer",
+      "field_seed": 720068,
+      "sensor_seed": 810048,
+      "pose_seed": 910048,
+      "rival_present": true,
+      "first_wet_visible": {
+        "station": 31.8,
+        "distance": 4.231118490157158
+      },
+      "first_true_wet_detection": {
+        "station": 31.8,
+        "distance": 4.1598992191554185,
+        "lead_to_patch_start_m": 3.7028067496160837
+      },
+      "first_true_wet_patch_detection": {
+        "station": 33.00000000000001,
+        "distance": 4.539244047751377,
+        "lead_to_patch_start_m": 2.5028067496160773
+      },
+      "frames_with_false_alarm": 2,
+      "frames_with_false_patch_alarm": 0,
+      "frames": 24
+    }
+  ]
+}

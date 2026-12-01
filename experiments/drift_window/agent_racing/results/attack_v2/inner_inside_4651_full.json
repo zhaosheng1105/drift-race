@@ -1,0 +1,1717 @@
+{
+  "status": "gate",
+  "gate_station": 47.4,
+  "time_s": 4.87,
+  "first_pass_s": null,
+  "rival_first_clear_s": 0.4,
+  "finish_lead_m": 0.9345121422173648,
+  "hold_at_gate_s": 0.3200000000000003,
+  "gate_lead": false,
+  "finish_speed_difference_mps": 0.4810170289400926,
+  "peak_beta_deg": 6.594484512842336,
+  "rival_peak_beta_deg": 6.260763280585957,
+  "peak_rival_beta_in_race_deg": 6.260763280585957,
+  "longest_drift_s": 0.0,
+  "drift_intervals": [],
+  "min_body_m": 0.11290707222396645,
+  "min_road_m": 0.017049837540715318,
+  "final_beta_deg": -4.377256930401936,
+  "role": "attack",
+  "surface": "inner",
+  "style": -1,
+  "arm": "full",
+  "seed": 4651,
+  "ego_scale": 1.0,
+  "rival_scale": 0.84,
+  "candidate_count": 67,
+  "guard_ticks": 0,
+  "retained_position": false,
+  "contact_updates": 13,
+  "decisions": [
+    {
+      "t": 0.0,
+      "station": 33.0,
+      "choice": 16,
+      "mode": "drift",
+      "offset": 0.4,
+      "speed_scale": 0.72,
+      "predicted_gap": -0.9766014126062146,
+      "score": 4.144118323699477,
+      "modeled_style": 0,
+      "style_log_odds": 0.0,
+      "grip_feasible": 13,
+      "predicted_peak_beta_deg": 20.410072581596193,
+      "sensor": {
+        "visible_cells": 268,
+        "occluded_cells": 214,
+        "seen_cells": 268,
+        "wet_cells": 36,
+        "contact_updates": 0,
+        "last_contact": null,
+        "first_wet": {
+          "tick": 0,
+          "station": 36.8,
+          "lateral": -0.6,
+          "distance": 2.6404396527734595,
+          "wet_probability": 0.9596981683363871
+        },
+        "first_confident_wet": {
+          "tick": 0,
+          "station": 36.8,
+          "lateral": -0.6,
+          "distance": 2.6404396527734595,
+          "wet_probability": 0.9596981683363871
+        },
+        "first_wet_cluster": {
+          "tick": 0,
+          "station": 37.4,
+          "lateral": -0.3999999999999999,
+          "distance": 3.0475182061866,
+          "wet_probability": 0.9259640690261847
+        }
+      }
+    },
+    {
+      "t": 0.14,
+      "station": 33.44274294066038,
+      "choice": 16,
+      "mode": "drift",
+      "offset": 0.4,
+      "speed_scale": 0.72,
+      "predicted_gap": -0.844816163010556,
+      "score": 3.9362247019627468,
+      "modeled_style": 0,
+      "style_log_odds": -0.2903316149074165,
+      "grip_feasible": 14,
+      "predicted_peak_beta_deg": 20.453201811140953,
+      "sensor": {
+        "visible_cells": 247,
+        "occluded_cells": 206,
+        "seen_cells": 298,
+        "wet_cells": 56,
+        "contact_updates": 2,
+        "last_contact": {
+          "station": 33.24480137878599,
+          "lateral": -0.2711913846452305,
+          "mean": 0.6504836166132206,
+          "std": 0.14502923029930984
+        },
+        "first_wet": {
+          "tick": 0,
+          "station": 36.8,
+          "lateral": -0.6,
+          "distance": 2.6404396527734595,
+          "wet_probability": 0.9596981683363871
+        },
+        "first_confident_wet": {
+          "tick": 0,
+          "station": 36.8,
+          "lateral": -0.6,
+          "distance": 2.6404396527734595,
+          "wet_probability": 0.9596981683363871
+        },
+        "first_wet_cluster": {
+          "tick": 0,
+          "station": 37.4,
+          "lateral": -0.3999999999999999,
+          "distance": 3.0475182061866,
+          "wet_probability": 0.9259640690261847
+        }
+      }
+    },
+    {
+      "t": 0.28,
+      "station": 33.85387809323413,
+      "choice": 12,
+      "mode": "drift",
+      "offset": 0.2,
+      "speed_scale": 0.72,
+      "predicted_gap": 0.23973608926790746,
+      "score": 5.49090573488464,
+      "modeled_style": -1,
+      "style_log_odds": -2.4962635553814234,
+      "grip_feasible": 12,
+      "predicted_peak_beta_deg": 33.924801890581165,
+      "sensor": {
+        "visible_cells": 139,
+        "occluded_cells": 248,
+        "seen_cells": 327,
+        "wet_cells": 63,
+        "contact_updates": 2,
+        "last_contact": {
+          "station": 33.24480137878599,
+          "lateral": -0.2711913846452305,
+          "mean": 0.6504836166132206,
+          "std": 0.14502923029930984
+        },
+        "first_wet": {
+          "tick": 0,
+          "station": 36.8,
+          "lateral": -0.6,
+          "distance": 2.6404396527734595,
+          "wet_probability": 0.9596981683363871
+        },
+        "first_confident_wet": {
+          "tick": 0,
+          "station": 36.8,
+          "lateral": -0.6,
+          "distance": 2.6404396527734595,
+          "wet_probability": 0.9596981683363871
+        },
+        "first_wet_cluster": {
+          "tick": 0,
+          "station": 37.4,
+          "lateral": -0.3999999999999999,
+          "distance": 3.0475182061866,
+          "wet_probability": 0.9259640690261847
+        }
+      }
+    },
+    {
+      "t": 0.42,
+      "station": 34.3369602485075,
+      "choice": 41,
+      "mode": "grip",
+      "offset": 0.4,
+      "speed_scale": 0.86,
+      "predicted_gap": -0.2545464090661653,
+      "score": 6.088261091356883,
+      "modeled_style": -1,
+      "style_log_odds": -8.0,
+      "grip_feasible": 11,
+      "predicted_peak_beta_deg": 17.618715213876165,
+      "sensor": {
+        "visible_cells": 111,
+        "occluded_cells": 192,
+        "seen_cells": 400,
+        "wet_cells": 65,
+        "contact_updates": 2,
+        "last_contact": {
+          "station": 33.24480137878599,
+          "lateral": -0.2711913846452305,
+          "mean": 0.6504836166132206,
+          "std": 0.14502923029930984
+        },
+        "first_wet": {
+          "tick": 0,
+          "station": 36.8,
+          "lateral": -0.6,
+          "distance": 2.6404396527734595,
+          "wet_probability": 0.9596981683363871
+        },
+        "first_confident_wet": {
+          "tick": 0,
+          "station": 36.8,
+          "lateral": -0.6,
+          "distance": 2.6404396527734595,
+          "wet_probability": 0.9596981683363871
+        },
+        "first_wet_cluster": {
+          "tick": 0,
+          "station": 37.4,
+          "lateral": -0.3999999999999999,
+          "distance": 3.0475182061866,
+          "wet_probability": 0.9259640690261847
+        }
+      }
+    },
+    {
+      "t": 0.56,
+      "station": 34.790872653977786,
+      "choice": 41,
+      "mode": "grip",
+      "offset": 0.4,
+      "speed_scale": 0.86,
+      "predicted_gap": -0.03592846707874031,
+      "score": 6.394548753173121,
+      "modeled_style": -1,
+      "style_log_odds": -8.0,
+      "grip_feasible": 10,
+      "predicted_peak_beta_deg": 13.58245399610247,
+      "sensor": {
+        "visible_cells": 116,
+        "occluded_cells": 110,
+        "seen_cells": 421,
+        "wet_cells": 67,
+        "contact_updates": 2,
+        "last_contact": {
+          "station": 33.24480137878599,
+          "lateral": -0.2711913846452305,
+          "mean": 0.6504836166132206,
+          "std": 0.14502923029930984
+        },
+        "first_wet": {
+          "tick": 0,
+          "station": 36.8,
+          "lateral": -0.6,
+          "distance": 2.6404396527734595,
+          "wet_probability": 0.9596981683363871
+        },
+        "first_confident_wet": {
+          "tick": 0,
+          "station": 36.8,
+          "lateral": -0.6,
+          "distance": 2.6404396527734595,
+          "wet_probability": 0.9596981683363871
+        },
+        "first_wet_cluster": {
+          "tick": 0,
+          "station": 37.4,
+          "lateral": -0.3999999999999999,
+          "distance": 3.0475182061866,
+          "wet_probability": 0.9259640690261847
+        }
+      }
+    },
+    {
+      "t": 0.7000000000000001,
+      "station": 35.11164141476718,
+      "choice": 41,
+      "mode": "grip",
+      "offset": 0.4,
+      "speed_scale": 0.86,
+      "predicted_gap": 0.04243583889061853,
+      "score": 6.362692531299258,
+      "modeled_style": -1,
+      "style_log_odds": -8.0,
+      "grip_feasible": 10,
+      "predicted_peak_beta_deg": 13.706066002460592,
+      "sensor": {
+        "visible_cells": 110,
+        "occluded_cells": 48,
+        "seen_cells": 428,
+        "wet_cells": 69,
+        "contact_updates": 2,
+        "last_contact": {
+          "station": 33.24480137878599,
+          "lateral": -0.2711913846452305,
+          "mean": 0.6504836166132206,
+          "std": 0.14502923029930984
+        },
+        "first_wet": {
+          "tick": 0,
+          "station": 36.8,
+          "lateral": -0.6,
+          "distance": 2.6404396527734595,
+          "wet_probability": 0.9596981683363871
+        },
+        "first_confident_wet": {
+          "tick": 0,
+          "station": 36.8,
+          "lateral": -0.6,
+          "distance": 2.6404396527734595,
+          "wet_probability": 0.9596981683363871
+        },
+        "first_wet_cluster": {
+          "tick": 0,
+          "station": 37.4,
+          "lateral": -0.3999999999999999,
+          "distance": 3.0475182061866,
+          "wet_probability": 0.9259640690261847
+        }
+      }
+    },
+    {
+      "t": 0.84,
+      "station": 35.388502413692635,
+      "choice": 41,
+      "mode": "grip",
+      "offset": 0.4,
+      "speed_scale": 0.86,
+      "predicted_gap": 0.18236357775911216,
+      "score": 6.185306533352105,
+      "modeled_style": -1,
+      "style_log_odds": -8.0,
+      "grip_feasible": 10,
+      "predicted_peak_beta_deg": 13.759948466108815,
+      "sensor": {
+        "visible_cells": 106,
+        "occluded_cells": 35,
+        "seen_cells": 429,
+        "wet_cells": 69,
+        "contact_updates": 2,
+        "last_contact": {
+          "station": 33.24480137878599,
+          "lateral": -0.2711913846452305,
+          "mean": 0.6504836166132206,
+          "std": 0.14502923029930984
+        },
+        "first_wet": {
+          "tick": 0,
+          "station": 36.8,
+          "lateral": -0.6,
+          "distance": 2.6404396527734595,
+          "wet_probability": 0.9596981683363871
+        },
+        "first_confident_wet": {
+          "tick": 0,
+          "station": 36.8,
+          "lateral": -0.6,
+          "distance": 2.6404396527734595,
+          "wet_probability": 0.9596981683363871
+        },
+        "first_wet_cluster": {
+          "tick": 0,
+          "station": 37.4,
+          "lateral": -0.3999999999999999,
+          "distance": 3.0475182061866,
+          "wet_probability": 0.9259640690261847
+        }
+      }
+    },
+    {
+      "t": 0.98,
+      "station": 35.6614576976905,
+      "choice": 36,
+      "mode": "grip",
+      "offset": 0.2,
+      "speed_scale": 0.72,
+      "predicted_gap": -1.0558649692748716,
+      "score": 3.960760698009791,
+      "modeled_style": -1,
+      "style_log_odds": -8.0,
+      "grip_feasible": 10,
+      "predicted_peak_beta_deg": 4.086584586470475,
+      "sensor": {
+        "visible_cells": 107,
+        "occluded_cells": 51,
+        "seen_cells": 429,
+        "wet_cells": 69,
+        "contact_updates": 2,
+        "last_contact": {
+          "station": 33.24480137878599,
+          "lateral": -0.2711913846452305,
+          "mean": 0.6504836166132206,
+          "std": 0.14502923029930984
+        },
+        "first_wet": {
+          "tick": 0,
+          "station": 36.8,
+          "lateral": -0.6,
+          "distance": 2.6404396527734595,
+          "wet_probability": 0.9596981683363871
+        },
+        "first_confident_wet": {
+          "tick": 0,
+          "station": 36.8,
+          "lateral": -0.6,
+          "distance": 2.6404396527734595,
+          "wet_probability": 0.9596981683363871
+        },
+        "first_wet_cluster": {
+          "tick": 0,
+          "station": 37.4,
+          "lateral": -0.3999999999999999,
+          "distance": 3.0475182061866,
+          "wet_probability": 0.9259640690261847
+        }
+      }
+    },
+    {
+      "t": 1.12,
+      "station": 35.93276376206365,
+      "choice": 41,
+      "mode": "grip",
+      "offset": 0.4,
+      "speed_scale": 0.86,
+      "predicted_gap": 0.6666742180023277,
+      "score": 6.789127611978318,
+      "modeled_style": -1,
+      "style_log_odds": -8.0,
+      "grip_feasible": 13,
+      "predicted_peak_beta_deg": 7.098203272845768,
+      "sensor": {
+        "visible_cells": 112,
+        "occluded_cells": 123,
+        "seen_cells": 430,
+        "wet_cells": 68,
+        "contact_updates": 2,
+        "last_contact": {
+          "station": 33.24480137878599,
+          "lateral": -0.2711913846452305,
+          "mean": 0.6504836166132206,
+          "std": 0.14502923029930984
+        },
+        "first_wet": {
+          "tick": 0,
+          "station": 36.8,
+          "lateral": -0.6,
+          "distance": 2.6404396527734595,
+          "wet_probability": 0.9596981683363871
+        },
+        "first_confident_wet": {
+          "tick": 0,
+          "station": 36.8,
+          "lateral": -0.6,
+          "distance": 2.6404396527734595,
+          "wet_probability": 0.9596981683363871
+        },
+        "first_wet_cluster": {
+          "tick": 0,
+          "station": 37.4,
+          "lateral": -0.3999999999999999,
+          "distance": 3.0475182061866,
+          "wet_probability": 0.9259640690261847
+        }
+      }
+    },
+    {
+      "t": 1.26,
+      "station": 36.20588662321533,
+      "choice": 41,
+      "mode": "grip",
+      "offset": 0.4,
+      "speed_scale": 0.86,
+      "predicted_gap": 0.7332610264325794,
+      "score": 7.732870939292632,
+      "modeled_style": -1,
+      "style_log_odds": -6.747024074075534,
+      "grip_feasible": 12,
+      "predicted_peak_beta_deg": 7.026928382694516,
+      "sensor": {
+        "visible_cells": 180,
+        "occluded_cells": 162,
+        "seen_cells": 478,
+        "wet_cells": 74,
+        "contact_updates": 2,
+        "last_contact": {
+          "station": 33.24480137878599,
+          "lateral": -0.2711913846452305,
+          "mean": 0.6504836166132206,
+          "std": 0.14502923029930984
+        },
+        "first_wet": {
+          "tick": 0,
+          "station": 36.8,
+          "lateral": -0.6,
+          "distance": 2.6404396527734595,
+          "wet_probability": 0.9596981683363871
+        },
+        "first_confident_wet": {
+          "tick": 0,
+          "station": 36.8,
+          "lateral": -0.6,
+          "distance": 2.6404396527734595,
+          "wet_probability": 0.9596981683363871
+        },
+        "first_wet_cluster": {
+          "tick": 0,
+          "station": 37.4,
+          "lateral": -0.3999999999999999,
+          "distance": 3.0475182061866,
+          "wet_probability": 0.9259640690261847
+        }
+      }
+    },
+    {
+      "t": 1.4000000000000001,
+      "station": 36.48978097149404,
+      "choice": 41,
+      "mode": "grip",
+      "offset": 0.4,
+      "speed_scale": 0.86,
+      "predicted_gap": 0.7516420823913705,
+      "score": 7.368675276091415,
+      "modeled_style": -1,
+      "style_log_odds": -6.04352593330431,
+      "grip_feasible": 16,
+      "predicted_peak_beta_deg": 6.942589797914938,
+      "sensor": {
+        "visible_cells": 207,
+        "occluded_cells": 183,
+        "seen_cells": 538,
+        "wet_cells": 79,
+        "contact_updates": 2,
+        "last_contact": {
+          "station": 33.24480137878599,
+          "lateral": -0.2711913846452305,
+          "mean": 0.6504836166132206,
+          "std": 0.14502923029930984
+        },
+        "first_wet": {
+          "tick": 0,
+          "station": 36.8,
+          "lateral": -0.6,
+          "distance": 2.6404396527734595,
+          "wet_probability": 0.9596981683363871
+        },
+        "first_confident_wet": {
+          "tick": 0,
+          "station": 36.8,
+          "lateral": -0.6,
+          "distance": 2.6404396527734595,
+          "wet_probability": 0.9596981683363871
+        },
+        "first_wet_cluster": {
+          "tick": 0,
+          "station": 37.4,
+          "lateral": -0.3999999999999999,
+          "distance": 3.0475182061866,
+          "wet_probability": 0.9259640690261847
+        }
+      }
+    },
+    {
+      "t": 1.54,
+      "station": 36.78442514306364,
+      "choice": 41,
+      "mode": "grip",
+      "offset": 0.4,
+      "speed_scale": 0.86,
+      "predicted_gap": 0.7790157003706071,
+      "score": 7.168236176460184,
+      "modeled_style": -1,
+      "style_log_odds": -5.7857612763174515,
+      "grip_feasible": 16,
+      "predicted_peak_beta_deg": 6.891191587265431,
+      "sensor": {
+        "visible_cells": 192,
+        "occluded_cells": 200,
+        "seen_cells": 555,
+        "wet_cells": 81,
+        "contact_updates": 2,
+        "last_contact": {
+          "station": 33.24480137878599,
+          "lateral": -0.2711913846452305,
+          "mean": 0.6504836166132206,
+          "std": 0.14502923029930984
+        },
+        "first_wet": {
+          "tick": 0,
+          "station": 36.8,
+          "lateral": -0.6,
+          "distance": 2.6404396527734595,
+          "wet_probability": 0.9596981683363871
+        },
+        "first_confident_wet": {
+          "tick": 0,
+          "station": 36.8,
+          "lateral": -0.6,
+          "distance": 2.6404396527734595,
+          "wet_probability": 0.9596981683363871
+        },
+        "first_wet_cluster": {
+          "tick": 0,
+          "station": 37.4,
+          "lateral": -0.3999999999999999,
+          "distance": 3.0475182061866,
+          "wet_probability": 0.9259640690261847
+        }
+      }
+    },
+    {
+      "t": 1.68,
+      "station": 37.093446961267276,
+      "choice": 41,
+      "mode": "grip",
+      "offset": 0.4,
+      "speed_scale": 0.86,
+      "predicted_gap": 0.7979442371707677,
+      "score": 7.211174947218857,
+      "modeled_style": -1,
+      "style_log_odds": -7.4521860024329865,
+      "grip_feasible": 15,
+      "predicted_peak_beta_deg": 6.900108955774479,
+      "sensor": {
+        "visible_cells": 182,
+        "occluded_cells": 208,
+        "seen_cells": 572,
+        "wet_cells": 81,
+        "contact_updates": 2,
+        "last_contact": {
+          "station": 33.24480137878599,
+          "lateral": -0.2711913846452305,
+          "mean": 0.6504836166132206,
+          "std": 0.14502923029930984
+        },
+        "first_wet": {
+          "tick": 0,
+          "station": 36.8,
+          "lateral": -0.6,
+          "distance": 2.6404396527734595,
+          "wet_probability": 0.9596981683363871
+        },
+        "first_confident_wet": {
+          "tick": 0,
+          "station": 36.8,
+          "lateral": -0.6,
+          "distance": 2.6404396527734595,
+          "wet_probability": 0.9596981683363871
+        },
+        "first_wet_cluster": {
+          "tick": 0,
+          "station": 37.4,
+          "lateral": -0.3999999999999999,
+          "distance": 3.0475182061866,
+          "wet_probability": 0.9259640690261847
+        }
+      }
+    },
+    {
+      "t": 1.82,
+      "station": 37.422662952460044,
+      "choice": 41,
+      "mode": "grip",
+      "offset": 0.4,
+      "speed_scale": 0.86,
+      "predicted_gap": 0.7986540900726311,
+      "score": 7.0359253452145,
+      "modeled_style": -1,
+      "style_log_odds": -7.937769790054222,
+      "grip_feasible": 8,
+      "predicted_peak_beta_deg": 6.945232457286801,
+      "sensor": {
+        "visible_cells": 176,
+        "occluded_cells": 211,
+        "seen_cells": 591,
+        "wet_cells": 81,
+        "contact_updates": 2,
+        "last_contact": {
+          "station": 33.24480137878599,
+          "lateral": -0.2711913846452305,
+          "mean": 0.6504836166132206,
+          "std": 0.14502923029930984
+        },
+        "first_wet": {
+          "tick": 0,
+          "station": 36.8,
+          "lateral": -0.6,
+          "distance": 2.6404396527734595,
+          "wet_probability": 0.9596981683363871
+        },
+        "first_confident_wet": {
+          "tick": 0,
+          "station": 36.8,
+          "lateral": -0.6,
+          "distance": 2.6404396527734595,
+          "wet_probability": 0.9596981683363871
+        },
+        "first_wet_cluster": {
+          "tick": 0,
+          "station": 37.4,
+          "lateral": -0.3999999999999999,
+          "distance": 3.0475182061866,
+          "wet_probability": 0.9259640690261847
+        }
+      }
+    },
+    {
+      "t": 1.96,
+      "station": 37.76383236021035,
+      "choice": 41,
+      "mode": "grip",
+      "offset": 0.4,
+      "speed_scale": 0.86,
+      "predicted_gap": 0.7877027248424895,
+      "score": 6.456347141602251,
+      "modeled_style": -1,
+      "style_log_odds": -8.0,
+      "grip_feasible": 8,
+      "predicted_peak_beta_deg": 6.96947636596347,
+      "sensor": {
+        "visible_cells": 174,
+        "occluded_cells": 209,
+        "seen_cells": 616,
+        "wet_cells": 83,
+        "contact_updates": 2,
+        "last_contact": {
+          "station": 33.24480137878599,
+          "lateral": -0.2711913846452305,
+          "mean": 0.6504836166132206,
+          "std": 0.14502923029930984
+        },
+        "first_wet": {
+          "tick": 0,
+          "station": 36.8,
+          "lateral": -0.6,
+          "distance": 2.6404396527734595,
+          "wet_probability": 0.9596981683363871
+        },
+        "first_confident_wet": {
+          "tick": 0,
+          "station": 36.8,
+          "lateral": -0.6,
+          "distance": 2.6404396527734595,
+          "wet_probability": 0.9596981683363871
+        },
+        "first_wet_cluster": {
+          "tick": 0,
+          "station": 37.4,
+          "lateral": -0.3999999999999999,
+          "distance": 3.0475182061866,
+          "wet_probability": 0.9259640690261847
+        }
+      }
+    },
+    {
+      "t": 2.1,
+      "station": 38.111939687213166,
+      "choice": 41,
+      "mode": "grip",
+      "offset": 0.4,
+      "speed_scale": 0.86,
+      "predicted_gap": 0.7994454391457992,
+      "score": 5.649325151598264,
+      "modeled_style": -1,
+      "style_log_odds": -7.553720183117573,
+      "grip_feasible": 6,
+      "predicted_peak_beta_deg": 6.907960740545561,
+      "sensor": {
+        "visible_cells": 173,
+        "occluded_cells": 207,
+        "seen_cells": 634,
+        "wet_cells": 83,
+        "contact_updates": 2,
+        "last_contact": {
+          "station": 33.24480137878599,
+          "lateral": -0.2711913846452305,
+          "mean": 0.6504836166132206,
+          "std": 0.14502923029930984
+        },
+        "first_wet": {
+          "tick": 0,
+          "station": 36.8,
+          "lateral": -0.6,
+          "distance": 2.6404396527734595,
+          "wet_probability": 0.9596981683363871
+        },
+        "first_confident_wet": {
+          "tick": 0,
+          "station": 36.8,
+          "lateral": -0.6,
+          "distance": 2.6404396527734595,
+          "wet_probability": 0.9596981683363871
+        },
+        "first_wet_cluster": {
+          "tick": 0,
+          "station": 37.4,
+          "lateral": -0.3999999999999999,
+          "distance": 3.0475182061866,
+          "wet_probability": 0.9259640690261847
+        }
+      }
+    },
+    {
+      "t": 2.24,
+      "station": 38.4616694614213,
+      "choice": 41,
+      "mode": "grip",
+      "offset": 0.4,
+      "speed_scale": 0.86,
+      "predicted_gap": 0.7988139353470416,
+      "score": 5.530085282155144,
+      "modeled_style": -1,
+      "style_log_odds": -8.0,
+      "grip_feasible": 7,
+      "predicted_peak_beta_deg": 6.727682241388499,
+      "sensor": {
+        "visible_cells": 169,
+        "occluded_cells": 203,
+        "seen_cells": 648,
+        "wet_cells": 83,
+        "contact_updates": 2,
+        "last_contact": {
+          "station": 33.24480137878599,
+          "lateral": -0.2711913846452305,
+          "mean": 0.6504836166132206,
+          "std": 0.14502923029930984
+        },
+        "first_wet": {
+          "tick": 0,
+          "station": 36.8,
+          "lateral": -0.6,
+          "distance": 2.6404396527734595,
+          "wet_probability": 0.9596981683363871
+        },
+        "first_confident_wet": {
+          "tick": 0,
+          "station": 36.8,
+          "lateral": -0.6,
+          "distance": 2.6404396527734595,
+          "wet_probability": 0.9596981683363871
+        },
+        "first_wet_cluster": {
+          "tick": 0,
+          "station": 37.4,
+          "lateral": -0.3999999999999999,
+          "distance": 3.0475182061866,
+          "wet_probability": 0.9259640690261847
+        }
+      }
+    },
+    {
+      "t": 2.38,
+      "station": 38.80353460462321,
+      "choice": 41,
+      "mode": "grip",
+      "offset": 0.4,
+      "speed_scale": 0.86,
+      "predicted_gap": 0.7973444724523802,
+      "score": 5.15900231529363,
+      "modeled_style": -1,
+      "style_log_odds": -8.0,
+      "grip_feasible": 9,
+      "predicted_peak_beta_deg": 6.792173532246238,
+      "sensor": {
+        "visible_cells": 167,
+        "occluded_cells": 201,
+        "seen_cells": 660,
+        "wet_cells": 84,
+        "contact_updates": 2,
+        "last_contact": {
+          "station": 33.24480137878599,
+          "lateral": -0.2711913846452305,
+          "mean": 0.6504836166132206,
+          "std": 0.14502923029930984
+        },
+        "first_wet": {
+          "tick": 0,
+          "station": 36.8,
+          "lateral": -0.6,
+          "distance": 2.6404396527734595,
+          "wet_probability": 0.9596981683363871
+        },
+        "first_confident_wet": {
+          "tick": 0,
+          "station": 36.8,
+          "lateral": -0.6,
+          "distance": 2.6404396527734595,
+          "wet_probability": 0.9596981683363871
+        },
+        "first_wet_cluster": {
+          "tick": 0,
+          "station": 37.4,
+          "lateral": -0.3999999999999999,
+          "distance": 3.0475182061866,
+          "wet_probability": 0.9259640690261847
+        }
+      }
+    },
+    {
+      "t": 2.52,
+      "station": 39.152927262013364,
+      "choice": 41,
+      "mode": "grip",
+      "offset": 0.4,
+      "speed_scale": 0.86,
+      "predicted_gap": 0.7890795728563305,
+      "score": 4.70890105264425,
+      "modeled_style": -1,
+      "style_log_odds": -8.0,
+      "grip_feasible": 10,
+      "predicted_peak_beta_deg": 6.816436200464973,
+      "sensor": {
+        "visible_cells": 176,
+        "occluded_cells": 188,
+        "seen_cells": 676,
+        "wet_cells": 84,
+        "contact_updates": 2,
+        "last_contact": {
+          "station": 33.24480137878599,
+          "lateral": -0.2711913846452305,
+          "mean": 0.6504836166132206,
+          "std": 0.14502923029930984
+        },
+        "first_wet": {
+          "tick": 0,
+          "station": 36.8,
+          "lateral": -0.6,
+          "distance": 2.6404396527734595,
+          "wet_probability": 0.9596981683363871
+        },
+        "first_confident_wet": {
+          "tick": 0,
+          "station": 36.8,
+          "lateral": -0.6,
+          "distance": 2.6404396527734595,
+          "wet_probability": 0.9596981683363871
+        },
+        "first_wet_cluster": {
+          "tick": 0,
+          "station": 37.4,
+          "lateral": -0.3999999999999999,
+          "distance": 3.0475182061866,
+          "wet_probability": 0.9259640690261847
+        }
+      }
+    },
+    {
+      "t": 2.66,
+      "station": 39.52751736374498,
+      "choice": 41,
+      "mode": "grip",
+      "offset": 0.4,
+      "speed_scale": 0.86,
+      "predicted_gap": 0.781923115100625,
+      "score": 4.849751746285306,
+      "modeled_style": -1,
+      "style_log_odds": -8.0,
+      "grip_feasible": 2,
+      "predicted_peak_beta_deg": 6.740185467476381,
+      "sensor": {
+        "visible_cells": 204,
+        "occluded_cells": 160,
+        "seen_cells": 700,
+        "wet_cells": 84,
+        "contact_updates": 2,
+        "last_contact": {
+          "station": 33.24480137878599,
+          "lateral": -0.2711913846452305,
+          "mean": 0.6504836166132206,
+          "std": 0.14502923029930984
+        },
+        "first_wet": {
+          "tick": 0,
+          "station": 36.8,
+          "lateral": -0.6,
+          "distance": 2.6404396527734595,
+          "wet_probability": 0.9596981683363871
+        },
+        "first_confident_wet": {
+          "tick": 0,
+          "station": 36.8,
+          "lateral": -0.6,
+          "distance": 2.6404396527734595,
+          "wet_probability": 0.9596981683363871
+        },
+        "first_wet_cluster": {
+          "tick": 0,
+          "station": 37.4,
+          "lateral": -0.3999999999999999,
+          "distance": 3.0475182061866,
+          "wet_probability": 0.9259640690261847
+        }
+      }
+    },
+    {
+      "t": 2.8000000000000003,
+      "station": 39.927081322500996,
+      "choice": 41,
+      "mode": "grip",
+      "offset": 0.4,
+      "speed_scale": 0.86,
+      "predicted_gap": 0.7743419330448873,
+      "score": 4.64689538621812,
+      "modeled_style": -1,
+      "style_log_odds": -8.0,
+      "grip_feasible": 3,
+      "predicted_peak_beta_deg": 6.655023872437401,
+      "sensor": {
+        "visible_cells": 232,
+        "occluded_cells": 152,
+        "seen_cells": 742,
+        "wet_cells": 84,
+        "contact_updates": 2,
+        "last_contact": {
+          "station": 33.24480137878599,
+          "lateral": -0.2711913846452305,
+          "mean": 0.6504836166132206,
+          "std": 0.14502923029930984
+        },
+        "first_wet": {
+          "tick": 0,
+          "station": 36.8,
+          "lateral": -0.6,
+          "distance": 2.6404396527734595,
+          "wet_probability": 0.9596981683363871
+        },
+        "first_confident_wet": {
+          "tick": 0,
+          "station": 36.8,
+          "lateral": -0.6,
+          "distance": 2.6404396527734595,
+          "wet_probability": 0.9596981683363871
+        },
+        "first_wet_cluster": {
+          "tick": 0,
+          "station": 37.4,
+          "lateral": -0.3999999999999999,
+          "distance": 3.0475182061866,
+          "wet_probability": 0.9259640690261847
+        }
+      }
+    },
+    {
+      "t": 2.94,
+      "station": 40.35875297150566,
+      "choice": 41,
+      "mode": "grip",
+      "offset": 0.4,
+      "speed_scale": 0.86,
+      "predicted_gap": 0.7653042590759824,
+      "score": 4.064746061443131,
+      "modeled_style": -1,
+      "style_log_odds": -7.878703821941771,
+      "grip_feasible": 10,
+      "predicted_peak_beta_deg": 6.547275680212538,
+      "sensor": {
+        "visible_cells": 262,
+        "occluded_cells": 153,
+        "seen_cells": 800,
+        "wet_cells": 84,
+        "contact_updates": 2,
+        "last_contact": {
+          "station": 33.24480137878599,
+          "lateral": -0.2711913846452305,
+          "mean": 0.6504836166132206,
+          "std": 0.14502923029930984
+        },
+        "first_wet": {
+          "tick": 0,
+          "station": 36.8,
+          "lateral": -0.6,
+          "distance": 2.6404396527734595,
+          "wet_probability": 0.9596981683363871
+        },
+        "first_confident_wet": {
+          "tick": 0,
+          "station": 36.8,
+          "lateral": -0.6,
+          "distance": 2.6404396527734595,
+          "wet_probability": 0.9596981683363871
+        },
+        "first_wet_cluster": {
+          "tick": 0,
+          "station": 37.4,
+          "lateral": -0.3999999999999999,
+          "distance": 3.0475182061866,
+          "wet_probability": 0.9259640690261847
+        }
+      }
+    },
+    {
+      "t": 3.08,
+      "station": 40.84085151644957,
+      "choice": 41,
+      "mode": "grip",
+      "offset": 0.4,
+      "speed_scale": 0.86,
+      "predicted_gap": 0.7596316400566678,
+      "score": 3.9904630806996524,
+      "modeled_style": -1,
+      "style_log_odds": -7.032283556316136,
+      "grip_feasible": 10,
+      "predicted_peak_beta_deg": 6.5369503909141455,
+      "sensor": {
+        "visible_cells": 278,
+        "occluded_cells": 195,
+        "seen_cells": 882,
+        "wet_cells": 85,
+        "contact_updates": 2,
+        "last_contact": {
+          "station": 33.24480137878599,
+          "lateral": -0.2711913846452305,
+          "mean": 0.6504836166132206,
+          "std": 0.14502923029930984
+        },
+        "first_wet": {
+          "tick": 0,
+          "station": 36.8,
+          "lateral": -0.6,
+          "distance": 2.6404396527734595,
+          "wet_probability": 0.9596981683363871
+        },
+        "first_confident_wet": {
+          "tick": 0,
+          "station": 36.8,
+          "lateral": -0.6,
+          "distance": 2.6404396527734595,
+          "wet_probability": 0.9596981683363871
+        },
+        "first_wet_cluster": {
+          "tick": 0,
+          "station": 37.4,
+          "lateral": -0.3999999999999999,
+          "distance": 3.0475182061866,
+          "wet_probability": 0.9259640690261847
+        }
+      }
+    },
+    {
+      "t": 3.22,
+      "station": 41.36051730280408,
+      "choice": 41,
+      "mode": "grip",
+      "offset": 0.4,
+      "speed_scale": 0.86,
+      "predicted_gap": 0.7489019299930604,
+      "score": 3.5025843317986576,
+      "modeled_style": -1,
+      "style_log_odds": -7.314641772509505,
+      "grip_feasible": 6,
+      "predicted_peak_beta_deg": 6.32927774512081,
+      "sensor": {
+        "visible_cells": 318,
+        "occluded_cells": 253,
+        "seen_cells": 1006,
+        "wet_cells": 84,
+        "contact_updates": 2,
+        "last_contact": {
+          "station": 33.24480137878599,
+          "lateral": -0.2711913846452305,
+          "mean": 0.6504836166132206,
+          "std": 0.14502923029930984
+        },
+        "first_wet": {
+          "tick": 0,
+          "station": 36.8,
+          "lateral": -0.6,
+          "distance": 2.6404396527734595,
+          "wet_probability": 0.9596981683363871
+        },
+        "first_confident_wet": {
+          "tick": 0,
+          "station": 36.8,
+          "lateral": -0.6,
+          "distance": 2.6404396527734595,
+          "wet_probability": 0.9596981683363871
+        },
+        "first_wet_cluster": {
+          "tick": 0,
+          "station": 37.4,
+          "lateral": -0.3999999999999999,
+          "distance": 3.0475182061866,
+          "wet_probability": 0.9259640690261847
+        }
+      }
+    },
+    {
+      "t": 3.36,
+      "station": 41.88700943461488,
+      "choice": 42,
+      "mode": "grip",
+      "offset": 0.4,
+      "speed_scale": 1.0,
+      "predicted_gap": 0.693760883115921,
+      "score": 4.4496837353972785,
+      "modeled_style": -1,
+      "style_log_odds": -7.069733655003027,
+      "grip_feasible": 7,
+      "predicted_peak_beta_deg": 15.532585161049784,
+      "sensor": {
+        "visible_cells": 577,
+        "occluded_cells": 95,
+        "seen_cells": 1260,
+        "wet_cells": 84,
+        "contact_updates": 2,
+        "last_contact": {
+          "station": 33.24480137878599,
+          "lateral": -0.2711913846452305,
+          "mean": 0.6504836166132206,
+          "std": 0.14502923029930984
+        },
+        "first_wet": {
+          "tick": 0,
+          "station": 36.8,
+          "lateral": -0.6,
+          "distance": 2.6404396527734595,
+          "wet_probability": 0.9596981683363871
+        },
+        "first_confident_wet": {
+          "tick": 0,
+          "station": 36.8,
+          "lateral": -0.6,
+          "distance": 2.6404396527734595,
+          "wet_probability": 0.9596981683363871
+        },
+        "first_wet_cluster": {
+          "tick": 0,
+          "station": 37.4,
+          "lateral": -0.3999999999999999,
+          "distance": 3.0475182061866,
+          "wet_probability": 0.9259640690261847
+        }
+      }
+    },
+    {
+      "t": 3.5,
+      "station": 42.40733638503328,
+      "choice": 42,
+      "mode": "grip",
+      "offset": 0.4,
+      "speed_scale": 1.0,
+      "predicted_gap": 0.6903662424527326,
+      "score": 4.228261081204016,
+      "modeled_style": -1,
+      "style_log_odds": -8.0,
+      "grip_feasible": 5,
+      "predicted_peak_beta_deg": 14.416818647358753,
+      "sensor": {
+        "visible_cells": 644,
+        "occluded_cells": 38,
+        "seen_cells": 1369,
+        "wet_cells": 85,
+        "contact_updates": 2,
+        "last_contact": {
+          "station": 33.24480137878599,
+          "lateral": -0.2711913846452305,
+          "mean": 0.6504836166132206,
+          "std": 0.14502923029930984
+        },
+        "first_wet": {
+          "tick": 0,
+          "station": 36.8,
+          "lateral": -0.6,
+          "distance": 2.6404396527734595,
+          "wet_probability": 0.9596981683363871
+        },
+        "first_confident_wet": {
+          "tick": 0,
+          "station": 36.8,
+          "lateral": -0.6,
+          "distance": 2.6404396527734595,
+          "wet_probability": 0.9596981683363871
+        },
+        "first_wet_cluster": {
+          "tick": 0,
+          "station": 37.4,
+          "lateral": -0.3999999999999999,
+          "distance": 3.0475182061866,
+          "wet_probability": 0.9259640690261847
+        }
+      }
+    },
+    {
+      "t": 3.64,
+      "station": 42.93853076937109,
+      "choice": 42,
+      "mode": "grip",
+      "offset": 0.4,
+      "speed_scale": 1.0,
+      "predicted_gap": 0.652593184437869,
+      "score": 3.8187518689608977,
+      "modeled_style": -1,
+      "style_log_odds": -8.0,
+      "grip_feasible": 15,
+      "predicted_peak_beta_deg": 16.900603628473092,
+      "sensor": {
+        "visible_cells": 605,
+        "occluded_cells": 16,
+        "seen_cells": 1410,
+        "wet_cells": 84,
+        "contact_updates": 2,
+        "last_contact": {
+          "station": 33.24480137878599,
+          "lateral": -0.2711913846452305,
+          "mean": 0.6504836166132206,
+          "std": 0.14502923029930984
+        },
+        "first_wet": {
+          "tick": 0,
+          "station": 36.8,
+          "lateral": -0.6,
+          "distance": 2.6404396527734595,
+          "wet_probability": 0.9596981683363871
+        },
+        "first_confident_wet": {
+          "tick": 0,
+          "station": 36.8,
+          "lateral": -0.6,
+          "distance": 2.6404396527734595,
+          "wet_probability": 0.9596981683363871
+        },
+        "first_wet_cluster": {
+          "tick": 0,
+          "station": 37.4,
+          "lateral": -0.3999999999999999,
+          "distance": 3.0475182061866,
+          "wet_probability": 0.9259640690261847
+        }
+      }
+    },
+    {
+      "t": 3.7800000000000002,
+      "station": 43.490209409084,
+      "choice": 42,
+      "mode": "grip",
+      "offset": 0.4,
+      "speed_scale": 1.0,
+      "predicted_gap": 0.6322471046733966,
+      "score": 3.476506126336505,
+      "modeled_style": -1,
+      "style_log_odds": -8.0,
+      "grip_feasible": 15,
+      "predicted_peak_beta_deg": 17.065377399499575,
+      "sensor": {
+        "visible_cells": 512,
+        "occluded_cells": 7,
+        "seen_cells": 1410,
+        "wet_cells": 84,
+        "contact_updates": 2,
+        "last_contact": {
+          "station": 33.24480137878599,
+          "lateral": -0.2711913846452305,
+          "mean": 0.6504836166132206,
+          "std": 0.14502923029930984
+        },
+        "first_wet": {
+          "tick": 0,
+          "station": 36.8,
+          "lateral": -0.6,
+          "distance": 2.6404396527734595,
+          "wet_probability": 0.9596981683363871
+        },
+        "first_confident_wet": {
+          "tick": 0,
+          "station": 36.8,
+          "lateral": -0.6,
+          "distance": 2.6404396527734595,
+          "wet_probability": 0.9596981683363871
+        },
+        "first_wet_cluster": {
+          "tick": 0,
+          "station": 37.4,
+          "lateral": -0.3999999999999999,
+          "distance": 3.0475182061866,
+          "wet_probability": 0.9259640690261847
+        }
+      }
+    },
+    {
+      "t": 3.92,
+      "station": 44.073730732822405,
+      "choice": 15,
+      "mode": "drift",
+      "offset": 0.2,
+      "speed_scale": 1.055,
+      "predicted_gap": 0.9053446057330419,
+      "score": 8.127134168175758,
+      "modeled_style": -1,
+      "style_log_odds": -8.0,
+      "grip_feasible": 11,
+      "predicted_peak_beta_deg": 7.959674060075842,
+      "sensor": {
+        "visible_cells": 414,
+        "occluded_cells": 0,
+        "seen_cells": 1410,
+        "wet_cells": 84,
+        "contact_updates": 2,
+        "last_contact": {
+          "station": 33.24480137878599,
+          "lateral": -0.2711913846452305,
+          "mean": 0.6504836166132206,
+          "std": 0.14502923029930984
+        },
+        "first_wet": {
+          "tick": 0,
+          "station": 36.8,
+          "lateral": -0.6,
+          "distance": 2.6404396527734595,
+          "wet_probability": 0.9596981683363871
+        },
+        "first_confident_wet": {
+          "tick": 0,
+          "station": 36.8,
+          "lateral": -0.6,
+          "distance": 2.6404396527734595,
+          "wet_probability": 0.9596981683363871
+        },
+        "first_wet_cluster": {
+          "tick": 0,
+          "station": 37.4,
+          "lateral": -0.3999999999999999,
+          "distance": 3.0475182061866,
+          "wet_probability": 0.9259640690261847
+        }
+      }
+    },
+    {
+      "t": 4.0600000000000005,
+      "station": 44.65894335915989,
+      "choice": 19,
+      "mode": "drift",
+      "offset": 0.4,
+      "speed_scale": 1.055,
+      "predicted_gap": 0.9848923660050204,
+      "score": 7.884544484822003,
+      "modeled_style": -1,
+      "style_log_odds": -8.0,
+      "grip_feasible": 16,
+      "predicted_peak_beta_deg": 7.165659399554946,
+      "sensor": {
+        "visible_cells": 325,
+        "occluded_cells": 0,
+        "seen_cells": 1410,
+        "wet_cells": 84,
+        "contact_updates": 2,
+        "last_contact": {
+          "station": 33.24480137878599,
+          "lateral": -0.2711913846452305,
+          "mean": 0.6504836166132206,
+          "std": 0.14502923029930984
+        },
+        "first_wet": {
+          "tick": 0,
+          "station": 36.8,
+          "lateral": -0.6,
+          "distance": 2.6404396527734595,
+          "wet_probability": 0.9596981683363871
+        },
+        "first_confident_wet": {
+          "tick": 0,
+          "station": 36.8,
+          "lateral": -0.6,
+          "distance": 2.6404396527734595,
+          "wet_probability": 0.9596981683363871
+        },
+        "first_wet_cluster": {
+          "tick": 0,
+          "station": 37.4,
+          "lateral": -0.3999999999999999,
+          "distance": 3.0475182061866,
+          "wet_probability": 0.9259640690261847
+        }
+      }
+    },
+    {
+      "t": 4.2,
+      "station": 45.19167673992294,
+      "choice": 14,
+      "mode": "drift",
+      "offset": 0.2,
+      "speed_scale": 1.0,
+      "predicted_gap": 0.9069625445996579,
+      "score": 7.458244473628723,
+      "modeled_style": -1,
+      "style_log_odds": -8.0,
+      "grip_feasible": 53,
+      "predicted_peak_beta_deg": 5.45351597200979,
+      "sensor": {
+        "visible_cells": 242,
+        "occluded_cells": 0,
+        "seen_cells": 1410,
+        "wet_cells": 84,
+        "contact_updates": 4,
+        "last_contact": {
+          "station": 45.10022488431025,
+          "lateral": 0.4401284459225708,
+          "mean": 0.6410615399168558,
+          "std": 0.1494967026094472
+        },
+        "first_wet": {
+          "tick": 0,
+          "station": 36.8,
+          "lateral": -0.6,
+          "distance": 2.6404396527734595,
+          "wet_probability": 0.9596981683363871
+        },
+        "first_confident_wet": {
+          "tick": 0,
+          "station": 36.8,
+          "lateral": -0.6,
+          "distance": 2.6404396527734595,
+          "wet_probability": 0.9596981683363871
+        },
+        "first_wet_cluster": {
+          "tick": 0,
+          "station": 37.4,
+          "lateral": -0.3999999999999999,
+          "distance": 3.0475182061866,
+          "wet_probability": 0.9259640690261847
+        }
+      }
+    },
+    {
+      "t": 4.34,
+      "station": 45.67016600874557,
+      "choice": 14,
+      "mode": "drift",
+      "offset": 0.2,
+      "speed_scale": 1.0,
+      "predicted_gap": 0.912107145474863,
+      "score": 7.219164262640528,
+      "modeled_style": -1,
+      "style_log_odds": -6.969640522977791,
+      "grip_feasible": 54,
+      "predicted_peak_beta_deg": 5.489501187410544,
+      "sensor": {
+        "visible_cells": 188,
+        "occluded_cells": 0,
+        "seen_cells": 1410,
+        "wet_cells": 84,
+        "contact_updates": 6,
+        "last_contact": {
+          "station": 45.45126858403488,
+          "lateral": 0.47070507443227433,
+          "mean": 0.636227973593856,
+          "std": 0.15324750181569416
+        },
+        "first_wet": {
+          "tick": 0,
+          "station": 36.8,
+          "lateral": -0.6,
+          "distance": 2.6404396527734595,
+          "wet_probability": 0.9596981683363871
+        },
+        "first_confident_wet": {
+          "tick": 0,
+          "station": 36.8,
+          "lateral": -0.6,
+          "distance": 2.6404396527734595,
+          "wet_probability": 0.9596981683363871
+        },
+        "first_wet_cluster": {
+          "tick": 0,
+          "station": 37.4,
+          "lateral": -0.3999999999999999,
+          "distance": 3.0475182061866,
+          "wet_probability": 0.9259640690261847
+        }
+      }
+    },
+    {
+      "t": 4.48,
+      "station": 46.175302124731196,
+      "choice": 14,
+      "mode": "drift",
+      "offset": 0.2,
+      "speed_scale": 1.0,
+      "predicted_gap": 0.9242031099341332,
+      "score": 6.9883703474501715,
+      "modeled_style": -1,
+      "style_log_odds": -6.169128406183581,
+      "grip_feasible": 61,
+      "predicted_peak_beta_deg": 5.644437479420834,
+      "sensor": {
+        "visible_cells": 130,
+        "occluded_cells": 0,
+        "seen_cells": 1410,
+        "wet_cells": 84,
+        "contact_updates": 7,
+        "last_contact": {
+          "station": 45.96577767932709,
+          "lateral": 0.49937833830392386,
+          "mean": 0.674256499649532,
+          "std": 0.1321011209843693
+        },
+        "first_wet": {
+          "tick": 0,
+          "station": 36.8,
+          "lateral": -0.6,
+          "distance": 2.6404396527734595,
+          "wet_probability": 0.9596981683363871
+        },
+        "first_confident_wet": {
+          "tick": 0,
+          "station": 36.8,
+          "lateral": -0.6,
+          "distance": 2.6404396527734595,
+          "wet_probability": 0.9596981683363871
+        },
+        "first_wet_cluster": {
+          "tick": 0,
+          "station": 37.4,
+          "lateral": -0.3999999999999999,
+          "distance": 3.0475182061866,
+          "wet_probability": 0.9259640690261847
+        }
+      }
+    },
+    {
+      "t": 4.62,
+      "station": 46.79943602851851,
+      "choice": 14,
+      "mode": "drift",
+      "offset": 0.2,
+      "speed_scale": 1.0,
+      "predicted_gap": 0.9241594424407324,
+      "score": 2.6515078971464865,
+      "modeled_style": -1,
+      "style_log_odds": -5.153149537617475,
+      "grip_feasible": 67,
+      "predicted_peak_beta_deg": 4.894684282831843,
+      "sensor": {
+        "visible_cells": 119,
+        "occluded_cells": 0,
+        "seen_cells": 1410,
+        "wet_cells": 84,
+        "contact_updates": 9,
+        "last_contact": {
+          "station": 46.38634767453175,
+          "lateral": 0.483056989999058,
+          "mean": 0.6525646086623558,
+          "std": 0.14812581949342313
+        },
+        "first_wet": {
+          "tick": 0,
+          "station": 36.8,
+          "lateral": -0.6,
+          "distance": 2.6404396527734595,
+          "wet_probability": 0.9596981683363871
+        },
+        "first_confident_wet": {
+          "tick": 0,
+          "station": 36.8,
+          "lateral": -0.6,
+          "distance": 2.6404396527734595,
+          "wet_probability": 0.9596981683363871
+        },
+        "first_wet_cluster": {
+          "tick": 0,
+          "station": 37.4,
+          "lateral": -0.3999999999999999,
+          "distance": 3.0475182061866,
+          "wet_probability": 0.9259640690261847
+        }
+      }
+    },
+    {
+      "t": 4.76,
+      "station": 47.166386079725235,
+      "choice": 14,
+      "mode": "drift",
+      "offset": 0.2,
+      "speed_scale": 1.0,
+      "predicted_gap": 0.9347621483521351,
+      "score": 2.4351799094017457,
+      "modeled_style": -1,
+      "style_log_odds": -4.136453528053691,
+      "grip_feasible": 67,
+      "predicted_peak_beta_deg": 5.067540895673729,
+      "sensor": {
+        "visible_cells": 111,
+        "occluded_cells": 0,
+        "seen_cells": 1410,
+        "wet_cells": 84,
+        "contact_updates": 11,
+        "last_contact": {
+          "station": 47.083774198182326,
+          "lateral": 0.2940751499254458,
+          "mean": 0.6905521325728177,
+          "std": 0.12362080538610162
+        },
+        "first_wet": {
+          "tick": 0,
+          "station": 36.8,
+          "lateral": -0.6,
+          "distance": 2.6404396527734595,
+          "wet_probability": 0.9596981683363871
+        },
+        "first_confident_wet": {
+          "tick": 0,
+          "station": 36.8,
+          "lateral": -0.6,
+          "distance": 2.6404396527734595,
+          "wet_probability": 0.9596981683363871
+        },
+        "first_wet_cluster": {
+          "tick": 0,
+          "station": 37.4,
+          "lateral": -0.3999999999999999,
+          "distance": 3.0475182061866,
+          "wet_probability": 0.9259640690261847
+        }
+      }
+    }
+  ],
+  "true_patch": {
+    "start": 35.59701931749313,
+    "end": 39.89573544030185,
+    "edge": 0.028119194974416187,
+    "wet_mu": 0.4389783156549465,
+    "phase": 3.107872026205441
+  },
+  "reveal_s": 0.0,
+  "planner_version": 2,
+  "plan_period_s": 0.14
+}

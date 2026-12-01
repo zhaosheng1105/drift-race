@@ -1,4 +1,4 @@
-"""Render one Chinese-annotated video from the recorded race study episodes."""
+"""Render an English-language video from the recorded race study episodes."""
 
 import argparse
 import bisect
@@ -29,9 +29,9 @@ FONT_DIR = Path("/usr/share/fonts/opentype/noto")
 TRACKS = [(55, 154, 783, 637), (817, 154, 1545, 637)]
 
 METHOD_NAMES = {
-    "drift_race":"Drift2Race", "open_nlp":"开放侧偏 NLP", "grip_nlp":"纯抓地 NLP",
-    "mppi_warm":"MPPI（热启动）", "sgtp_core_warm":"SGTP 核心（热启动）",
-    "raceline_feedback":"赛车线跟踪",
+    "drift_race":"Drift2Race", "open_nlp":"Open-sideslip NLP", "grip_nlp":"Grip-only NLP",
+    "mppi_warm":"Warm-start MPPI", "sgtp_core_warm":"Warm-start SGTP",
+    "raceline_feedback":"Racing-line tracking",
 }
 
 
@@ -153,7 +153,7 @@ def chart(draw,traces,t,x_range,y_range,signal,title,events=None,levels=(),shade
     outer=(55,650,1545,868)
     draw.rounded_rectangle(outer,radius=20,fill=PLAIN,outline=LINE,width=2)
     text(draw,(77,668),title,20,INK,True)
-    text(draw,(1508,671),"仿真时间 (s)",16,MUTED,anchor="rt")
+    text(draw,(1508,671),"Simulation time (s)",16,MUTED,anchor="rt")
     x0,y0,x1,y1=114,706,1511,827
     a,b=x_range
     c,d=y_range
@@ -193,19 +193,19 @@ def result_label(result, elapsed, color, label_failed=True):
         return None
     status=result["status"]
     if result["success"]:
-        return (f"成功 {result['elapsed']:.2f} s",GREEN,"#e2f2e9",19,150)
-    phrase={"road":"越界","contact":"接触","timeout":"到时未超车","sector_end":"段末未超车"}.get(status,status)
+        return (f"Passed {result['elapsed']:.2f} s",GREEN,"#e2f2e9",19,150)
+    phrase={"road":"Road exit","contact":"Contact","timeout":"Timed out","sector_end":"No pass at exit"}.get(status,status)
     return (phrase,FAIL if status in ("road","contact") else MUTED,"#f4e9e6",19,150)
 
 
 def main_card(rows, summary, index):
     image=Image.new("RGB",(W,H),BG)
     d=ImageDraw.Draw(image)
-    header(d,"主实验 · lkarting","不同起点和车距下的超车结果",
-           "各方法使用相同车模、初态和对手轨迹。完整领先保持 0.40 s 后，当前场次立即结束。")
+    header(d,"PASSING STUDY  /  L KARTING","Passing across starting positions and gaps",
+           "All methods share the vehicle model, initial state, and rival trajectory. A pass requires a 0.40 s whole-car lead.")
     d.rounded_rectangle((55,150,752,829),radius=23,fill=PLAIN,outline=LINE,width=2)
     d.rounded_rectangle((782,150,1545,829),radius=23,fill=PLAIN,outline=LINE,width=2)
-    text(d,(81,176),"有效超车数",27,INK,True)
+    text(d,(81,176),"Confirmed passes",27,INK,True)
     eligible=max(v["evaluated"] for v in summary.values())
     names=[k for k in METHOD_NAMES if k in summary]
     for i,name in enumerate(names):
@@ -219,12 +219,12 @@ def main_card(rows, summary, index):
         if n:
             bar=min(1,index/(FPS*1.1))*n/max(1,eligible)
             d.rounded_rectangle((85,y+39,85+633*bar,y+52),radius=6,fill=color)
-    text(d,(812,176),"Drift2Race 逐场结果",27,INK,True)
+    text(d,(812,176),"Drift2Race by starting condition",27,INK,True)
     starts=sorted({row["start"] for row in rows})
     gaps=sorted({row["gap"] for row in rows})
     lookup={(r["start"],r["gap"]):r["methods"].get("drift_race") for r in rows}
-    text(d,(824,232),"起点 (m)",19,MUTED)
-    text(d,(1440,197),"起步落后 (m)",19,MUTED,anchor="rt")
+    text(d,(824,232),"Start (m)",19,MUTED)
+    text(d,(1440,197),"Initial gap (m)",19,MUTED,anchor="rt")
     for j,gap in enumerate(gaps):
         text(d,(1010+j*135,232),f"{gap:.2f}",21,MUTED,anchor="mt")
     for i,position in enumerate(starts):
@@ -237,9 +237,9 @@ def main_card(rows, summary, index):
             shade="#e4f3eb" if success else "#ebeff3"
             d.rounded_rectangle((x,y,x+122,y+49),radius=8,fill=shade)
             tag=(f"{value['elapsed']:.2f} s" if success else
-                 "未超车" if value is not None else "无效对手")
+                 "No pass" if value is not None else "Invalid rival")
             text(d,(x+61,y+25),tag,19,GREEN if success else MUTED,True,"mm")
-    text(d,(813,780),"格中时间为首次确认超车的时间。",19,MUTED)
+    text(d,(813,780),"Each time marks the first confirmed pass.",19,MUTED)
     return image
 
 
@@ -247,7 +247,7 @@ def render_match(bend,row,methods,traces,t,chapter,caption):
     image=Image.new("RGB",(W,H),BG)
     d=ImageDraw.Draw(image)
     header(d,chapter,caption,
-           f"起点 s = {row['start']:.2f} m   ·   初始落后 {row['gap']:.2f} m   ·   对手仅使用抓地跑法")
+           f"Start s = {row['start']:.2f} m   ·   initial gap {row['gap']:.2f} m   ·   grip-only rival")
     horizon=max(trace["t"][-1] for trace in traces.values())+.10
     colors=(RED,BLUE)
     for box,key,color in zip(TRACKS,methods,colors):
@@ -255,10 +255,10 @@ def render_match(bend,row,methods,traces,t,chapter,caption):
         p=CoursePanel(bend,box,47.4,start=min(31.4,row["start"]-.55),end=48.95)
         p.backdrop(d,METHOD_NAMES[key],color,result_label(row["methods"][key],t,color))
         p.run(d,trace,min(t,trace["t"][-1]),color)
-    text(d,(1515,112),f"灰色车为对手  ·  {t:.2f} s",19,MUTED,True,"rt")
+    text(d,(1515,112),f"Rival in gray  ·  {t:.2f} s",19,MUTED,True,"rt")
     chart(d,[(color,traces[m]) for m,color in zip(methods,colors)],t,(0,horizon),
           (-max(1.4,row["gap"]+.30),1.25),lambda tr:tr["stations"][:,0]-tr["stations"][:,1],
-          "自车与对手的进度差 (m)",levels=((0.,None),(.52,"完整领先门槛 +0.52 m")))
+          "Ego lead over rival (m)",levels=((0.,None),(.52,"Whole-car lead threshold +0.52 m")))
     return image
 
 
@@ -267,8 +267,8 @@ def perception_frame(bend,row,traces,t):
     d=ImageDraw.Draw(image)
     patch=row["patch"]
     notice=row["notice_s"]
-    header(d,"具身感知 · 路面信息更新","发现前方低附着后，重新规划超车",
-           f"真值路段 {patch['start']:.2f}–{patch['end']:.2f} m   ·   μ {patch['nominal']:.2f} → {patch['low']:.2f}   ·   {notice:.2f} s 接收地图更新")
+    header(d,"FRICTION PREVIEW  /  MAP UPDATE","Replanning a pass after advance friction notice",
+           f"Low-grip segment {patch['start']:.2f}–{patch['end']:.2f} m   ·   μ {patch['nominal']:.2f} → {patch['low']:.2f}   ·   {notice:.2f} s map update")
     for box,mode,color in zip(TRACKS,("informed","stale"),(RED,BLUE)):
         outcome=row[mode]
         trace=traces[mode]
@@ -276,44 +276,55 @@ def perception_frame(bend,row,traces,t):
         chip=result_label({**outcome,"elapsed":trace["t"][-1]},t,color)
         if chip is None:
             current= t>=notice and mode=="informed"
-            chip=("已更新 μ" if current else "名义 μ 0.75",TEAL,"#e0f2f4",19,150)
-        p.backdrop(d,"更新地图" if mode=="informed" else "沿用旧地图",color,chip)
+            chip=("Updated μ" if current else "Nominal μ 0.75",TEAL,"#e0f2f4",19,150)
+        p.backdrop(d,"Updated map" if mode=="informed" else "Nominal map",color,chip)
         p.run(d,trace,min(t,trace["t"][-1]),color)
-    text(d,(1515,112),f"灰色车为对手  ·  {t:.2f} s",19,MUTED,True,"rt")
+    text(d,(1515,112),f"Rival in gray  ·  {t:.2f} s",19,MUTED,True,"rt")
     chart(d,[(RED,traces["informed"]),(BLUE,traces["stale"])],t,
           (0,max(tr["t"][-1] for tr in traces.values())+.10),(1.6,5.1),lambda tr:tr["ego"][:,3],
-          "自车速度 (m/s)  ·  两组在收到通知前使用同一轨迹与控制",
-          events=[(notice,"附着信息到达")])
+          "Ego speed (m/s)  ·  Both branches share the same motion and controls before the update",
+          events=[(notice,"Map update")])
     return image
 
 
-def recovery_frame(bend,row,traces,t):
-    image=Image.new("RGB",(W,H),BG)
-    d=ImageDraw.Draw(image)
-    shock=row["shock_time"]
-    closed=row["branches"]["feedback"]
-    header(d,"具身控制 · 超车后保持与恢复","扰动后维持可控漂移，再回到稳定包络",
-           f"{shock:.3f} s 施加同一扰动   ·   横摆角速度 {row['delta_yaw_rate']:+.2f} rad/s"
-           f"   ·   侧偏角 {row['delta_beta_deg']:+.2f}°")
-    for box,mode,color in zip(TRACKS,("feedback","open"),(RED,BLUE)):
-        p=CoursePanel(bend,box,47.4,start=36.1,end=49.2)
-        trace=traces[mode]
-        if mode=="feedback":
-            phase="超车后" if t<shock else "反馈维持漂移" if t<closed["drift_end_s"] else (
-                "回到稳定包络" if t>=closed["recovery_s"] else "收漂")
-            chip=(phase,GREEN,"#e4f2ed",19,164)
+def recovery_frame(bend, row, traces, t):
+    image = Image.new("RGB", (W, H), BG)
+    draw = ImageDraw.Draw(image)
+    shock = row["shock_time"]
+    feedback = row["branches"]["feedback"]
+    grip = row["branches"]["immediate_grip"]
+    header(draw, "POST-PASS CONTROL  /  RECOVERY", "Sustaining drift and recovering after a disturbance",
+           f"{shock:.3f} s common impulse   ·   Yaw-rate change {row['delta_yaw_rate']:+.2f} rad/s"
+           f"   ·   Sideslip change {row['delta_beta_deg']:+.2f}°")
+    boxes = [(55, 154, 537, 637), (559, 154, 1041, 637), (1063, 154, 1545, 637)]
+    modes = ("feedback", "immediate_grip", "open")
+    names = ("Drift feedback", "Immediate grip", "Open-loop replay")
+    colors = (RED, BLUE, "#785284")
+    for box, mode, name, color in zip(boxes, modes, names, colors):
+        panel = CoursePanel(bend, box, 47.4, start=36.1, end=49.2)
+        trace = traces[mode]
+        branch = row["branches"][mode]
+        if t < shock:
+            chip = None
+        elif mode == "open":
+            phase = "Road exit" if t >= trace["t"][-1] else "Original controls"
+            chip = (phase, FAIL, "#f4e9e6", 17, 144)
+        elif t >= branch["recovery_s"]:
+            chip = ("Recovered", GREEN, "#e4f2ed", 17, 144)
         else:
-            phase="已越界" if t>=trace["t"][-1] else "沿用原控制"
-            chip=(phase,FAIL,"#f4e9e6",19,150)
-        p.backdrop(d,"漂移参考反馈" if mode=="feedback" else "开环对照",color,chip)
-        p.run(d,trace,min(t,trace["t"][-1]),color)
-    text(d,(1515,112),f"灰色车为对手  ·  {t:.2f} s",19,MUTED,True,"rt")
-    chart(d,[(RED,traces["feedback"]),(BLUE,traces["open"])],t,
-          (2.35,4.18),(-39.,13.),lambda tr:np.rad2deg(tr["ego"][:,5]),
-          "自车侧偏角 (°)  ·  反馈维持漂移约 0.46 s，随后收敛",
-          events=[(shock,"同一扰动"),(closed["recovery_s"],"恢复")],
-          levels=((-8.,"−8°"),(8.,None)),
-          shade=(closed["drift_start_s"],closed["drift_end_s"],"#f4e9e7"))
+            phase = "Sustaining drift" if mode == "feedback" and t < branch["drift_end_s"] else "Settling"
+            chip = (phase, color, "#edf1f5", 17, 144)
+        panel.backdrop(draw, name, color, chip)
+        panel.run(draw, trace, min(t, trace["t"][-1]), color)
+    text(draw, (1515, 112), f"Rival in gray  ·  {t:.2f} s", 19, MUTED, True, "rt")
+    chart(draw, [(color, traces[mode]) for mode, color in zip(modes, colors)], t,
+          (2.35, 4.18), (-39., 13.), lambda tr: np.rad2deg(tr["ego"][:, 5]),
+          f"Ego sideslip (°)  ·  Measured drift held {feedback['drift_hold_s']:.3f} s with drift feedback"
+          f" and {grip['drift_hold_s']:.3f} s with immediate grip",
+          events=[(shock, "Common impulse"), (feedback["recovery_s"], "Drift recovers"),
+                  (grip["recovery_s"], "Grip recovers")],
+          levels=((-8., "−8°"), (8., None)),
+          shade=(feedback["drift_start_s"], feedback["drift_end_s"], "#f4e9e7"))
     return image
 
 
@@ -348,22 +359,22 @@ def render(root,output):
             count+=1
     count=0
     with subprocess.Popen(ffmpeg,stdin=subprocess.PIPE) as process:
-        chapter("主实验统计",0,48,4.7,.8,lambda t:main_card(rows,summary,t))
-        scenes=((first,"外线大侧偏完成超车","grip_nlp"),
-                (second,"较大初始距离下的超车","open_nlp"))
+        chapter("Passing outcomes",0,48,4.7,.8,lambda t:main_card(rows,summary,t))
+        scenes=((first,"Passing around the outside","grip_nlp"),
+                (second,"Passing from a larger initial gap","open_nlp"))
         for row,title,baseline in scenes:
             modes=("drift_race",baseline)
             traces=dataset(main_dir,row["id"],modes)
             end=max(tr["t"][-1] for tr in traces.values())
             chapter(title,0,end,7.7,1.2,
-                    lambda t:render_match(bend,row,modes,traces,t,"主实验 · 同场对比",title))
+                    lambda t:render_match(bend,row,modes,traces,t,"PASSING STUDY  /  PAIRED REPLAY",title))
         env=read(root/"perception"/"surface_00.json")
         traces=dataset(root/"perception","surface_00",("informed","stale"))
-        chapter("具身感知与重新规划",0,max(tr["t"][-1] for tr in traces.values()),8.3,1.3,
+        chapter("Friction preview and replanning",0,max(tr["t"][-1] for tr in traces.values()),8.3,1.3,
                 lambda t:perception_frame(bend,env,traces,t))
         perturb=read(root/"recovery"/"recovery_01.json")
-        traces=dataset(root/"recovery","recovery_01",("feedback","open"))
-        chapter("漂移维持与恢复",2.35,max(tr["t"][-1] for tr in traces.values()),8.3,1.65,
+        traces=dataset(root/"recovery","recovery_01",("feedback","immediate_grip","open"))
+        chapter("Drift and recovery",2.35,max(tr["t"][-1] for tr in traces.values()),8.3,1.65,
                 lambda t:recovery_frame(bend,perturb,traces,t))
         process.stdin.close()
         if process.wait()!=0:
