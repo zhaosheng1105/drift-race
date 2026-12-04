@@ -1,93 +1,112 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Drift2Race · An autonomous racing agent that chooses when to drift</title>
-  <meta name="description" content="Watch a simulated racing agent read a wet corner, respond to a grip rival, defend track position and recover from a disturbed pass.">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Watch the same two racing cars take the same corner twice. Drift2Race predicts when a slide will pay off at the exit and when to keep grip.">
+  <title>Drift2Race · When is a drift worth it?</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
 <header>
   <a class="brand" href="#top">Drift<span>2</span>Race</a>
-  <nav aria-label="Primary navigation"><a href="#experiments">Films</a><a href="#outcomes">Results</a><a href="https://github.com/zhaosheng1105/drift-race">GitHub</a></nav>
+  <nav aria-label="Primary"><a href="#experiments">Films</a><a href="#outcomes">Results</a><a href="paper.pdf">Paper</a></nav>
 </header>
 <main id="top">
   <section class="hero">
     <div class="hero-text">
-      <p class="kicker">AUTONOMOUS RACING RESEARCH</p>
-      <h1>When should a racing agent drift?</h1>
-      <p>Drift2Race reads the road ahead, tracks a rival and chooses how to take the corner. In paired lkarting simulations, we change one piece of the race and watch the decision change with it.</p>
-      <div class="actions"><a class="button" href="#experiments">Watch the films</a><a href="paper.pdf">Read the paper</a></div>
+      <h1>When is a drift worth it?</h1>
+      <p>A slide can put a racing car ahead in a bend. Can it still hold the lead when the tires regain grip? Drift2Race looks at the road, the rival and its own motion before it commits.</p>
+      <p class="film-key"><span class="car-key ego"></span> Our car <span class="car-key rival"></span> Rival</p>
+      <div class="actions"><a class="button" href="#fork">Compare the choices</a><a href="paper.pdf">Read the paper</a></div>
     </div>
-    <figure><img src="media/lines.png" alt="Recorded lines of Drift2Race and its grip rival around the lkarting hairpin."><figcaption><i></i> Drift2Race <i></i> Grip rival</figcaption></figure>
+    <figure>
+      <video aria-label="A paired simulation of taking a slide or staying on grip" controls playsinline preload="none" poster="media/decision-drift.jpg" src="media/decision-drift.mp4"></video>
+      <figcaption>Our car gets ahead in both replays. Managing the slide preserves its lead. The guarded car also slides and leaves the road.</figcaption>
+    </figure>
   </section>
-  <section id="experiments">
-    <h2>The agent on track</h2>
-    <p class="section-intro">The cars use a nonlinear tire model on a 1.50 m-wide sector. The model-based agent scores grip, drift-oriented and waiting maneuvers by the progress and clearance they are expected to earn. The films show the selected maneuver alongside the sideslip the tires actually produce.</p>
+
+  <section class="wrap" id="fork">
+    <h2>One corner, two choices</h2>
+    <p class="section-intro">Both simulated cars run together up to the decision. We then replay the corner twice. Our car can try a slide or stay on grip. The rival responds to each move.</p>
+    <div class="feature-row">
+      <div>
+        <h3>When staying on grip pays off</h3>
+        <p>Our car declines a slide and completes the pass. Forcing it to take the slide from the same position brings it into contact with the rival.</p>
+      </div>
+      <video aria-label="The grip choice and its sliding alternative" controls playsinline preload="none" poster="media/decision-grip.jpg" src="media/decision-grip.mp4"></video>
+    </div>
+  </section>
+
+  <section class="wrap ruled" id="experiments">
+    <h2>What the car responds to</h2>
+    <p class="section-intro">The turquoise car is ours. Blue patches mark wet pavement. The white line marks the exit.</p>
     <div class="gallery">
-      <article id="perception">
-        <video aria-label="Forward surface perception in a two-car race" controls playsinline preload="none" poster="media/perception.jpg" src="media/perception.mp4"></video>
-        <h3>See the wet lane</h3>
-        <p>The left panel shows the simulated road. The right shows what the ego can infer from noisy dry/wet appearance and tire response. The rival hides part of the upcoming corner. On 48 held-out scenes, the sensor confirmed 30 of 32 wet patches before entry, with zero confirmed patch alarms in 16 dry scenes.</p>
+      <article id="passing">
+        <video aria-label="Two planning methods try to pass the same rival" controls playsinline preload="none" poster="media/passing.jpg" src="media/passing.mp4"></video>
+        <h3>Find a way past</h3><p>The rival takes its usual racing line. Watch the gap between the cars as they leave the bend.</p>
       </article>
       <article id="reveal">
-        <video aria-label="Paired sensor reveal from an identical moving state" controls playsinline preload="none" poster="media/reveal.jpg" src="media/reveal.mp4"></video>
-        <h3>Replan from the same moving state</h3>
-        <p>Both cars and all applied controls match until the forward channel opens at 0.28 s. In this replay, the agent changes its steering command 1.78 m before the wet sector. At the gate it has held clearance for 1.30 s. The contact-only replay has held for 0.07 s, short of the required 0.40 s.</p>
-      </article>
-      <article id="attack">
-        <video aria-label="Attacking against a responsive grip defender on a split-grip surface" controls playsinline preload="none" poster="media/attack.jpg" src="media/attack.mp4"></video>
-        <h3>Choose a passing line</h3>
-        <p>Move the wet patch across the corner while the defender keeps its inside preference. The first choice changes in all 12 matched lane swaps. A second replay compares the agent with a 7° sideslip cap. The unrestricted car sustains measured drift for 0.25 s while confirming the pass.</p>
+        <video aria-label="Matched races with and without a preview of the wet road" controls playsinline preload="none" poster="media/reveal.jpg" src="media/reveal.mp4"></video>
+        <h3>See a wet lane ahead</h3><p>In one replay the car sees the wet road 1.78 m before it gets there. Its steering changes, and the lead lasts longer.</p>
       </article>
       <article id="defense">
-        <video aria-label="A slower leader faces an outside attack and a cutback" controls playsinline preload="none" poster="media/agent-defense.jpg" src="media/agent-defense.mp4"></video>
-        <h3>Defend against a faster challenger</h3>
-        <p>In the featured repeat, the grip challenger is 0.151 s quicker than the full agent over an unobstructed sector from the same starting state. In the duel, the leader enters measured drift and reaches the gate 4.04 m ahead. The capped planner also holds, finishing 0.79 m ahead. A closing-speed chapter starts the challenger 0.58 m behind at 1.22 times the leader’s speed. The two cars spend 1.60 s in longitudinal overlap and the drifting leader exits 2.52 m ahead.</p>
+        <video aria-label="A slower leader defends against a faster challenger" controls playsinline preload="none" poster="media/agent-defense.jpg" src="media/agent-defense.mp4"></video>
+        <h3>Protect a lead</h3><p>The challenger is faster when racing alone. Here both versions of the leader hold it off. Allowing a slide leaves a wider gap at the exit.</p>
       </article>
       <article id="agent-recovery">
-        <video aria-label="The racing agent replans after a matched disturbance" controls playsinline preload="none" poster="media/recovery-agent.jpg" src="media/recovery-agent.mp4"></video>
-        <h3>Keep racing after a disturbance</h3>
-        <p>Two recorded passes provide eight matched disturbances. Continued racing feedback retains the pass in 7/8, immediate grip restriction in 6/8 and open-loop replay in 2/8. The grip restriction most often returns to the reference motion for 0.15 s. The rival keeps reacting after each impulse.</p>
-      </article>
-      <article id="recovery">
-        <video aria-label="Drift feedback, immediate grip tracking and open-loop recovery" controls playsinline preload="none" poster="media/recovery.jpg" src="media/recovery.mp4"></video>
-        <h3>Control the drift after a pass</h3>
-        <p>A matched yaw-rate and sideslip impulse puts the car off its planned motion. Drift-reference feedback sustains measured drift for 0.460 s, then begins a qualifying recovery 0.220 s earlier than immediate grip tracking. The open-loop branch leaves the road.</p>
+        <video aria-label="Three responses to the same disturbance after a pass" controls playsinline preload="none" poster="media/recovery-agent.jpg" src="media/recovery-agent.mp4"></video>
+        <h3>Recover after a shove</h3><p>Each car gets the same disturbance after passing. Watch which cars keep the lead and which one leaves the road.</p>
       </article>
     </div>
   </section>
-  <section class="results-block" id="outcomes">
-    <h2>What survives at corner exit?</h2>
-    <p class="section-intro">The attacker starts 0.70 m behind a grip rival initially traveling at 90% of its speed. Each arm faces the same 24 conditions, crossing six surface draws with wet-lane location and defender preference. A retained pass requires full-body clearance and a 0.52 m center lead for 0.40 s at the 47.4 m gate, with exit sideslip at most 7.25°.</p>
-    <div class="results-grid">
-      <figure><figcaption>Attack results across 24 matched conditions</figcaption>
-        <table><thead><tr><th scope="col">Planner input or constraint</th><th scope="col">First pass</th><th scope="col">Retained</th></tr></thead>
-        <tbody><tr><th scope="row">Drift2Race</th><td>13</td><td>13</td></tr>
-        <tr><th scope="row">7° sideslip cap</th><td>7</td><td>7</td></tr>
-        <tr><th scope="row">Contact feedback only</th><td>10</td><td>9</td></tr>
-        <tr><th scope="row">Fixed rival forecast</th><td>5</td><td>5</td></tr>
-        <tr><th scope="row">Exact friction map</th><td>21</td><td>16</td></tr></tbody></table>
-      </figure>
-      <div><p>All 120 runs reached the gate without contact or a track departure. Of the six additional retained passes relative to the cap, two included a positive-duration interval meeting all three physical drift thresholds. In another six-draw comparison, the sensor opened either 0.28 or 0.56 s after launch. Early access retained 10/24 passes, late access 7/24, and contact-only feedback 9/24 at both times.</p>
-        <p>Defensive pilots exposed track departures. The revised controller added geometric lane tracking and updated every 0.14 s. Back on the same attack grid it retained 11/24 passes, compared with 0/24 under the cap and 16/24 with contact-only feedback. One full-agent run ended in contact.</p>
-        <a class="figlink" href="figures/agent_racing.pdf">View the paired racing figure (PDF)</a>
+
+  <section class="wrap ruled" id="outcomes">
+    <h2>Check the outcomes</h2>
+    <div id="decision-results">
+      <p>The agent chose grip in 14 of 16 races on one lkarting bend and authorized a drift-capable entry in two. We ran both choices every time. Twelve replays favored grip, two favored the drift-capable entry, and two tied. The agent picked the higher-scoring choice in all 14 unequal pairs.</p>
+      <table>
+        <caption>Outcomes across 16 paired simulations from four surface draws</caption>
+        <thead><tr><th scope="col">Policy</th><th scope="col">Clean finish</th><th scope="col">Lead held</th><th scope="col">Stable lead</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">Agent’s choice</th><td>15</td><td>6</td><td>3</td></tr>
+          <tr><th scope="row">Always try grip</th><td>13</td><td>5</td><td>2</td></tr>
+          <tr><th scope="row">Conventional score</th><td>12</td><td>4</td><td>1</td></tr>
+          <tr><th scope="row">Always try the slide</th><td>3</td><td>1</td><td>1</td></tr>
+        </tbody>
+      </table>
+      <p>The score gives one point for a stable lead at the exit, zero for any other clean finish and minus one for contact, leaving the road or timing out. In the two decisions to allow a slide, one car drifted after its pass and the other finished without sustained drift. The evaluation most clearly shows when declining a slide pays off.</p>
+      <p><a href="data/moving-cases.csv" download>Download the 16 paired results (CSV)</a> · <a href="figures/decision_value.pdf">View the decisions and trajectories (PDF)</a> · <a href="https://github.com/zhaosheng1105/drift-race/tree/main/experiments/drift_window/agent_racing/results/moving">Check the forecasts and raw replays</a></p>
+      <details><summary>See a slide before the pass</summary>
+        <div class="feature-row more">
+          <div><h3>A development replay</h3><p>The attacker starts the decision 0.61 m behind. It slides, passes and settles at the exit. The grip alternative also passes, but does not meet the exit stability test. This sequence appeared in development. None of the 16 evaluation races reproduced the full sequence.</p></div>
+          <video controls playsinline preload="none" aria-label="Both cars pass in a development replay" poster="media/decision-entry.jpg" src="media/decision-entry.mp4"></video>
+        </div>
+      </details>
+      <details><summary>What happened on a second track?</summary>
+        <p>We tried one Moscow Raceway sector with the same approach controller. In all eight starting conditions the cars made contact or left the road before the planned exit decision. This test shows where the approach fails. The moving decisions above were evaluated on lkarting.</p>
+      </details>
+    </div>
+    <p><a href="paper.pdf">Workshop paper (PDF)</a> · <a href="https://github.com/zhaosheng1105/drift-race">Code and recorded trajectories</a></p>
+    <details id="original">
+      <summary>Earlier paired experiments and data</summary>
+      <div class="more">
+        <p>On 24 starts against a prescribed grip racer, Drift2Race passed 17 times. Open-sideslip optimization passed 15 times and grip-constrained optimization passed zero times. The drift-oriented search used additional initial guesses and solver calls.</p>
+        <p>On the original split-grip grid with a responsive defender, the full agent retained 13/24 passes and the restricted agent retained 7/24. Two of the six additional passes included measured drift. In eight post-pass disturbance replays, continued feedback kept seven passes, immediate grip restriction kept six, and replaying the original controls kept two.</p>
+        <p><a href="figures/agent_racing.pdf">Wet-road experiment (PDF)</a> · <a href="figures/agent_defense_recovery.pdf">Defense and recovery (PDF)</a> · <a href="https://github.com/zhaosheng1105/drift-race/tree/main/experiments/drift_window/agent_racing/results">All recorded runs</a></p>
+        <div class="gallery extras">
+          <article><video controls playsinline preload="none" aria-label="Actual wet lane and the simulated car's view" poster="media/perception.jpg" src="media/perception.mp4"></video><h3>What the car can see</h3></article>
+          <article><video controls playsinline preload="none" aria-label="Changing the wet side of the bend" poster="media/attack.jpg" src="media/attack.mp4"></video><h3>Move the wet patch</h3></article>
+          <article><video controls playsinline preload="none" aria-label="Checking the exit from launch" poster="media/exit-check.jpg" src="media/exit-check.mp4"></video><h3>Look for an exit at the start</h3></article>
+          <article><video controls playsinline preload="none" aria-label="Limiting slides against a defender" poster="media/envelope.jpg" src="media/envelope.mp4"></video><h3>Limit the slide</h3></article>
+          <article><video controls playsinline preload="none" aria-label="Responding to the rival versus keeping initial estimates" poster="media/defense.jpg" src="media/defense.mp4"></video><h3>Anticipate the rival</h3></article>
+          <article><video controls playsinline preload="none" aria-label="Supplying a road map update" poster="media/preview.jpg" src="media/preview.mp4"></video><h3>Send a road update</h3></article>
+          <article><video controls playsinline preload="none" aria-label="The slide after a matched disturbance" poster="media/recovery.jpg" src="media/recovery.mp4"></video><h3>Bring the slide under control</h3></article>
+        </div>
       </div>
-    </div>
-    <p id="defense-results">Across eight fresh defensive lineups the revised agent retained position in six, and the capped agent in five. Separate repeats at two pilot-selected lineups across four new seeds yielded six clean, measured-drift holds against challengers that were quicker in the same-start solo tests. A separate eight-pair closing-speed check produced three qualified drift holds. In the filmed tight start the faster solo pursuer would arrive 0.012 s later from its staggered grid in free running. Six of the eight restricted ego runs exceeded the requested 7° limit. Across all 30 defensive pairs, zero showed a clean finish-order reversal meeting both solo pace and measured grip requirements.</p>
-    <p><a class="figlink" href="figures/agent_defense_recovery.pdf">View the defense and recovery figure (PDF)</a></p>
-    <p><a class="figlink" href="https://github.com/zhaosheng1105/drift-race/tree/main/experiments/drift_window/agent_racing">Open the protocol, trajectories and replay code</a></p>
-  </section>
-  <section class="archive" id="original">
-    <h2>Earlier controlled comparisons</h2>
-    <div class="gallery">
-      <article><video controls playsinline preload="none" aria-label="Passing-window grid" poster="media/passing.jpg" src="media/passing.mp4"></video><h3>Where does drift open a passing window?</h3><p>Against a prescribed grip rival, the 24-start grid ends at the first confirmed pass. Drift2Race completes 17, open-sideslip optimization 15, and grip-constrained optimization zero.</p><a class="figlink" href="figures/experiment_1_windows.pdf">Passing-window figure (PDF)</a></article>
-      <article><video controls playsinline preload="none" aria-label="Matched sideslip restriction" poster="media/envelope.jpg" src="media/envelope.mp4"></video><h3>How much sideslip does a pass need?</h3><p>Against a reactive defender, joint friction estimation and response prediction retain two of four passes. With a 7° cap, all four trials finish cleanly and the agent retains zero passes. The open-envelope car makes contact on dry pavement.</p><a class="figlink" href="figures/experiment_2_defense.pdf">Sideslip figure (PDF)</a><details><summary>Watch the four planner configurations</summary><video controls playsinline preload="none" aria-label="Defender-response and friction-estimation ablation" poster="media/defense.jpg" src="media/defense.mp4"></video></details></article>
-      <article><video controls playsinline preload="none" aria-label="Supplied friction map update" poster="media/preview.jpg" src="media/preview.mp4"></video><h3>What changes with a supplied friction map?</h3><p>At 0.40 s, one replay receives a map update. Both choose a drift reference. The informed car reaches 2.42 m/s where the nominal car reaches 2.79 m/s, and finishes the pass. The nominal replay leaves the track.</p><a class="figlink" href="figures/experiment_3_preview.pdf">Advance-notice figure (PDF)</a></article>
-    </div>
-    <a class="figlink" href="figures/experiment_4_recovery.pdf">Post-pass recovery figure (PDF)</a>
+    </details>
   </section>
 </main>
-<footer><b>Drift2Race</b><a href="https://github.com/zhaosheng1105/drift-race">Code and experiment records</a></footer>
+<footer><span>Drift2Race</span><a href="https://github.com/zhaosheng1105/drift-race">GitHub repository</a></footer>
 </body>
 </html>
