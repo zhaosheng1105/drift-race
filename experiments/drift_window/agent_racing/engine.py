@@ -213,7 +213,7 @@ def score(arrays,status,gate):
 
 def simulate(track_data, ego_q,rival_q, *,role="attack",style=-1,surface="inner",arm="full",
              seed=309,ego_scale=1.,rival_scale=.84,gate=47.4,solo=False,reveal_s=0.,defense_version=1,
-             perturb=None,after_grip=False,replay_inputs=None):
+             perturb=None,after_grip=False,replay_inputs=None,fork_station=None):
     bend,track,refs=track_data
     field=SurfaceField(surface,seed)
     sensor=SurfaceObserver(field,mode=ARM_MODES[arm],seed=seed+17001,bend=bend)
@@ -304,6 +304,8 @@ def simulate(track_data, ego_q,rival_q, *,role="attack",style=-1,surface="inner"
                 (gate-last_q[1,0])/(q[1,0]-last_q[1,0]) <
                 (gate-last_q[0,0])/(q[0,0]-last_q[0,0])): status="rival_gate"
         elif q[0,0]>=gate: status="gate"
+        elif fork_station is not None and tick % period == 0 and q[0,0] >= fork_station:
+            status="decision"
         elif tick==round(TIME_LIMIT/DT): status="timeout"
         else:
             history.append(q[0].copy())
@@ -319,6 +321,8 @@ def simulate(track_data, ego_q,rival_q, *,role="attack",style=-1,surface="inner"
     for k,a in zip(("sensor_t","sensor_mean","sensor_lower","sensor_visible","sensor_blocked"),zip(*snapshots)):
         arrays[k]=np.asarray(a)
     arrays.update(options=options,truth_grid=field.grid,start_world=start_world)
+    if fork_station is not None:
+        arrays["modeled_blocks_at_stop"]=model_blocks.copy()
     metrics=score(arrays,status,gate)
     metrics.update(role=role,surface=surface,style=style,arm=arm,seed=seed,ego_scale=ego_scale,
             rival_scale=rival_scale,candidate_count=len(options),guard_ticks=n_guards,

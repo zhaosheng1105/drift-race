@@ -1,10 +1,20 @@
 # Drift2Race
 
-**Drift2Race: An Autonomous Racing Agent That Chooses When to Drift for Overtaking**
+**Drift2Race: When Should an Autonomous Racing Agent Drift?**
 
 [Project page and videos](https://drift-race.cozynutmeg2.chatgpt.site) · [Workshop manuscript (PDF)](paper/paper.pdf) · [LaTeX source](paper/paper.tex)
 
-Drift2Race (drift to race) is a model-based autonomous racing agent that can wait, pursue under grip, or select a drift-oriented maneuver to overtake. We test whether that line clears the entire rival car, whether the advantage persists at corner exit, and how the car responds to a change in friction or a post-pass disturbance.
+Drift2Race is a model-based racing agent that compares the value of a slide with staying on grip or waiting. It predicts how the rival will react and which exits allow both cars to finish the corner. The English films show paired replays from the same moving state.
+
+## Choosing whether to drift
+
+At the first planning update beyond 42 m, both selectors receive the same two-car state and score the same 2,496 forecasts. They commit before either physical branch runs. Across 16 evaluation conditions on lkarting, the agent selected grip 14 times and a drift-capable entry twice. The realized payoff favored grip in 12, favored the alternate entry in two and tied in two. The agent reached 15 clean gates, held six passes, and finished with three stable passes. The conventional same-budget score reached 12 clean gates, held four passes and finished with one stable pass.
+
+One authorized entry produced measured drift after pass confirmation. The other reached the gate without sustained drift. A development case shows the car drifting before its first confirmed pass, followed by stable recovery; the grip branch also passed. A separate launch decision on a Moscow Raceway sector failed in all eight matched conditions before reaching its handoff.
+
+[Moving-branch protocol and reproduction](experiments/drift_window/agent_racing/results/moving/README.md) · [All 16 decisions](experiments/drift_window/agent_racing/results/moving/evaluation/cases.csv) · [Independent check](experiments/drift_window/agent_racing/results/moving/INDEPENDENT_AUDIT.md) · [Which traces each film shows](experiments/drift_window/agent_racing/MEDIA_SOURCES.md)
+
+## Earlier controlled comparisons
 
 | Experiment | Paired comparison | Observed result |
 | --- | --- | --- |
@@ -28,6 +38,7 @@ With Python 3.9 or newer, install NumPy, SciPy and Matplotlib, then run from the
     python -m pip install numpy scipy matplotlib
     python tools/check_results.py
     python tools/plot_evidence.py
+    python tools/plot_decision.py
 
 The score checker recomputes first passes, common-gate outcomes, the seven-degree cap, matched preview speeds, and post-pass drift and recovery intervals from the archived physical state arrays. The plot script rebuilds the original four vector figures. Run experiments/drift_window/agent_racing/plot_study.py to regenerate the two racing-agent figures. Build the PDF with two passes of pdflatex from the paper directory. The project page is a static site in docs; open docs/index.html to browse the videos locally.
 

@@ -1,0 +1,85 @@
+{
+  "status": "contact",
+  "gate_station": 47.4,
+  "time_s": 0.25,
+  "first_pass_s": null,
+  "rival_first_clear_s": null,
+  "finish_lead_m": -0.5198385346455794,
+  "hold_at_gate_s": 0.0,
+  "gate_lead": false,
+  "finish_speed_difference_mps": 1.166512679558115,
+  "peak_beta_deg": 6.29254863593418,
+  "rival_peak_beta_deg": 6.694850391492129,
+  "peak_rival_beta_in_race_deg": 6.694850391492129,
+  "longest_drift_s": 0.0,
+  "drift_intervals": [],
+  "min_body_m": -0.0073779203248650616,
+  "min_road_m": 0.08749834774954102,
+  "final_beta_deg": 6.277532373566745,
+  "role": "attack",
+  "surface": "inner",
+  "style": -1,
+  "arm": "grip",
+  "seed": 9311,
+  "ego_scale": 1.0,
+  "rival_scale": 0.84,
+  "candidate_count": 58,
+  "guard_ticks": 7,
+  "retained_position": false,
+  "contact_updates": 0,
+  "decisions": [
+    {
+      "t": 0.0,
+      "station": 33.0,
+      "choice": 15,
+      "mode": "drift",
+      "offset": 0.2,
+      "speed_scale": 1.055,
+      "predicted_gap": -0.49514256574152427,
+      "score": -45.37413367491179,
+      "modeled_style": 0,
+      "style_log_odds": 0.0,
+      "grip_feasible": 14,
+      "predicted_peak_beta_deg": 6.780192843978028,
+      "sensor": {
+        "visible_cells": 275,
+        "occluded_cells": 204,
+        "seen_cells": 275,
+        "wet_cells": 54,
+        "contact_updates": 0,
+        "last_contact": null,
+        "first_wet": {
+          "tick": 0,
+          "station": 36.6,
+          "lateral": -0.7,
+          "distance": 2.4940231406375997,
+          "wet_probability": 0.9644848731637038
+        },
+        "first_confident_wet": {
+          "tick": 0,
+          "station": 36.6,
+          "lateral": -0.7,
+          "distance": 2.4940231406375997,
+          "wet_probability": 0.9644848731637038
+        },
+        "first_wet_cluster": {
+          "tick": 0,
+          "station": 36.6,
+          "lateral": -0.7,
+          "distance": 2.4940231406375997,
+          "wet_probability": 0.9644848731637038
+        }
+      }
+    }
+  ],
+  "true_patch": {
+    "start": 35.70493513858172,
+    "end": 40.11127627530262,
+    "edge": 0.025126494555606053,
+    "wet_mu": 0.47541273433558146,
+    "phase": 5.689021226381524
+  },
+  "reveal_s": 0.0,
+  "planner_version": 1,
+  "plan_period_s": 0.28
+}

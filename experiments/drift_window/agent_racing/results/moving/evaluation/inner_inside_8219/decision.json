@@ -1,0 +1,55 @@
+{
+  "action": "grip",
+  "advantage": -0.9996646498695336,
+  "inside_probability": 0.9996646498695335,
+  "supports": [
+    0.49983232493476676,
+    0.00016767506523323905,
+    0.49983232493476676,
+    0.00016767506523323905
+  ],
+  "plans": {
+    "grip": {
+      "exits": {
+        "9": 11
+      },
+      "fallback": 11,
+      "entry": 29,
+      "predicted_value": -0.00033535013046637197,
+      "clean_support": 0.9996646498695336,
+      "stable_support": 0.0,
+      "pass_support": 0.4998323249347668,
+      "predicted_drift_s": 0.0,
+      "predicted_grip": true,
+      "predicts_drift": false
+    },
+    "drift": {
+      "exits": {
+        "11": 1
+      },
+      "fallback": 1,
+      "entry": 39,
+      "predicted_value": -1.0,
+      "clean_support": 0.0,
+      "stable_support": 0.0,
+      "pass_support": 0.0,
+      "predicted_drift_s": 0.35000000000000003,
+      "predicted_grip": false,
+      "predicts_drift": true
+    },
+    "ordinary": {
+      "exits": {
+        "11": 3
+      },
+      "fallback": 3,
+      "entry": 43,
+      "predicted_value": -1.0,
+      "clean_support": 0.0,
+      "stable_support": 0.0,
+      "pass_support": 0.0,
+      "predicted_drift_s": 0.37500000000000006,
+      "predicted_grip": false,
+      "predicts_drift": true
+    }
+  }
+}

@@ -1,0 +1,5 @@
+# Moscow Raceway geometry
+
+The file `moscow_raceway_centerline_slice.csv` contains the unmodified rows at source stations 52.0–79.0 m, inclusive, from `MapZoo/MoscowRaceway/MoscowRaceway_centerline.csv` in SGTP-Racer commit `c1f8cd29ce7e83f336b4f33d220de940c159edf8`. It retains the original header, coordinates, widths and annotations. The slice SHA-256 is `5a07e307a2ac329a95b5555796854976d2dac40a7b36d814f84bf63891353d8c`. The original file SHA-256 is `15af8322add9b91689f96017571a03b57c0989c03b2917088955d5b705307b27`. [Source centerline](https://github.com/zhouhengli/SGTP-Racer/blob/c1f8cd29ce7e83f336b4f33d220de940c159edf8/MapZoo/MoscowRaceway/MoscowRaceway_centerline.csv)
+
+The source is copyright 2026 Zhouheng Li and distributed under the [MapZoo MIT license](MAPZOO_LICENSE.txt). The replay adapter keeps the source dimensions and uses a 1.50 m wide corridor centered within the source road. Only station labels are translated, with local station 30.0 m corresponding to source station 55.0 m. Grip and drift reference trajectories are generated locally using the existing vehicle model and spatial solver.

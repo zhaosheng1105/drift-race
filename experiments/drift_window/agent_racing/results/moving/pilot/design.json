@@ -1,0 +1,48 @@
+{
+  "fork_station": 42.0,
+  "handoff_s": 0.65,
+  "seeds": [
+    301
+  ],
+  "conditions": [
+    [
+      301,
+      "inner",
+      -1
+    ],
+    [
+      301,
+      "inner",
+      1
+    ],
+    [
+      301,
+      "outer",
+      -1
+    ],
+    [
+      301,
+      "outer",
+      1
+    ]
+  ],
+  "duration_s": 0.12,
+  "value_margin": 0.05,
+  "fields": [
+    "gate",
+    "stable_pass",
+    "pass",
+    "lead_m",
+    "min_margin_m",
+    "drift_s",
+    "peak_beta_deg",
+    "ordinary_score",
+    "exit_bin"
+  ],
+  "sources": {
+    "moving_decision.py": "ee1b80362e37ca387bb5880af6e975817fd52de3ec89fe0e08e952f7cf6eb736",
+    "moving_forecast.py": "83601e1199b089bcdc8ad9c6ea404a42bc52f74d3d164c9e5f398b13f5af2f6d",
+    "engine.py": "54489594831278823c5444f3b62a817f6c05cb1c2dc14ad938d82b6e5a454421",
+    "decision_study.py": "10aedf2c1e00cbad7f4ce259ce8638a00414bef19b89b7b7662e218635bffc1d"
+  }
+}

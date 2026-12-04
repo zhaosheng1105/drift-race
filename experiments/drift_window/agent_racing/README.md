@@ -1,5 +1,7 @@
 # Drift2Race on a partly wet race track
 
+[When to drift from a moving state](results/moving/README.md) · [Paired decisions and outcomes](results/moving/evaluation/cases.csv) · [Track transfer at launch](results/decision/INDEPENDENT_AUDIT.md) · [Replay sources](MEDIA_SOURCES.md)
+
 [English experiment films](https://drift-race.cozynutmeg2.chatgpt.site/#experiments) · [Experiment protocol](PROTOCOL.md) · [Defense results and qualifications](results/DEFENSE_REPORT.md)
 
 The same ego policy evaluates grip, drift-oriented and waiting maneuvers under two friction hypotheses. Its score rewards safe progress and sustained position at corner exit. It updates an onboard map from forward appearance and measured vehicle response, then compares possible rival lines using the recent motion of both cars. The role changes who starts ahead and how the physical opponent responds. No term in the score rewards drifting. A planned drift reference is labeled separately from measured drift, which requires simultaneous thresholds on sideslip, yaw rate and rear tire utilization.

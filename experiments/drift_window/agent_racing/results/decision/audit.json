@@ -1,0 +1,460 @@
+{
+  "development": {
+    "cases": 1,
+    "arms": {
+      "recovery_aware": {
+        "contact": 1,
+        "retained": 0,
+        "recovered_and_retained": 0,
+        "sustained_drift": 0,
+        "prepass_sustained_drift": 0,
+        "retained_and_drift": 0,
+        "prehandoff_drift": 0,
+        "novel_handoff_bin": 0,
+        "rolling_hypothesis_rollouts": 0
+      },
+      "conventional": {
+        "ego_road": 1,
+        "retained": 0,
+        "recovered_and_retained": 0,
+        "sustained_drift": 0,
+        "prepass_sustained_drift": 0,
+        "retained_and_drift": 0,
+        "prehandoff_drift": 0,
+        "novel_handoff_bin": 0,
+        "rolling_hypothesis_rollouts": 0
+      },
+      "forced_drift": {
+        "contact": 1,
+        "retained": 0,
+        "recovered_and_retained": 0,
+        "sustained_drift": 0,
+        "prepass_sustained_drift": 0,
+        "retained_and_drift": 0,
+        "prehandoff_drift": 0,
+        "novel_handoff_bin": 0,
+        "rolling_hypothesis_rollouts": 0
+      },
+      "forced_grip": {
+        "ego_road": 1,
+        "retained": 0,
+        "recovered_and_retained": 0,
+        "sustained_drift": 0,
+        "prepass_sustained_drift": 0,
+        "retained_and_drift": 0,
+        "prehandoff_drift": 0,
+        "novel_handoff_bin": 0,
+        "rolling_hypothesis_rollouts": 0
+      },
+      "forced_wait": {
+        "ego_road": 1,
+        "retained": 0,
+        "recovered_and_retained": 0,
+        "sustained_drift": 0,
+        "prepass_sustained_drift": 0,
+        "retained_and_drift": 0,
+        "prehandoff_drift": 0,
+        "novel_handoff_bin": 0,
+        "rolling_hypothesis_rollouts": 0
+      }
+    },
+    "comparisons": {
+      "conventional": {
+        "ties": 1
+      },
+      "best_grip_or_wait": {
+        "ties": 1
+      }
+    },
+    "choice_diagnostics": {
+      "different_entry": 1,
+      "different_family": 1,
+      "full_predictions_supported": 0,
+      "recovery_aware_all_clear": 0,
+      "has_distinct_observable_exits": 0
+    },
+    "equal_budget": {
+      "shared_rollouts": 2088,
+      "shared_integrator_steps": 74047
+    }
+  },
+  "evaluation": {
+    "cases": 16,
+    "arms": {
+      "recovery_aware": {
+        "contact": 9,
+        "retained": 4,
+        "recovered_and_retained": 4,
+        "sustained_drift": 1,
+        "prepass_sustained_drift": 0,
+        "retained_and_drift": 0,
+        "prehandoff_drift": 0,
+        "novel_handoff_bin": 0,
+        "rolling_hypothesis_rollouts": 0,
+        "gate": 4,
+        "ego_road": 3
+      },
+      "conventional": {
+        "contact": 2,
+        "retained": 0,
+        "recovered_and_retained": 0,
+        "sustained_drift": 0,
+        "prepass_sustained_drift": 0,
+        "retained_and_drift": 0,
+        "prehandoff_drift": 0,
+        "novel_handoff_bin": 0,
+        "rolling_hypothesis_rollouts": 0,
+        "gate": 14
+      },
+      "forced_drift": {
+        "contact": 8,
+        "retained": 4,
+        "recovered_and_retained": 4,
+        "sustained_drift": 1,
+        "prepass_sustained_drift": 0,
+        "retained_and_drift": 0,
+        "prehandoff_drift": 0,
+        "novel_handoff_bin": 0,
+        "rolling_hypothesis_rollouts": 0,
+        "gate": 6,
+        "ego_road": 2
+      },
+      "forced_grip": {
+        "contact": 8,
+        "retained": 6,
+        "recovered_and_retained": 6,
+        "sustained_drift": 1,
+        "prepass_sustained_drift": 0,
+        "retained_and_drift": 0,
+        "prehandoff_drift": 0,
+        "novel_handoff_bin": 0,
+        "rolling_hypothesis_rollouts": 0,
+        "gate": 6,
+        "ego_road": 2
+      },
+      "forced_wait": {
+        "ego_road": 1,
+        "retained": 0,
+        "recovered_and_retained": 0,
+        "sustained_drift": 0,
+        "prepass_sustained_drift": 0,
+        "retained_and_drift": 0,
+        "prehandoff_drift": 0,
+        "novel_handoff_bin": 0,
+        "rolling_hypothesis_rollouts": 0,
+        "gate": 15
+      }
+    },
+    "comparisons": {
+      "conventional": {
+        "ties": 12,
+        "wins": 4
+      },
+      "best_grip_or_wait": {
+        "ties": 14,
+        "losses": 2
+      }
+    },
+    "choice_diagnostics": {
+      "different_entry": 16,
+      "different_family": 16,
+      "full_predictions_supported": 0,
+      "recovery_aware_all_clear": 0,
+      "has_distinct_observable_exits": 14
+    },
+    "equal_budget": {
+      "shared_rollouts": 51968,
+      "shared_integrator_steps": 1890060
+    }
+  },
+  "evaluation_mpc": {
+    "cases": 16,
+    "arms": {
+      "recovery_aware": {
+        "gate": 9,
+        "retained": 9,
+        "recovered_and_retained": 9,
+        "sustained_drift": 2,
+        "prepass_sustained_drift": 0,
+        "retained_and_drift": 1,
+        "prehandoff_drift": 0,
+        "novel_handoff_bin": 0,
+        "rolling_hypothesis_rollouts": 9280,
+        "contact": 6,
+        "ego_road": 1
+      },
+      "conventional": {
+        "gate": 16,
+        "retained": 0,
+        "recovered_and_retained": 0,
+        "sustained_drift": 2,
+        "prepass_sustained_drift": 0,
+        "retained_and_drift": 0,
+        "prehandoff_drift": 0,
+        "novel_handoff_bin": 0,
+        "rolling_hypothesis_rollouts": 24708
+      },
+      "forced_drift": {
+        "gate": 10,
+        "retained": 9,
+        "recovered_and_retained": 9,
+        "sustained_drift": 2,
+        "prepass_sustained_drift": 0,
+        "retained_and_drift": 1,
+        "prehandoff_drift": 0,
+        "novel_handoff_bin": 0,
+        "rolling_hypothesis_rollouts": 11020,
+        "contact": 5,
+        "ego_road": 1
+      },
+      "forced_grip": {
+        "contact": 4,
+        "retained": 11,
+        "recovered_and_retained": 11,
+        "sustained_drift": 2,
+        "prepass_sustained_drift": 0,
+        "retained_and_drift": 1,
+        "prehandoff_drift": 0,
+        "novel_handoff_bin": 0,
+        "rolling_hypothesis_rollouts": 10788,
+        "gate": 11,
+        "ego_road": 1
+      },
+      "forced_wait": {
+        "gate": 16,
+        "retained": 1,
+        "recovered_and_retained": 1,
+        "sustained_drift": 2,
+        "prepass_sustained_drift": 0,
+        "retained_and_drift": 0,
+        "prehandoff_drift": 0,
+        "novel_handoff_bin": 0,
+        "rolling_hypothesis_rollouts": 24128
+      },
+      "rolling_reference": {
+        "gate": 16,
+        "retained": 8,
+        "recovered_and_retained": 0,
+        "sustained_drift": 1,
+        "prepass_sustained_drift": 0,
+        "retained_and_drift": 1,
+        "prehandoff_drift": 0,
+        "novel_handoff_bin": 0,
+        "rolling_hypothesis_rollouts": 0
+      },
+      "rolling_grip_reference": {
+        "gate": 16,
+        "retained": 7,
+        "recovered_and_retained": 0,
+        "sustained_drift": 0,
+        "prepass_sustained_drift": 0,
+        "retained_and_drift": 0,
+        "prehandoff_drift": 0,
+        "novel_handoff_bin": 0,
+        "rolling_hypothesis_rollouts": 0
+      }
+    },
+    "comparisons": {
+      "conventional": {
+        "wins": 9,
+        "ties": 7
+      },
+      "best_grip_or_wait": {
+        "wins": 3,
+        "ties": 8,
+        "losses": 5
+      }
+    },
+    "choice_diagnostics": {
+      "different_entry": 16,
+      "different_family": 16,
+      "full_predictions_supported": 0,
+      "recovery_aware_all_clear": 0,
+      "has_distinct_observable_exits": 14
+    },
+    "equal_budget": {
+      "shared_rollouts": 51968,
+      "shared_integrator_steps": 1890060
+    }
+  },
+  "moscow_evaluation": {
+    "cases": 8,
+    "arms": {
+      "recovery_aware": {
+        "contact": 8,
+        "retained": 0,
+        "recovered_and_retained": 0,
+        "sustained_drift": 0,
+        "prepass_sustained_drift": 0,
+        "retained_and_drift": 0,
+        "prehandoff_drift": 0,
+        "novel_handoff_bin": 0,
+        "rolling_hypothesis_rollouts": 0
+      },
+      "conventional": {
+        "contact": 8,
+        "retained": 0,
+        "recovered_and_retained": 0,
+        "sustained_drift": 0,
+        "prepass_sustained_drift": 0,
+        "retained_and_drift": 0,
+        "prehandoff_drift": 0,
+        "novel_handoff_bin": 0,
+        "rolling_hypothesis_rollouts": 0
+      },
+      "forced_drift": {
+        "contact": 8,
+        "retained": 0,
+        "recovered_and_retained": 0,
+        "sustained_drift": 0,
+        "prepass_sustained_drift": 0,
+        "retained_and_drift": 0,
+        "prehandoff_drift": 0,
+        "novel_handoff_bin": 0,
+        "rolling_hypothesis_rollouts": 0
+      },
+      "forced_grip": {
+        "contact": 8,
+        "retained": 0,
+        "recovered_and_retained": 0,
+        "sustained_drift": 0,
+        "prepass_sustained_drift": 0,
+        "retained_and_drift": 0,
+        "prehandoff_drift": 0,
+        "novel_handoff_bin": 0,
+        "rolling_hypothesis_rollouts": 0
+      },
+      "forced_wait": {
+        "rival_road": 8,
+        "retained": 0,
+        "recovered_and_retained": 0,
+        "sustained_drift": 0,
+        "prepass_sustained_drift": 0,
+        "retained_and_drift": 0,
+        "prehandoff_drift": 0,
+        "novel_handoff_bin": 0,
+        "rolling_hypothesis_rollouts": 0
+      }
+    },
+    "comparisons": {
+      "conventional": {
+        "ties": 8
+      },
+      "best_grip_or_wait": {
+        "ties": 8
+      }
+    },
+    "choice_diagnostics": {
+      "different_entry": 0,
+      "different_family": 0,
+      "full_predictions_supported": 0,
+      "recovery_aware_all_clear": 0,
+      "has_distinct_observable_exits": 0
+    },
+    "equal_budget": {
+      "shared_rollouts": 25984,
+      "shared_integrator_steps": 220640
+    }
+  },
+  "moscow_evaluation_mpc": {
+    "cases": 8,
+    "arms": {
+      "recovery_aware": {
+        "contact": 8,
+        "retained": 0,
+        "recovered_and_retained": 0,
+        "sustained_drift": 0,
+        "prepass_sustained_drift": 0,
+        "retained_and_drift": 0,
+        "prehandoff_drift": 0,
+        "novel_handoff_bin": 0,
+        "rolling_hypothesis_rollouts": 0
+      },
+      "conventional": {
+        "contact": 8,
+        "retained": 0,
+        "recovered_and_retained": 0,
+        "sustained_drift": 0,
+        "prepass_sustained_drift": 0,
+        "retained_and_drift": 0,
+        "prehandoff_drift": 0,
+        "novel_handoff_bin": 0,
+        "rolling_hypothesis_rollouts": 0
+      },
+      "forced_drift": {
+        "contact": 8,
+        "retained": 0,
+        "recovered_and_retained": 0,
+        "sustained_drift": 0,
+        "prepass_sustained_drift": 0,
+        "retained_and_drift": 0,
+        "prehandoff_drift": 0,
+        "novel_handoff_bin": 0,
+        "rolling_hypothesis_rollouts": 0
+      },
+      "forced_grip": {
+        "contact": 8,
+        "retained": 0,
+        "recovered_and_retained": 0,
+        "sustained_drift": 0,
+        "prepass_sustained_drift": 0,
+        "retained_and_drift": 0,
+        "prehandoff_drift": 0,
+        "novel_handoff_bin": 0,
+        "rolling_hypothesis_rollouts": 0
+      },
+      "forced_wait": {
+        "rival_road": 8,
+        "retained": 0,
+        "recovered_and_retained": 0,
+        "sustained_drift": 0,
+        "prepass_sustained_drift": 0,
+        "retained_and_drift": 0,
+        "prehandoff_drift": 0,
+        "novel_handoff_bin": 0,
+        "rolling_hypothesis_rollouts": 0
+      },
+      "rolling_reference": {
+        "rival_road": 8,
+        "retained": 0,
+        "recovered_and_retained": 0,
+        "sustained_drift": 0,
+        "prepass_sustained_drift": 0,
+        "retained_and_drift": 0,
+        "prehandoff_drift": 0,
+        "novel_handoff_bin": 0,
+        "rolling_hypothesis_rollouts": 0
+      },
+      "rolling_grip_reference": {
+        "contact": 8,
+        "retained": 0,
+        "recovered_and_retained": 0,
+        "sustained_drift": 0,
+        "prepass_sustained_drift": 0,
+        "retained_and_drift": 0,
+        "prehandoff_drift": 0,
+        "novel_handoff_bin": 0,
+        "rolling_hypothesis_rollouts": 0
+      }
+    },
+    "comparisons": {
+      "conventional": {
+        "ties": 8
+      },
+      "best_grip_or_wait": {
+        "ties": 8
+      }
+    },
+    "choice_diagnostics": {
+      "different_entry": 0,
+      "different_family": 0,
+      "full_predictions_supported": 0,
+      "recovery_aware_all_clear": 0,
+      "has_distinct_observable_exits": 0
+    },
+    "equal_budget": {
+      "shared_rollouts": 25984,
+      "shared_integrator_steps": 220640
+    }
+  }
+}

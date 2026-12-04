@@ -1,0 +1,26 @@
+# Decision-time entry and exit study
+
+The two selectors receive the same measured start, one frozen forward appearance snapshot, and the same built-in controller bank. Both cars start 0.70 m apart, at ego station 33.0 m, with the rival at 90% of the ego's initial speed. The wet material is unknown to the selectors. The renderer applies its existing range, field of view and rival occlusion. The selectors receive only the estimated friction mean and lower map. The actual reaction preference and friction field enter physical scoring after the prediction and policy files have been written.
+
+The candidate matrix crosses 58 drift-directed, grip-directed and wait entries with 14 exit maneuvers and four combinations of mean or lower friction and inside or outside reactive defense. The forecast is the common faster Frenet bicycle model at 0.035 s with up to 6.30 s per path. Each exit has a fixed controller, including three brief drift-to-grip transitions. At 1.40 s, the selected policy observes three quantities: station gap, ego sideslip and rival lateral position. Bins share one exit across all forecast hypotheses with the same observable key. An unseen observation uses the policy's single fallback exit. Selection freezes all entrances, exit maps and fallback actions before execution.
+
+The conventional selector ranks by common safety feasibility, worst-case terminal score, then mean score. The recovery-aware selector additionally prioritizes the number of hypotheses supporting a stable recovery and retained pass, ahead of the terminal-score tie-breaks. The common forecast safety screen requires 25 mm clearance in all considered hypotheses. When no candidate in a comparison meets the screen, ranking still scores the candidates. A forecast held pass uses a 0.60 m center-gap approximation to full-body clearance. The raw matrix provides the minimum approximate vehicle/road margin for every candidate and hypothesis. Forced drift, grip, and wait references use the same recovery-aware ranking, each restricted to its entrance family. The two unconstrained selectors share the same dynamics calls. Per-case forecast rollouts and approximate integration steps can be recovered from the size of the candidate matrix and the elapsed-time column.
+
+Physical forks reuse 0.01 s Cartesian RK4, the existing reactive rival and its grip-command guard, continuous station lead, and oriented footprint checks. A pass is confirmed after 0.40 s of full clearance and at least 0.52 m center-station advantage. A retained pass requires those conditions at the 47.4 m gate and absolute sideslip within 7.25 degrees. Measured drift requires absolute sideslip at least eight degrees, yaw rate at least 0.45 rad/s and rear tire utilization at least 0.82. The reported pre-handoff drift indicator requires at least 0.12 s entirely before handoff. The actual recovery criterion is a clean continuous 0.15 s after handoff with sideslip within seven degrees, yaw-rate error within 0.65 rad/s and velocity-heading error within 0.22 rad of the grip reference interpolated at ego station. A clean and stable exit without prior measured drift can meet that criterion.
+
+The fixed exit replay keeps the selected exit through the gate or termination. In an additional continuation replay, all arms execute the same previously frozen entries and exits up to 2.10 s, then receive the same rolling-planner implementation with causal state, rival-motion and sensor updates. Each trajectory accumulates its own later planning costs. An unrestricted and grip-restricted common rolling planner from launch are execution references rather than equal-budget selection arms.
+
+The locked grid contains two wet lanes and two rival preferences per seed. The original lkarting bend uses 6727, 7069, 7433 and 7907. The second track uses Moscow Raceway seeds 9311 and 9563, with the same policies and grid limits on its fixed 1.50 m corridor. The separately stored original-bend seed 301 is a development pilot, with an earlier 1.12 s handoff and a smaller exit bank. Its historical predictions and traces are archived. The commands below reproduce the frozen evaluation configuration. The launch experiment used the original engine at Git commit 9031c2a; the later moving experiment adds an optional stop at the decision point. The launch code never sets that option. All failures, identical choices and successful runs are retained.
+
+Run from `agent_racing` with the project environment.
+
+```sh
+python decision_study.py --phase evaluation
+python decision_study.py --phase evaluation --track moscow
+python decision_study.py --phase evaluation --continue-mpc
+python decision_study.py --phase evaluation --track moscow --continue-mpc
+python decision_study.py --audit
+python decision_study.py --export
+```
+
+Use a new `--output` directory to repeat a completed set. Each case stores `predictions.npz` and `freeze.json` before physics starts. The metric fields, observation maps/masks, candidate arrays and hypothesis-indexed output tensor are in the NPZ. Physical arrays and metrics are in per-arm NPZ and JSON files. A case's name identifies wet lane, rival preference and seed. The summary retains individual outcomes and is updated after each complete case.
