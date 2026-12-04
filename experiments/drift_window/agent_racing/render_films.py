@@ -122,7 +122,7 @@ class RecordedRun:
 
 
 class TrackView:
-    def __init__(self, bend, bounds, runs, finish=47.4, begin=0.):
+    def __init__(self, bend, bounds, runs, finish=47.4, begin=0., padding=(84, 52)):
         self.bounds = bounds
         self.begin = begin
         low = min(np.min(run.data[key][run.index(begin):, 0]) for run in runs for key in ("q_ego", "q_rival"))
@@ -142,7 +142,7 @@ class TrackView:
         extent = np.ptp(all_points, axis=0)
         self.center = (all_points.max(axis=0) + all_points.min(axis=0)) / 2
         x0, y0, x1, y1 = bounds
-        self.scale = min((x1 - x0 - 84) / extent[0], (y1 - y0 - 52) / extent[1])
+        self.scale = min((x1 - x0 - padding[0]) / extent[0], (y1 - y0 - padding[1]) / extent[1])
         self.origin = np.array([(x0 + x1) / 2, (y0 + y1) / 2])
         self.edges = [self.xy(line) for line in edges]
         self.centerline = self.xy(center)
