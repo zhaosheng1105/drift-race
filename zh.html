@@ -8,7 +8,8 @@
 <meta name="theme-color" content="#ffffff">
 <link rel="icon" href="mark.svg" type="image/svg+xml">
 <link rel="alternate" hreflang="en" href="index.html">
-<link rel="stylesheet" href="style.css?v=227f9523">
+<link rel="preload" as="font" type="font/woff2" href="fonts/lato-bold.woff2" crossorigin>
+<link rel="stylesheet" href="style.css?v=a89ce9d9">
 <script src="site.js" defer></script>
 </head>
 <body id="top">
@@ -17,12 +18,14 @@
 <div class="jump"><a href="#method">方法框架</a><a href="#exp1">能力辨识</a><a href="#exp2">博弈超车</a><a href="#exp3">整场追逐</a></div>
 <a class="lang" href="index.html" hreflang="en" lang="en">English</a>
 </nav></header>
-<main class="wrap">
 <div class="hero">
-<h1 lang="en"><span>Drift2Race:</span> Learning and Exploiting Embodied Motion Capabilities in <span>Head-to-Head</span> Autonomous Racing</h1>
-<p>赛车如何主动认识自身的极限运动能力，并在与对手竞争时判断何时值得用漂移完成超车？</p>
-<div class="actions"><a href="#exp2"><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" fill="currentColor"><path d="M5 4a1.5 1.5 0 0 1 2.3-1.2l13 8a1.5 1.5 0 0 1 0 2.4l-13 8A1.5 1.5 0 0 1 5 20z"/></svg>超车回放</a><a href="https://github.com/zhaosheng1105/drift-race">项目仓库<svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a></div>
+<h1 lang="en"><span>Drift2Race: Learning and Exploiting Embodied Motion</span> <span>Capabilities in Head-to-Head Autonomous Racing</span></h1>
+<div class="actions" lang="en">
+<a class="paper" href="https://github.com/zhaosheng1105/drift-race/blob/main/paper/paper.pdf" data-edition="早期 Workshop 预印本" aria-label="Paper · 早期 Workshop 预印本 · Drift2Race: When Should an Autonomous Racing Agent Drift?" target="_blank" rel="noopener"><svg viewBox="0 0 16 20" aria-hidden="true"><path d="M2 0h7v5a1 1 0 0 0 1 1h5v12a2 2 0 0 1-2 2H2a2 2 0 0 1-2-2V2a2 2 0 0 1 2-2Zm8.5.4L14.7 5h-4.2Z"/><path d="M6 9.7c-1.7-4.7 1.7-4.5.9-.8-.6 2.6-2.6 8.3-4.3 7.4-1.9-1 5-4.4 8.3-3.9 3.8.6 1.1 3.6-2.6.2C7.1 11.5 6.5 10.5 6 9.7Z" style="fill:none;stroke:#353535;stroke-width:1.1;stroke-linejoin:round"/></svg>Paper</a>
+<a href="https://github.com/zhaosheng1105/drift-race" target="_blank" rel="noopener" aria-label="Code · Drift2Race on GitHub"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82A7.65 7.65 0 0 1 8 3.86c.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.28.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0 0 16 8c0-4.42-3.58-8-8-8Z"/></svg>Code</a>
 </div>
+</div>
+<main class="wrap">
 <section id="method" aria-label="方法框架">
 <figure class="framework">
 <a class="zoom" href="zh/framework.svg?v=edcfeae8" aria-label="放大查看 · 自车辨识附着及驱动能力，推演对手响应并选择抓地或漂移轨迹，使用 Fiala 联合滑移动力学进行闭环仿真。"><img src="zh/framework.svg?v=edcfeae8" width="2620" height="1560" alt="自车辨识附着及驱动能力，推演对手响应并选择抓地或漂移轨迹，使用 Fiala 联合滑移动力学进行闭环仿真。"><span><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9V3h6m6 0h6v6m0 6v6h-6m-6 0H3v-6"/></svg></span></a>

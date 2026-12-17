@@ -19,24 +19,81 @@ a:hover { text-decoration: underline; text-underline-offset: 4px }
 button { font: inherit; cursor: pointer }
 img, video { display: block; max-width: 100%; height: auto }
 header { border-bottom: 1px solid var(--line) }
-nav, .brand, .jump, .actions, .actions a, footer .wrap, .tools, .tools a { display: flex; align-items: center }
+nav, .brand, .jump, footer .wrap, .tools, .tools a { display: flex; align-items: center }
 nav { min-height: 68px; gap: 32px }
 .brand { gap: 9px; font-size: 20px; font-weight: 750; letter-spacing: -.5px; color: var(--ink) }
-.brand:hover, .actions a:hover { text-decoration: none }
+.brand:hover { text-decoration: none }
 .jump { gap: clamp(17px,3.2vw,37px); margin-left: auto }
 .jump a, .lang { font-weight: 550; color: var(--muted); font-size: 15px }
 .jump a:hover, .lang:hover { color: var(--link) }
 .lang { padding-left: 24px; border-left: 1px solid #bfcfd8; color: var(--link) }
-.hero { padding: clamp(33px,4vw,55px) 0 39px; text-align: center }
-h1 { max-width: 1040px; margin-inline: auto; font-size: clamp(31px,3.55vw,46px); line-height: 1.15; font-weight: 730; text-wrap: balance; letter-spacing: -.037em }
-h1 span { white-space: nowrap }
-h1 span:first-child { color: var(--link) }
-.hero p { max-width: 785px; margin: 20px auto 23px; color: var(--muted); font-size: clamp(17px,1.55vw,21px); line-height: 1.5; text-wrap: balance }
-.actions { justify-content: center; gap: 12px }
-.actions a { gap: 9px; justify-content: center; font-size: 15px; font-weight: 600; padding: 8px 19px; min-height: 43px; border-radius: 24px; border: 1px solid #b6c8d3; color: var(--ink) }
-.actions a:first-child { background: var(--ink); border-color: var(--ink); color: white }
-.actions a:first-child:hover { background: var(--link); border-color: var(--link) }
-.actions a:last-child:hover { background: #f1f7fa }
+@font-face {
+  font-family: "Lato Title";
+  src: url("fonts/lato-bold.woff2") format("woff2");
+  font-weight: 700;
+  font-display: swap;
+}
+.hero {
+  background: #eaf0f1;
+  text-align: center;
+  padding: clamp(30px, 3vw, 44px) 0 clamp(30px, 2.65vw, 40px);
+  margin-bottom: clamp(24px, 3vw, 42px);
+}
+.hero h1 {
+  margin: 0;
+  font-family: "Lato Title", Arial, sans-serif;
+  font-size: min(3.86vw, 48px);
+  font-weight: 700;
+  letter-spacing: -.035em;
+  line-height: 1.13;
+  color: #333638;
+  text-rendering: optimizeLegibility;
+}
+.hero h1 span { display: block; white-space: nowrap }
+.actions {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  margin-top: clamp(22px, 2.4vw, 32px);
+}
+.actions a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 0 19px;
+  min-height: 41px;
+  background: #353535;
+  border-radius: 999px;
+  color: #fff;
+  font: 700 16px/1 "Lato Title", Arial, sans-serif;
+  text-decoration: none;
+}
+.actions a:hover, .actions a:focus-visible { background: #171819; text-decoration: none }
+.actions a:focus-visible { outline: 3px solid #087d86; outline-offset: 3px }
+.actions svg { width: 16px; height: 16px; fill: currentColor }
+.actions .paper { position: relative }
+.actions .paper:is(:hover, :focus-visible)::after {
+  content: attr(data-edition);
+  position: absolute;
+  top: calc(100% + 6px);
+  left: 50%;
+  transform: translateX(-50%);
+  background: #fff;
+  border: 1px solid #d5dfe2;
+  color: #253443;
+  border-radius: 5px;
+  padding: 5px 9px;
+  font: 500 13px/1.4 Arial, sans-serif;
+  white-space: nowrap;
+  z-index: 2;
+  pointer-events: none;
+}
+@media (max-width: 640px) {
+  .hero h1 { font-size: 4.04vw; line-height: 1.25 }
+  .actions a { min-height: 40px; padding: 0 17px; font-size: 15px }
+}
 .zoom { display: block; position: relative; cursor: zoom-in }
 .zoom img, video { width: 100% }
 .zoom span { display: grid; place-items: center; width: 32px; height: 32px; background: #fffffff5; color: var(--ink); border-radius: 7px; border: 1px solid #bcced9; position: absolute; right: 4px; top: 4px; box-shadow: 0 1px 3px #1232; opacity: 0 }
@@ -84,15 +141,9 @@ body:has(dialog[open]) { overflow: hidden }
   .plots .pair { gap: 14px }
   .framework .zoom { padding: 0 }
   .framework figcaption, .intro { font-size: 16px }
-  .hero { padding-bottom: 30px }
-  .actions { flex-wrap: wrap; gap: 8px }
-  .actions a { padding: 8px 12px; font-size: 14px; gap: 5px }
   .tools { gap: 2px }
 }
 @media (max-width: 500px) {
-  h1 { font-size: clamp(24px,6.8vw,31px) }
-  .hero p { font-size: 16px; margin: 16px auto 20px }
-  .actions a { font-size: 13px; padding-inline: 10px }
   .framework figcaption, figcaption { font-size: 15px }
   .clip figcaption a { font-size: 17px }
   footer { font-size: 13px; margin-top: 38px }
