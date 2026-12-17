@@ -26,7 +26,7 @@
 <section id="method" aria-label="方法框架">
 <figure class="framework">
 <a class="zoom" href="zh/framework.svg" aria-label="放大查看 · 自车辨识附着及驱动能力，推演对手响应并选择抓地或漂移轨迹，使用 Fiala 联合滑移动力学进行闭环仿真。"><img src="zh/framework.svg" width="2620" height="1560" alt="自车辨识附着及驱动能力，推演对手响应并选择抓地或漂移轨迹，使用 Fiala 联合滑移动力学进行闭环仿真。"><span><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9V3h6m6 0h6v6m0 6v6h-6m-6 0H3v-6"/></svg></span></a>
-<figcaption><strong>研究方法</strong> 25 W 的后驱自车通过短时加速估计路面附着，再结合可用驱动力判断是否将漂移纳入候选。规划器推演双车轨迹，用迭代最优响应（IBR）交替更新自车计划和对手的预测响应。仿真中的 18.5 W 对手车独立运行防守控制器。</figcaption>
+<figcaption><strong>研究方法</strong> 25 W 后驱自车短时加速，测量车速、横摆角速度和质心侧偏角的变化。自车将实测值与不同附着条件下的预测值比较，更新附着系数的概率分布 <i>b</i><sub>t</sub>，再结合可用驱动力判断是否将漂移纳入候选。规划器用迭代最优响应（IBR）交替更新自车计划和对手的预测响应。仿真中的 18.5 W 对手车独立运行防守控制器。</figcaption>
 </figure>
 </section>
 <section class="exp" id="exp1">

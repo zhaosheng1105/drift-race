@@ -173,101 +173,75 @@
 <text x="74.00" y="709.20" font-family="Arial, Liberation Sans, sans-serif" font-weight="700" font-size="32" fill="#00756E" text-anchor="start">(b)</text>
 <text x="134.00" y="710.41" font-family="Noto Sans CJK SC, Source Han Sans SC, Microsoft YaHei, PingFang SC, WenQuanYi Micro Hei, Arial, sans-serif" font-weight="700" font-size="34" fill="#112E46" text-anchor="start">自我感知与能力辨识</text>
 <text x="760.00" y="707.76" font-family="Noto Sans CJK SC, Source Han Sans SC, Microsoft YaHei, PingFang SC, WenQuanYi Micro Hei, Arial, sans-serif" font-weight="400" font-size="24" fill="#00756E" text-anchor="end">创新点一 · 100 Hz</text>
-<desc>根据车速、横摆角速度与侧偏角增量更新附着系数的后验分布。绿色实线和紫色虚线分别表示低附着与高附着实验，曲线截至首次重规划。P_cap 表示在当前车速和功率下，最大驱动力达到后轴标称附着极限 85% 的后验概率。满足任一判据即可将漂移纳入候选，最终由博弈规划器选取轨迹。</desc>
-<text x="169.00" y="789.49" font-family="Noto Sans CJK SC, Source Han Sans SC, Microsoft YaHei, PingFang SC, WenQuanYi Micro Hei, Arial, sans-serif" font-weight="700" font-size="26" fill="#112E46" text-anchor="middle">驱动试探</text>
-<path d="M86.000,808.000 L86.000,889.000 L257.000,889.000" fill="none" stroke="#425E72" stroke-width="1.8"/>
-<path d="M272.000,849.000 L299.860,849.000" fill="none" stroke="#425E72" stroke-width="2.6"/>
-<path d="M310.000,849.000 L297.000,854.590 L297.000,843.410 Z" fill="#425E72" stroke="#425E72" stroke-width="1.2"/>
-<path d="M86.000,818.000 L93.455,818.000 L100.909,818.000 L108.364,818.000 L115.818,818.000 L123.273,818.000 L130.727,818.000 L138.182,818.000 L145.636,818.000 L153.091,818.000 L160.545,818.000 L168.000,818.000 L175.455,849.980 L182.909,849.896 L190.364,849.817 L197.818,850.031 L205.273,850.465 L212.727,850.976 L220.182,851.710 L227.636,852.648 L235.091,854.033 L242.545,855.167 L250.000,856.434" fill="none" stroke="#00756E" stroke-width="3.6"/>
-<path d="M86.000,818.000 L93.455,818.000 L100.909,818.000 L108.364,818.000 L115.818,818.000 L123.273,818.000 L130.727,818.000 L138.182,818.000 L145.636,818.000 L153.091,818.000 L160.545,818.000 L168.000,818.000 L175.455,818.000 L182.909,818.000 L190.364,818.000 L197.818,818.000 L205.273,818.000 L212.727,818.000 L220.182,818.000 L227.636,885.419 L235.091,884.131 L242.545,882.831 L250.000,881.507" fill="none" stroke="#554693" stroke-width="3.6" stroke-dasharray="8 6"/>
-<text x="171.00" y="922.70" font-family="Arial, Liberation Sans, sans-serif" font-weight="400" font-size="22" fill="#425E72" text-anchor="middle">a (m/s²)</text>
-<text x="415.00" y="789.49" font-family="Noto Sans CJK SC, Source Han Sans SC, Microsoft YaHei, PingFang SC, WenQuanYi Micro Hei, Arial, sans-serif" font-weight="700" font-size="26" fill="#112E46" text-anchor="middle">车速响应</text>
-<path d="M332.000,808.000 L332.000,889.000 L503.000,889.000" fill="none" stroke="#425E72" stroke-width="1.8"/>
-<path d="M518.000,849.000 L545.860,849.000" fill="none" stroke="#425E72" stroke-width="2.6"/>
-<path d="M556.000,849.000 L543.000,854.590 L543.000,843.410 Z" fill="#425E72" stroke="#425E72" stroke-width="1.2"/>
-<path d="M332.000,889.000 L340.200,886.066 L348.400,883.135 L356.600,880.206 L364.800,877.279 L373.000,874.355 L381.200,871.434 L389.400,868.516 L397.600,865.601 L405.800,862.689 L414.000,859.781 L422.200,856.877 L430.400,853.975" fill="none" stroke="#00756E" stroke-width="3.6"/>
-<ellipse cx="430.4" cy="853.9752571388304" rx="5.6" ry="5.6" fill="#00756E" stroke="#FFFFFF" stroke-width="1.8"/>
-<path d="M332.000,889.000 L340.200,885.019 L348.400,881.080 L356.600,877.184 L364.800,873.329 L373.000,869.514 L381.200,865.739 L389.400,862.003 L397.600,858.305 L405.800,854.643 L414.000,851.018 L422.200,847.428 L430.400,843.873 L438.600,840.351 L446.800,836.862 L455.000,833.406 L463.200,829.982 L471.400,826.589 L479.600,823.228 L487.800,819.897" fill="none" stroke="#554693" stroke-width="3.6" stroke-dasharray="8 6"/>
-<rect x="482.19999999999993" y="814.2968888055728" width="11.2" height="11.2" rx="0" fill="#554693" stroke="#FFFFFF" stroke-width="1.8"/>
-<text x="417.00" y="922.70" font-family="Arial, Liberation Sans, sans-serif" font-weight="400" font-size="22" fill="#425E72" text-anchor="middle">v (m/s)</text>
-<text x="661.00" y="789.49" font-family="Noto Sans CJK SC, Source Han Sans SC, Microsoft YaHei, PingFang SC, WenQuanYi Micro Hei, Arial, sans-serif" font-weight="700" font-size="26" fill="#112E46" text-anchor="middle">附着后验</text>
-<path d="M578.000,808.000 L578.000,889.000 L749.000,889.000" fill="none" stroke="#425E72" stroke-width="1.8"/>
-<rect x="586.0" y="885.6397772743757" width="3.7" height="3.360222725624352" rx="0" fill="#00756E" stroke="none" stroke-width="1"/>
-<rect x="595.5" y="854.6512660403928" width="3.7" height="34.34873395960726" rx="0" fill="#00756E" stroke="none" stroke-width="1"/>
-<rect x="605.0" y="815.3668102896302" width="3.7" height="73.63318971036978" rx="0" fill="#00756E" stroke="none" stroke-width="1"/>
-<rect x="614.5" y="861.6952114909799" width="3.7" height="27.304788509020163" rx="0" fill="#00756E" stroke="none" stroke-width="1"/>
-<rect x="624.0" y="887.0475442117893" width="3.7" height="1.9524557882107096" rx="0" fill="#00756E" stroke="none" stroke-width="1"/>
-<rect x="633.5" y="888.2666289957892" width="3.7" height="0.7333710042107145" rx="0" fill="#00756E" stroke="none" stroke-width="1"/>
-<rect x="643.0" y="888.2654179333687" width="3.7" height="0.7345820666313586" rx="0" fill="#00756E" stroke="none" stroke-width="1"/>
-<rect x="652.5" y="888.2658780120437" width="3.7" height="0.7341219879563412" rx="0" fill="#00756E" stroke="none" stroke-width="1"/>
-<rect x="662.0" y="888.2665668131152" width="3.7" height="0.7334331868847628" rx="0" fill="#00756E" stroke="none" stroke-width="1"/>
-<rect x="671.5" y="888.2672174483056" width="3.7" height="0.7327825516944264" rx="0" fill="#00756E" stroke="none" stroke-width="1"/>
-<rect x="681.0" y="888.2676814902098" width="3.7" height="0.7323185097901084" rx="0" fill="#00756E" stroke="none" stroke-width="1"/>
-<rect x="590.0" y="888.5376124203589" width="3.7" height="0.46238757964115734" rx="0" fill="#554693" stroke="none" stroke-width="1"/>
-<rect x="599.5" y="888.2080211971563" width="3.7" height="0.791978802843655" rx="0" fill="#554693" stroke="none" stroke-width="1"/>
-<rect x="609.0" y="887.5046448666127" width="3.7" height="1.4953551333872797" rx="0" fill="#554693" stroke="none" stroke-width="1"/>
-<rect x="618.5" y="884.0104123744786" width="3.7" height="4.989587625521417" rx="0" fill="#554693" stroke="none" stroke-width="1"/>
-<rect x="628.0" y="874.486016139052" width="3.7" height="14.51398386094794" rx="0" fill="#554693" stroke="none" stroke-width="1"/>
-<rect x="637.5" y="868.4519748683337" width="3.7" height="20.548025131666368" rx="0" fill="#554693" stroke="none" stroke-width="1"/>
-<rect x="647.0" y="868.5619867308924" width="3.7" height="20.438013269107557" rx="0" fill="#554693" stroke="none" stroke-width="1"/>
-<rect x="656.5" y="868.5750405380516" width="3.7" height="20.424959461948422" rx="0" fill="#554693" stroke="none" stroke-width="1"/>
-<rect x="666.0" y="868.5666628972386" width="3.7" height="20.4333371027614" rx="0" fill="#554693" stroke="none" stroke-width="1"/>
-<rect x="675.5" y="868.5539930529718" width="3.7" height="20.446006947028216" rx="0" fill="#554693" stroke="none" stroke-width="1"/>
-<rect x="685.0" y="868.5436349148533" width="3.7" height="20.456365085146622" rx="0" fill="#554693" stroke="none" stroke-width="1"/>
-<text x="663.00" y="923.05" font-family="Arial, Liberation Sans, sans-serif" font-weight="400" font-size="23" fill="#425E72" text-anchor="middle">b(μ)</text>
-<path d="M80.000,959.000 L124.000,959.000" fill="none" stroke="#00756E" stroke-width="4"/>
-<text x="137.00" y="967.39" font-family="Noto Sans CJK SC, Source Han Sans SC, Microsoft YaHei, PingFang SC, WenQuanYi Micro Hei, Arial, sans-serif" font-weight="400" font-size="23" fill="#203E56" text-anchor="start">低附着  μ = 0.42  ·  0.12 s</text>
-<ellipse cx="102" cy="959" rx="6" ry="6" fill="#00756E" stroke="#FFFFFF" stroke-width="1.8"/>
-<path d="M433.000,959.000 L477.000,959.000" fill="none" stroke="#554693" stroke-width="4" stroke-dasharray="10 7"/>
-<text x="490.00" y="967.39" font-family="Noto Sans CJK SC, Source Han Sans SC, Microsoft YaHei, PingFang SC, WenQuanYi Micro Hei, Arial, sans-serif" font-weight="400" font-size="23" fill="#203E56" text-anchor="start">高附着  μ = 0.95  ·  0.19 s</text>
-<rect x="449" y="953" width="12" height="12" rx="0" fill="#554693" stroke="#FFFFFF" stroke-width="1.8"/>
-<text x="244.00" y="1018.49" font-family="Noto Sans CJK SC, Source Han Sans SC, Microsoft YaHei, PingFang SC, WenQuanYi Micro Hei, Arial, sans-serif" font-weight="700" font-size="26" fill="#112E46" text-anchor="middle">附着系数估计</text>
-<path d="M121.000,1197.000 L385.000,1197.000" fill="none" stroke="#D9E4EA" stroke-width="1.5"/>
-<text x="110.00" y="1204.70" font-family="Arial, Liberation Sans, sans-serif" font-weight="400" font-size="22" fill="#425E72" text-anchor="end">0</text>
-<path d="M121.000,1119.500 L385.000,1119.500" fill="none" stroke="#D9E4EA" stroke-width="1.5"/>
-<text x="110.00" y="1127.20" font-family="Arial, Liberation Sans, sans-serif" font-weight="400" font-size="22" fill="#425E72" text-anchor="end">0.5</text>
-<path d="M121.000,1042.000 L385.000,1042.000" fill="none" stroke="#D9E4EA" stroke-width="1.5"/>
-<text x="110.00" y="1049.70" font-family="Arial, Liberation Sans, sans-serif" font-weight="400" font-size="22" fill="#425E72" text-anchor="end">1.0</text>
-<path d="M121.000,1042.000 L121.000,1197.000" fill="none" stroke="#D9E4EA" stroke-width="1.5"/>
-<text x="121.00" y="1228.70" font-family="Arial, Liberation Sans, sans-serif" font-weight="400" font-size="22" fill="#425E72" text-anchor="middle">0</text>
-<path d="M253.000,1042.000 L253.000,1197.000" fill="none" stroke="#D9E4EA" stroke-width="1.5"/>
-<text x="253.00" y="1228.70" font-family="Arial, Liberation Sans, sans-serif" font-weight="400" font-size="22" fill="#425E72" text-anchor="middle">0.10</text>
-<path d="M385.000,1042.000 L385.000,1197.000" fill="none" stroke="#D9E4EA" stroke-width="1.5"/>
-<text x="385.00" y="1228.70" font-family="Arial, Liberation Sans, sans-serif" font-weight="400" font-size="22" fill="#425E72" text-anchor="middle">0.20</text>
-<path d="M121.000,1042.000 L121.000,1197.000 L385.000,1197.000" fill="none" stroke="#6A879A" stroke-width="2.1"/>
-<path d="M121.000,1100.618 L134.200,1104.739 L147.400,1110.683 L160.600,1111.716 L173.800,1126.385 L187.000,1123.247 L200.200,1126.452 L213.400,1126.293 L226.600,1132.412 L239.800,1132.528 L253.000,1130.804 L266.200,1130.121 L279.400,1130.582" fill="none" stroke="#00756E" stroke-width="4.2"/>
-<ellipse cx="279.4" cy="1130.5816450097116" rx="7.3" ry="7.3" fill="#00756E" stroke="#FFFFFF" stroke-width="1.8"/>
-<text x="270.40" y="1164.28" font-family="Arial, Liberation Sans, sans-serif" font-weight="700" font-size="22" fill="#00756E" text-anchor="end">0.43</text>
-<path d="M121.000,1100.618 L134.200,1086.069 L147.400,1085.132 L160.600,1081.173 L173.800,1081.762 L187.000,1080.470 L200.200,1080.547 L213.400,1081.407 L226.600,1080.534 L239.800,1080.386 L253.000,1080.452 L266.200,1080.668 L279.400,1080.747 L292.600,1080.917 L305.800,1081.034 L319.000,1080.471 L332.200,1080.462 L345.400,1080.767 L358.600,1080.816 L371.800,1081.991" fill="none" stroke="#554693" stroke-width="4.2" stroke-dasharray="10 7"/>
-<rect x="364.5" y="1074.6912295587997" width="14.6" height="14.6" rx="0" fill="#554693" stroke="#FFFFFF" stroke-width="1.8"/>
-<text x="362.80" y="1065.69" font-family="Arial, Liberation Sans, sans-serif" font-weight="700" font-size="22" fill="#554693" text-anchor="end">0.74</text>
-<text x="253.00" y="1259.39" font-family="Noto Sans CJK SC, Source Han Sans SC, Microsoft YaHei, PingFang SC, WenQuanYi Micro Hei, Arial, sans-serif" font-weight="400" font-size="23" fill="#425E72" text-anchor="middle">时间 (s)</text>
-<text x="564.00" y="1018.12" font-family="Noto Sans CJK SC, Source Han Sans SC, Microsoft YaHei, PingFang SC, WenQuanYi Micro Hei, Arial, sans-serif" font-weight="700" font-size="25" fill="#112E46" text-anchor="middle">漂移驱动条件满足概率</text>
-<g xml:space="preserve">
-<text x="695.50" y="1018.74" font-family="Times New Roman, Liberation Serif, serif" font-weight="400" font-size="29" fill="#112E46" text-anchor="start">P</text>
-<text x="711.50" y="1023.02" font-family="Times New Roman, Liberation Serif, serif" font-weight="400" font-size="21" fill="#112E46" text-anchor="start">cap</text>
+<desc>自车短时加速，比较车速、横摆角速度和质心侧偏角的实测变化与不同附着系数下的预测变化，更新附着系数的后验分布 b_t。实线与虚线分别为低附着和高附着两次试探，曲线截至首次规划。P_cap 表示最大驱动力达到后轴标称附着极限 85% 的后验概率。</desc>
+<g id="friction-identification-process">
+<text x="151.00" y="797.86" font-family="Noto Sans CJK SC, Source Han Sans SC, Microsoft YaHei, PingFang SC, WenQuanYi Micro Hei, Arial, sans-serif" font-weight="700" font-size="27" fill="#112E46" text-anchor="middle">短时加速</text>
+<path d="M230.000,788.000 L261.000,788.000" fill="none" stroke="#00756E" stroke-width="3.3"/>
+<path d="M268 788l-15 -7v14Z" fill="#00756E"/>
+<text x="410.00" y="797.86" font-family="Noto Sans CJK SC, Source Han Sans SC, Microsoft YaHei, PingFang SC, WenQuanYi Micro Hei, Arial, sans-serif" font-weight="700" font-size="27" fill="#112E46" text-anchor="middle">比较实测与预测响应</text>
+<path d="M552.000,788.000 L580.000,788.000" fill="none" stroke="#00756E" stroke-width="3.3"/>
+<path d="M587 788l-15 -7v14Z" fill="#00756E"/>
+<text x="678.00" y="797.86" font-family="Noto Sans CJK SC, Source Han Sans SC, Microsoft YaHei, PingFang SC, WenQuanYi Micro Hei, Arial, sans-serif" font-weight="700" font-size="27" fill="#112E46" text-anchor="middle">估计路面附着</text>
 </g>
-<path d="M472.000,1197.000 L736.000,1197.000" fill="none" stroke="#D9E4EA" stroke-width="1.5"/>
-<text x="461.00" y="1204.70" font-family="Arial, Liberation Sans, sans-serif" font-weight="400" font-size="22" fill="#425E72" text-anchor="end">0</text>
-<path d="M472.000,1119.500 L736.000,1119.500" fill="none" stroke="#D9E4EA" stroke-width="1.5"/>
-<text x="461.00" y="1127.20" font-family="Arial, Liberation Sans, sans-serif" font-weight="400" font-size="22" fill="#425E72" text-anchor="end">0.5</text>
-<path d="M472.000,1042.000 L736.000,1042.000" fill="none" stroke="#D9E4EA" stroke-width="1.5"/>
-<text x="461.00" y="1049.70" font-family="Arial, Liberation Sans, sans-serif" font-weight="400" font-size="22" fill="#425E72" text-anchor="end">1.0</text>
-<path d="M472.000,1042.000 L472.000,1197.000" fill="none" stroke="#D9E4EA" stroke-width="1.5"/>
-<text x="472.00" y="1228.70" font-family="Arial, Liberation Sans, sans-serif" font-weight="400" font-size="22" fill="#425E72" text-anchor="middle">0</text>
-<path d="M604.000,1042.000 L604.000,1197.000" fill="none" stroke="#D9E4EA" stroke-width="1.5"/>
-<text x="604.00" y="1228.70" font-family="Arial, Liberation Sans, sans-serif" font-weight="400" font-size="22" fill="#425E72" text-anchor="middle">0.10</text>
-<path d="M736.000,1042.000 L736.000,1197.000" fill="none" stroke="#D9E4EA" stroke-width="1.5"/>
-<text x="736.00" y="1228.70" font-family="Arial, Liberation Sans, sans-serif" font-weight="400" font-size="22" fill="#425E72" text-anchor="middle">0.20</text>
-<path d="M472.000,1042.000 L472.000,1197.000 L736.000,1197.000" fill="none" stroke="#6A879A" stroke-width="2.1"/>
-<path d="M472.000,1150.500 L736.000,1150.500" fill="none" stroke="#708599" stroke-width="1.7" stroke-dasharray="3 6"/>
-<path d="M472.000,1098.364 L485.200,1090.300 L498.400,1079.537 L511.600,1076.437 L524.800,1054.037 L538.000,1060.667 L551.200,1054.212 L564.400,1053.438 L577.600,1044.923 L590.800,1044.541 L604.000,1046.048 L617.200,1046.622 L630.400,1045.920" fill="none" stroke="#00756E" stroke-width="4.2"/>
-<ellipse cx="630.4" cy="1045.9201512893678" rx="7.3" ry="7.3" fill="#00756E" stroke="#FFFFFF" stroke-width="1.8"/>
-<text x="642.40" y="1070.62" font-family="Arial, Liberation Sans, sans-serif" font-weight="700" font-size="22" fill="#00756E" text-anchor="start">0.975</text>
-<path d="M472.000,1098.364 L485.200,1121.928 L498.400,1123.123 L511.600,1130.821 L524.800,1151.631 L538.000,1154.842 L551.200,1154.632 L564.400,1152.500 L577.600,1154.600 L590.800,1154.911 L604.000,1154.763 L617.200,1154.339 L630.400,1154.129 L643.600,1153.735 L656.800,1153.466 L670.000,1154.784 L683.200,1154.794 L696.400,1154.197 L709.600,1153.972 L722.800,1151.247" fill="none" stroke="#554693" stroke-width="4.2" stroke-dasharray="10 7"/>
-<rect x="715.5" y="1143.9468668222676" width="14.6" height="14.6" rx="0" fill="#554693" stroke="#FFFFFF" stroke-width="1.8"/>
-<text x="716.80" y="1187.95" font-family="Arial, Liberation Sans, sans-serif" font-weight="700" font-size="22" fill="#554693" text-anchor="end">0.295</text>
-<text x="604.00" y="1259.39" font-family="Noto Sans CJK SC, Source Han Sans SC, Microsoft YaHei, PingFang SC, WenQuanYi Micro Hei, Arial, sans-serif" font-weight="400" font-size="23" fill="#425E72" text-anchor="middle">时间 (s)</text>
+<path d="M77.000,835.000 L756.000,835.000" fill="none" stroke="#B6C9D6" stroke-width="1.6"/>
+<g id="friction-conditions">
+<path d="M80.000,878.000 L123.000,878.000" fill="none" stroke="#00756E" stroke-width="4.4"/>
+<circle cx="101.000" cy="878.000" r="6.7" fill="#00756E" stroke="white" stroke-width="1.8"/>
+<text x="135.00" y="886.76" font-family="Noto Sans CJK SC, Source Han Sans SC, Microsoft YaHei, PingFang SC, WenQuanYi Micro Hei, Arial, sans-serif" font-weight="400" font-size="24" fill="#203E56" text-anchor="start">低附着  μ = 0.42  ·  0.12 s</text>
+<path d="M430.000,878.000 L473.000,878.000" fill="none" stroke="#554693" stroke-width="4.4" stroke-dasharray="10 7"/>
+<rect x="444.300" y="871.300" width="13.4" height="13.4" fill="#554693" stroke="white" stroke-width="1.8"/>
+<text x="485.00" y="886.76" font-family="Noto Sans CJK SC, Source Han Sans SC, Microsoft YaHei, PingFang SC, WenQuanYi Micro Hei, Arial, sans-serif" font-weight="400" font-size="24" fill="#203E56" text-anchor="start">高附着  μ = 0.95  ·  0.19 s</text>
+</g>
+<g id="friction-estimate">
+<text x="250.00" y="947.59" font-family="Noto Sans CJK SC, Source Han Sans SC, Microsoft YaHei, PingFang SC, WenQuanYi Micro Hei, Arial, sans-serif" font-weight="700" font-size="29" fill="#112E46" text-anchor="middle">附着系数估计</text>
+<path d="M119.000,1179.000 L389.000,1179.000" fill="none" stroke="#D9E4EA" stroke-width="1.65"/>
+<text x="109.00" y="1187.05" font-family="Arial, Liberation Sans, sans-serif" font-weight="400" font-size="23" fill="#425E72" text-anchor="end">0</text>
+<path d="M119.000,1078.500 L389.000,1078.500" fill="none" stroke="#D9E4EA" stroke-width="1.65"/>
+<text x="109.00" y="1086.55" font-family="Arial, Liberation Sans, sans-serif" font-weight="400" font-size="23" fill="#425E72" text-anchor="end">0.5</text>
+<path d="M119.000,978.000 L389.000,978.000" fill="none" stroke="#D9E4EA" stroke-width="1.65"/>
+<text x="109.00" y="986.05" font-family="Arial, Liberation Sans, sans-serif" font-weight="400" font-size="23" fill="#425E72" text-anchor="end">1</text>
+<path d="M119.000,978.000 L119.000,1179.000" fill="none" stroke="#D9E4EA" stroke-width="1.65"/>
+<text x="119.00" y="1213.05" font-family="Arial, Liberation Sans, sans-serif" font-weight="400" font-size="23" fill="#425E72" text-anchor="middle">0</text>
+<path d="M254.000,978.000 L254.000,1179.000" fill="none" stroke="#D9E4EA" stroke-width="1.65"/>
+<text x="254.00" y="1213.05" font-family="Arial, Liberation Sans, sans-serif" font-weight="400" font-size="23" fill="#425E72" text-anchor="middle">0.10</text>
+<path d="M389.000,978.000 L389.000,1179.000" fill="none" stroke="#D9E4EA" stroke-width="1.65"/>
+<text x="389.00" y="1213.05" font-family="Arial, Liberation Sans, sans-serif" font-weight="400" font-size="23" fill="#425E72" text-anchor="middle">0.20</text>
+<path d="M119.000,978.000 L119.000,1179.000 L389.000,1179.000" fill="none" stroke="#6A879A" stroke-width="2.25"/>
+<path d="M119.000,1054.015 L132.500,1059.358 L146.000,1067.066 L159.500,1068.406 L173.000,1087.428 L186.500,1083.359 L200.000,1087.516 L213.500,1087.309 L227.000,1095.244 L240.500,1095.395 L254.000,1093.158 L267.500,1092.273 L281.000,1092.870" fill="none" stroke="#00756E" stroke-width="4.7"/>
+<circle cx="281.000" cy="1092.870" r="7.6" fill="#00756E" stroke="white" stroke-width="1.8"/>
+<text x="275.00" y="1131.97" font-family="Arial, Liberation Sans, sans-serif" font-weight="700" font-size="26" fill="#00756E" text-anchor="end">0.43</text>
+<path d="M119.000,1054.015 L132.500,1035.147 L146.000,1033.933 L159.500,1028.798 L173.000,1029.563 L186.500,1027.886 L200.000,1027.986 L213.500,1029.101 L227.000,1027.970 L240.500,1027.778 L254.000,1027.864 L267.500,1028.144 L281.000,1028.246 L294.500,1028.467 L308.000,1028.619 L321.500,1027.888 L335.000,1027.877 L348.500,1028.272 L362.000,1028.335 L375.500,1029.860" fill="none" stroke="#554693" stroke-width="4.7" stroke-dasharray="11 8"/>
+<rect x="367.900" y="1022.260" width="15.2" height="15.2" fill="#554693" stroke="white" stroke-width="1.8"/>
+<text x="369.50" y="1012.96" font-family="Arial, Liberation Sans, sans-serif" font-weight="700" font-size="26" fill="#554693" text-anchor="end">0.74</text>
+<text x="254.00" y="1253.76" font-family="Noto Sans CJK SC, Source Han Sans SC, Microsoft YaHei, PingFang SC, WenQuanYi Micro Hei, Arial, sans-serif" font-weight="400" font-size="24" fill="#425E72" text-anchor="middle">试探时间 (s)</text>
+</g>
+<g id="drive-probability">
+<text x="564.00" y="946.12" font-family="Noto Sans CJK SC, Source Han Sans SC, Microsoft YaHei, PingFang SC, WenQuanYi Micro Hei, Arial, sans-serif" font-weight="700" font-size="25" fill="#112E46" text-anchor="middle">满足驱动条件的概率</text>
+<text x="699.00" y="947.50" font-family="Times New Roman, Liberation Serif, serif" font-weight="400" font-size="30" fill="#112E46" text-anchor="start">P</text>
+<text x="716.00" y="951.35" font-family="Times New Roman, Liberation Serif, serif" font-weight="400" font-size="21" fill="#112E46" text-anchor="start">cap</text>
+<path d="M470.000,1179.000 L740.000,1179.000" fill="none" stroke="#D9E4EA" stroke-width="1.65"/>
+<text x="460.00" y="1187.05" font-family="Arial, Liberation Sans, sans-serif" font-weight="400" font-size="23" fill="#425E72" text-anchor="end">0</text>
+<path d="M470.000,1078.500 L740.000,1078.500" fill="none" stroke="#D9E4EA" stroke-width="1.65"/>
+<text x="460.00" y="1086.55" font-family="Arial, Liberation Sans, sans-serif" font-weight="400" font-size="23" fill="#425E72" text-anchor="end">0.5</text>
+<path d="M470.000,978.000 L740.000,978.000" fill="none" stroke="#D9E4EA" stroke-width="1.65"/>
+<text x="460.00" y="986.05" font-family="Arial, Liberation Sans, sans-serif" font-weight="400" font-size="23" fill="#425E72" text-anchor="end">1</text>
+<path d="M470.000,978.000 L470.000,1179.000" fill="none" stroke="#D9E4EA" stroke-width="1.65"/>
+<text x="470.00" y="1213.05" font-family="Arial, Liberation Sans, sans-serif" font-weight="400" font-size="23" fill="#425E72" text-anchor="middle">0</text>
+<path d="M605.000,978.000 L605.000,1179.000" fill="none" stroke="#D9E4EA" stroke-width="1.65"/>
+<text x="605.00" y="1213.05" font-family="Arial, Liberation Sans, sans-serif" font-weight="400" font-size="23" fill="#425E72" text-anchor="middle">0.10</text>
+<path d="M740.000,978.000 L740.000,1179.000" fill="none" stroke="#D9E4EA" stroke-width="1.65"/>
+<text x="740.00" y="1213.05" font-family="Arial, Liberation Sans, sans-serif" font-weight="400" font-size="23" fill="#425E72" text-anchor="middle">0.20</text>
+<path d="M470.000,978.000 L470.000,1179.000 L740.000,1179.000" fill="none" stroke="#6A879A" stroke-width="2.25"/>
+<path d="M470.000,1118.700 L740.000,1118.700" fill="none" stroke="#73899a" stroke-width="2.3" stroke-dasharray="3 6"/>
+<text x="733.25" y="1103.05" font-family="Arial, Liberation Sans, sans-serif" font-weight="400" font-size="21" fill="#425E72" text-anchor="end">0.30</text>
+<path d="M470.000,1051.091 L483.500,1040.634 L497.000,1026.677 L510.500,1022.657 L524.000,993.609 L537.500,1002.207 L551.000,993.836 L564.500,992.833 L578.000,981.790 L591.500,981.295 L605.000,983.249 L618.500,983.994 L632.000,983.084" fill="none" stroke="#00756E" stroke-width="4.7"/>
+<circle cx="632.000" cy="983.084" r="7.6" fill="#00756E" stroke="white" stroke-width="1.8"/>
+<text x="645.00" y="1009.83" font-family="Arial, Liberation Sans, sans-serif" font-weight="700" font-size="25" fill="#00756E" text-anchor="start">0.975</text>
+<path d="M470.000,1051.091 L483.500,1081.648 L497.000,1083.199 L510.500,1093.181 L524.000,1120.167 L537.500,1124.331 L551.000,1124.059 L564.500,1121.294 L578.000,1124.016 L591.500,1124.421 L605.000,1124.228 L618.500,1123.678 L632.000,1123.405 L645.500,1122.895 L659.000,1122.547 L672.500,1124.256 L686.000,1124.268 L699.500,1123.494 L713.000,1123.202 L726.500,1119.669" fill="none" stroke="#554693" stroke-width="4.7" stroke-dasharray="11 8"/>
+<rect x="718.900" y="1112.069" width="15.2" height="15.2" fill="#554693" stroke="white" stroke-width="1.8"/>
+<text x="721.50" y="1159.42" font-family="Arial, Liberation Sans, sans-serif" font-weight="700" font-size="25" fill="#554693" text-anchor="end">0.295</text>
+<text x="605.00" y="1253.76" font-family="Noto Sans CJK SC, Source Han Sans SC, Microsoft YaHei, PingFang SC, WenQuanYi Micro Hei, Arial, sans-serif" font-weight="400" font-size="24" fill="#425E72" text-anchor="middle">试探时间 (s)</text>
+</g>
 <g id="pcap-definition" transform="">
 <path d="M77.000,1279.000 L756.000,1279.000" fill="none" stroke="#B6C9D6" stroke-width="1.7"/>
 <g xml:space="preserve">
