@@ -9,7 +9,7 @@
 <link rel="icon" href="mark.svg" type="image/svg+xml">
 <link rel="alternate" hreflang="zh-CN" href="zh.html">
 <link rel="preload" as="font" type="font/woff2" href="fonts/lato-bold.woff2" crossorigin>
-<link rel="stylesheet" href="style.css?v=a89ce9d9">
+<link rel="stylesheet" href="style.css?v=058e25d4">
 <script src="site.js" defer></script>
 </head>
 <body id="top">
@@ -28,82 +28,82 @@
 <main class="wrap">
 <section id="method" aria-label="Method">
 <figure class="framework">
-<a class="zoom" href="framework.svg?v=da6f9e93" aria-label="Enlarge · The ego car estimates grip and available drive force, anticipates a rival’s best reply, and tracks a grip or drift trajectory in a combined-slip Fiala simulation."><img src="framework.svg?v=da6f9e93" width="2620" height="1560" alt="The ego car estimates grip and available drive force, anticipates a rival’s best reply, and tracks a grip or drift trajectory in a combined-slip Fiala simulation."><span><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9V3h6m6 0h6v6m0 6v6h-6m-6 0H3v-6"/></svg></span></a>
+<a class="zoom" href="framework.svg?v=39b62382" aria-label="Enlarge · The ego car estimates grip and available drive force, anticipates a rival’s best reply, and tracks a grip or drift trajectory in a combined-slip Fiala simulation."><img src="framework.svg?v=39b62382" width="2620" height="1560" alt="The ego car estimates grip and available drive force, anticipates a rival’s best reply, and tracks a grip or drift trajectory in a combined-slip Fiala simulation."><span><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9V3h6m6 0h6v6m0 6v6h-6m-6 0H3v-6"/></svg></span></a>
 <figcaption><strong>Method</strong> The 25 W car briefly accelerates and measures changes in speed, yaw rate and sideslip angle. It compares them with predictions for different levels of grip to update the friction distribution <i>b</i><sub>t</sub>. This distribution and the available drive force determine whether the planner considers drifting. The planner uses iterated best response (IBR) to anticipate the rival’s moves. The simulated 18.5 W rival runs its own defensive controller.</figcaption>
 </figure>
 </section>
 <section class="exp" id="exp1">
 <p class="index">01 <span></span> Identification</p>
 <h2>Can the rear tires approach saturation?</h2>
-<p class="intro">The car briefly accelerates and measures changes in speed, yaw rate and sideslip to estimate whether the motor can break rear traction on this surface.</p>
+<p class="intro">A brief acceleration lets the car use changes in speed, yaw rate and sideslip to estimate whether it can approach the rear tires’ grip limit.</p>
 <div class="pair">
 <figure class="clip">
-<video controls playsinline preload="none" poster="videos/v1a_probe_low_mu.jpg?v=8e7f3c51" width="1600" height="900" aria-label="1A · Low grip · μ = 0.42 · Baseline on the left first, then Drift2Race on the right after the baseline summary" aria-describedby="cap00">
-<source src="videos/v1a_probe_low_mu.mp4?v=4416d2f1" type="video/mp4">
-<a href="videos/v1a_probe_low_mu.mp4?v=4416d2f1">Low grip · μ = 0.42</a>
+<video controls playsinline preload="none" poster="videos/v1a_probe_low_mu.jpg?v=6c79090d" width="1600" height="900" aria-label="1A · Low grip · μ = 0.42 · Baseline on the left first, then Drift2Race on the right after the baseline summary" aria-describedby="cap00">
+<source src="videos/v1a_probe_low_mu.mp4?v=33490cc4" type="video/mp4">
+<a href="videos/v1a_probe_low_mu.mp4?v=33490cc4">Low grip · μ = 0.42</a>
 </video>
-<figcaption id="cap00"><a href="videos/v1a_probe_low_mu.mp4?v=4416d2f1">1A · Low grip · μ = 0.42 <svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a>The fixed dry-road estimate sends the car on the left into a spin. On the right, Drift2Race probes for 0.12 s, overtakes in a controlled drift and finishes 3.82 m ahead.</figcaption>
+<figcaption id="cap00"><a href="videos/v1a_probe_low_mu.mp4?v=33490cc4">1A · Low grip · μ = 0.42 <svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a>The dry-road assumption leads to a large slide. Drift2Race probes for 0.12 s, selects grip and passes on the straight.</figcaption>
 </figure>
 <figure class="clip">
-<video controls playsinline preload="none" poster="videos/v1b_probe_high_mu.jpg?v=31bcb2fe" width="1600" height="900" aria-label="1B · High grip · μ = 0.95 · Baseline on the left first, then Drift2Race on the right after the baseline summary" aria-describedby="cap01">
-<source src="videos/v1b_probe_high_mu.mp4?v=d2483fa2" type="video/mp4">
-<a href="videos/v1b_probe_high_mu.mp4?v=d2483fa2">High grip · μ = 0.95</a>
+<video controls playsinline preload="none" poster="videos/v1b_probe_high_mu.jpg?v=5ac75ab1" width="1600" height="900" aria-label="1B · High grip · μ = 0.95 · Baseline on the left first, then Drift2Race on the right after the baseline summary" aria-describedby="cap01">
+<source src="videos/v1b_probe_high_mu.mp4?v=9cdec9f2" type="video/mp4">
+<a href="videos/v1b_probe_high_mu.mp4?v=9cdec9f2">High grip · μ = 0.95</a>
 </video>
-<figcaption id="cap01"><a href="videos/v1b_probe_high_mu.mp4?v=d2483fa2">1B · High grip · μ = 0.95 <svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a>On the left, the available drive force is too low to initiate a drift. On the right, Drift2Race probes for 0.19 s, selects grip and overtakes.</figcaption>
+<figcaption id="cap01"><a href="videos/v1b_probe_high_mu.mp4?v=9cdec9f2">1B · High grip · μ = 0.95 <svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a>The forced drift plan leaves the car behind. After a 0.19 s probe, Drift2Race takes the racing line on grip and passes after the turn.</figcaption>
 </figure>
 </div>
-<figure class="plots"><div class="pair"><a class="zoom" href="figures/plot-1.svg" aria-label="Enlarge · Friction estimates at the first planning update were 0.429 and 0.742."><img src="figures/plot-1.svg" width="570" height="352" loading="lazy" alt="Friction estimates at the first planning update were 0.429 and 0.742."><span><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9V3h6m6 0h6v6m0 6v6h-6m-6 0H3v-6"/></svg></span></a><a class="zoom" href="figures/plot-2.svg" aria-label="Enlarge · The drive criterion has probability 0.975 at low grip and 0.295 at high grip."><img src="figures/plot-2.svg" width="570" height="352" loading="lazy" alt="The drive criterion has probability 0.975 at low grip and 0.295 at high grip."><span><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9V3h6m6 0h6v6m0 6v6h-6m-6 0H3v-6"/></svg></span></a></div><figcaption>The left plot tracks the friction estimate. The right plot shows how likely the available drive force is to bring the rear tires close to their grip limit.</figcaption></figure>
+<figure class="plots"><div class="pair"><a class="zoom" href="figures/plot-1.svg?v=e9b2f445" aria-label="Enlarge · Friction estimates at the first planning update were 0.428 and 0.742."><img src="figures/plot-1.svg?v=e9b2f445" width="570" height="352" loading="lazy" alt="Friction estimates at the first planning update were 0.428 and 0.742."><span><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9V3h6m6 0h6v6m0 6v6h-6m-6 0H3v-6"/></svg></span></a><a class="zoom" href="figures/plot-2.svg?v=7fac399d" aria-label="Enlarge · The drive criterion has probability 0.975 at low grip and 0.295 at high grip."><img src="figures/plot-2.svg?v=7fac399d" width="570" height="352" loading="lazy" alt="The drive criterion has probability 0.975 at low grip and 0.295 at high grip."><span><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9V3h6m6 0h6v6m0 6v6h-6m-6 0H3v-6"/></svg></span></a></div><figcaption>The left plot tracks the friction estimate. The right plot shows how likely the available drive force is to bring the rear tires close to their grip limit.</figcaption></figure>
 </section>
 <section class="exp" id="exp2">
 <p class="index">02 <span></span> Overtaking</p>
 <h2>When does drifting help a pass?</h2>
-<p class="intro">Drift2Race uses drift to pass earlier in slippery turns and stays on the racing line when forcing a drift would cost speed.</p>
+<p class="intro">On low grip, drifting can open an earlier pass in the bend, but the cars can also make contact while fighting for space.</p>
 <h3 class="series" id="exp2a"><span>2A</span> When to pass on low grip<small>μ = 0.42</small></h3>
 <div class="pair">
 <figure class="clip">
-<video controls playsinline preload="none" poster="videos/v2a_low_mu_drift_vs_grip.jpg?v=ba4ca08d" width="1600" height="900" aria-label="2A · T2 · Left hairpin · Baseline on the left first, then Drift2Race on the right after the baseline summary" aria-describedby="cap-2a">
-<source src="videos/v2a_low_mu_drift_vs_grip.mp4?v=142f93c9" type="video/mp4">
-<a href="videos/v2a_low_mu_drift_vs_grip.mp4?v=142f93c9">T2 · Left hairpin</a>
+<video controls playsinline preload="none" poster="videos/v2a_low_mu_drift_vs_grip.jpg?v=b7981a42" width="1600" height="900" aria-label="2A · T2 · Left hairpin · Baseline on the left first, then Drift2Race on the right after the baseline summary" aria-describedby="cap-2a">
+<source src="videos/v2a_low_mu_drift_vs_grip.mp4?v=f788776f" type="video/mp4">
+<a href="videos/v2a_low_mu_drift_vs_grip.mp4?v=f788776f">T2 · Left hairpin</a>
 </video>
-<figcaption id="cap-2a"><a href="videos/v2a_low_mu_drift_vs_grip.mp4?v=142f93c9">T2 · Left hairpin <svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a>The grip-only car passes on the straight. Drift2Race passes in the hairpin.</figcaption>
+<figcaption id="cap-2a"><a href="videos/v2a_low_mu_drift_vs_grip.mp4?v=f788776f">T2 · Left hairpin <svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a>Drift2Race passes in the hairpin. The grip-only car waits for the straight but reaches the sector finish 0.05 s sooner.</figcaption>
 </figure>
 <figure class="clip">
-<video controls playsinline preload="none" poster="videos/v2a_t7_left.jpg?v=fc451599" width="1600" height="900" aria-label="2A · T7 · Final left turn · Baseline on the left first, then Drift2Race on the right after the baseline summary" aria-describedby="cap-2a-t7">
-<source src="videos/v2a_t7_left.mp4?v=745b1fe6" type="video/mp4">
-<a href="videos/v2a_t7_left.mp4?v=745b1fe6">T7 · Final left turn</a>
+<video controls playsinline preload="none" poster="videos/v2a_t7_left.jpg?v=b9e8ea9b" width="1600" height="900" aria-label="2A · T7 · Final left turn · Baseline on the left first, then Drift2Race on the right after the baseline summary" aria-describedby="cap-2a-t7">
+<source src="videos/v2a_t7_left.mp4?v=f7e611aa" type="video/mp4">
+<a href="videos/v2a_t7_left.mp4?v=f7e611aa">T7 · Final left turn</a>
 </video>
-<figcaption id="cap-2a-t7"><a href="videos/v2a_t7_left.mp4?v=745b1fe6">T7 · Final left turn <svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a>Drift2Race passes on the inside and leads out of the turn. The grip-only car passes on the following straight.</figcaption>
+<figcaption id="cap-2a-t7"><a href="videos/v2a_t7_left.mp4?v=f7e611aa">T7 · Final left turn <svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a>The grip-only car passes on the straight. Drift2Race makes contact with the rival during its drift attempt, ending the run at 2.03 s.</figcaption>
 </figure>
 <figure class="clip">
-<video controls playsinline preload="none" poster="videos/v2a_t1_hairpin.jpg?v=929be4cd" width="1600" height="900" aria-label="2A · T1 · Right hairpin · Baseline on the left first, then Drift2Race on the right after the baseline summary" aria-describedby="cap-2a-t1">
-<source src="videos/v2a_t1_hairpin.mp4?v=f6ff94ed" type="video/mp4">
-<a href="videos/v2a_t1_hairpin.mp4?v=f6ff94ed">T1 · Right hairpin</a>
+<video controls playsinline preload="none" poster="videos/v2a_t1_hairpin.jpg?v=3a5f8216" width="1600" height="900" aria-label="2A · T1 · Right hairpin · Baseline on the left first, then Drift2Race on the right after the baseline summary" aria-describedby="cap-2a-t1">
+<source src="videos/v2a_t1_hairpin.mp4?v=fce93e6f" type="video/mp4">
+<a href="videos/v2a_t1_hairpin.mp4?v=fce93e6f">T1 · Right hairpin</a>
 </video>
-<figcaption id="cap-2a-t1"><a href="videos/v2a_t1_hairpin.mp4?v=f6ff94ed">T1 · Right hairpin <svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a>The grip-only car stays behind throughout the sector. Drift2Race finds room to pass inside the hairpin.</figcaption>
+<figcaption id="cap-2a-t1"><a href="videos/v2a_t1_hairpin.mp4?v=fce93e6f">T1 · Right hairpin <svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a>The grip-only car finishes behind. Drift2Race selects drift and passes in the hairpin.</figcaption>
 </figure>
 <figure class="clip">
-<video controls playsinline preload="none" poster="videos/v2a_t3_right.jpg?v=4cef41bd" width="1600" height="900" aria-label="2A · T3 · Medium-speed right turn · Baseline on the left first, then Drift2Race on the right after the baseline summary" aria-describedby="cap-2a-t3">
-<source src="videos/v2a_t3_right.mp4?v=2b07b703" type="video/mp4">
-<a href="videos/v2a_t3_right.mp4?v=2b07b703">T3 · Medium-speed right turn</a>
+<video controls playsinline preload="none" poster="videos/v2a_t3_right.jpg?v=9d251afa" width="1600" height="900" aria-label="2A · T3 · Medium-speed right turn · Baseline on the left first, then Drift2Race on the right after the baseline summary" aria-describedby="cap-2a-t3">
+<source src="videos/v2a_t3_right.mp4?v=dca159f0" type="video/mp4">
+<a href="videos/v2a_t3_right.mp4?v=dca159f0">T3 · Medium-speed right turn</a>
 </video>
-<figcaption id="cap-2a-t3"><a href="videos/v2a_t3_right.mp4?v=2b07b703">T3 · Medium-speed right turn <svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a>The grip-only car finishes this sector behind. Drift2Race countersteers through the right turn and passes.</figcaption>
+<figcaption id="cap-2a-t3"><a href="videos/v2a_t3_right.mp4?v=dca159f0">T3 · Medium-speed right turn <svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a>The grip-only car finishes this sector behind. Drift2Race countersteers through the right turn and passes.</figcaption>
 </figure>
 </div>
 <h3 class="series" id="exp2b"><span>2B</span> The cost of forcing drift on high grip<small>μ = 0.95</small></h3>
 <div class="pair">
 <figure class="clip">
-<video controls playsinline preload="none" poster="videos/v2b_high_mu_forced_vs_grip.jpg?v=f5e5be0b" width="1600" height="900" aria-label="2B · T2 · Left hairpin · Baseline on the left first, then Drift2Race on the right after the baseline summary" aria-describedby="cap-2b">
-<source src="videos/v2b_high_mu_forced_vs_grip.mp4?v=e38f939d" type="video/mp4">
-<a href="videos/v2b_high_mu_forced_vs_grip.mp4?v=e38f939d">T2 · Left hairpin</a>
+<video controls playsinline preload="none" poster="videos/v2b_high_mu_forced_vs_grip.jpg?v=f7aadc0b" width="1600" height="900" aria-label="2B · T2 · Left hairpin · Baseline on the left first, then Drift2Race on the right after the baseline summary" aria-describedby="cap-2b">
+<source src="videos/v2b_high_mu_forced_vs_grip.mp4?v=0e83ef9b" type="video/mp4">
+<a href="videos/v2b_high_mu_forced_vs_grip.mp4?v=0e83ef9b">T2 · Left hairpin</a>
 </video>
-<figcaption id="cap-2b"><a href="videos/v2b_high_mu_forced_vs_grip.mp4?v=e38f939d">T2 · Left hairpin <svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a>In the run from 1B, the forced drift command fails to break rear traction. Drift2Race stays on grip and finishes the sector sooner.</figcaption>
+<figcaption id="cap-2b"><a href="videos/v2b_high_mu_forced_vs_grip.mp4?v=0e83ef9b">T2 · Left hairpin <svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a>In the same run as 1B, Drift2Race chooses grip and finishes the sector 0.48 s sooner than the forced drift plan.</figcaption>
 </figure>
 <figure class="clip">
-<video controls playsinline preload="none" poster="videos/v2b_t7_left.jpg?v=272f0fe7" width="1600" height="900" aria-label="2B · T7 · Final left turn · Baseline on the left first, then Drift2Race on the right after the baseline summary" aria-describedby="cap-2b-t7">
-<source src="videos/v2b_t7_left.mp4?v=ef60f6cc" type="video/mp4">
-<a href="videos/v2b_t7_left.mp4?v=ef60f6cc">T7 · Final left turn</a>
+<video controls playsinline preload="none" poster="videos/v2b_t7_left.jpg?v=23695dab" width="1600" height="900" aria-label="2B · T7 · Final left turn · Baseline on the left first, then Drift2Race on the right after the baseline summary" aria-describedby="cap-2b-t7">
+<source src="videos/v2b_t7_left.mp4?v=7f2e7453" type="video/mp4">
+<a href="videos/v2b_t7_left.mp4?v=7f2e7453">T7 · Final left turn</a>
 </video>
-<figcaption id="cap-2b-t7"><a href="videos/v2b_t7_left.mp4?v=ef60f6cc">T7 · Final left turn <svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a>The forced-drift car finishes behind. Drift2Race holds grip through the turn and passes on the straight.</figcaption>
+<figcaption id="cap-2b-t7"><a href="videos/v2b_t7_left.mp4?v=7f2e7453">T7 · Final left turn <svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a>The forced-drift car finishes behind. Drift2Race holds grip through the turn and passes on the straight.</figcaption>
 </figure>
 </div>
 </section>
@@ -112,17 +112,18 @@
 <h2>Where can the car pass a rival with a five-second head start?</h2>
 <p class="intro">Both cars start from rest at the same line and race for two full laps. The replay shows the pursuit at 4× speed and returns to real time as the cars close in.</p>
 <figure class="clip pursuit">
-<video controls playsinline preload="none" poster="videos/v3_budapest_pursuit.jpg?v=b769005d" width="1600" height="900" aria-label="3 · Budapest · Two-lap pursuit · Baseline on the left first, then Drift2Race on the right after the baseline summary" aria-describedby="cap-3">
-<source src="videos/v3_budapest_pursuit.mp4?v=b234058e" type="video/mp4">
-<a href="videos/v3_budapest_pursuit.mp4?v=b234058e">Budapest · Two-lap pursuit</a>
+<video controls playsinline preload="none" poster="videos/v3_budapest_pursuit.jpg?v=d057c0c9" width="1600" height="900" aria-label="3 · Budapest · Two-lap pursuit · Baseline on the left first, then Drift2Race on the right after the baseline summary" aria-describedby="cap-3">
+<source src="videos/v3_budapest_pursuit.mp4?v=20185ead" type="video/mp4">
+<a href="videos/v3_budapest_pursuit.mp4?v=20185ead">Budapest · Two-lap pursuit</a>
 </video>
-<figcaption id="cap-3"><a href="videos/v3_budapest_pursuit.mp4?v=b234058e">Budapest · Two-lap pursuit <svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a>In both runs, the ego car passes just inside the low-grip section of T7 on lap two. The grip-only car briefly falls behind again. Drift2Race holds the lead through the left turn with a drift and finishes 0.53 s sooner.</figcaption>
+<figcaption id="cap-3"><a href="videos/v3_budapest_pursuit.mp4?v=20185ead">Budapest · Two-lap pursuit <svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a>Drift2Race selects grip at T7 on lap two, producing the same trajectory as the grip-only run. In both runs the rival retakes the lead before the exit and finishes in 65.82 s. The ego car finishes in 66.00 s.</figcaption>
 </figure>
 <figure class="surface-map">
-<a class="zoom" href="figures/chase-map.svg?v=9c29d951" aria-label="Enlarge · Budapest surface map. Friction is 0.64 in T2, 0.42 in T7 and 0.95 elsewhere. The circle marks the pass on lap two and the diamond marks peak sideslip in T7."><img src="figures/chase-map.svg?v=9c29d951" width="1220" height="835" loading="lazy" alt="Budapest surface map. Friction is 0.64 in T2, 0.42 in T7 and 0.95 elsewhere. The circle marks the pass on lap two and the diamond marks peak sideslip in T7."><span><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9V3h6m6 0h6v6m0 6v6h-6m-6 0H3v-6"/></svg></span></a>
-<figcaption>The race clock starts with the rival. Drift2Race gets a full car length ahead at 58.51 s (circle) and reaches peak sideslip in T7 at 60.55 s (diamond).</figcaption>
+<a class="zoom" href="figures/chase-map.svg?v=5b672fed" aria-label="Enlarge · Budapest surface map. Friction is 0.64 in T2, 0.42 in T7 and 0.95 elsewhere. The circle and diamond mark the ego car’s position at the pass and the rival’s reply."><img src="figures/chase-map.svg?v=5b672fed" width="1220" height="835" loading="lazy" alt="Budapest surface map. Friction is 0.64 in T2, 0.42 in T7 and 0.95 elsewhere. The circle and diamond mark the ego car’s position at the pass and the rival’s reply."><span><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9V3h6m6 0h6v6m0 6v6h-6m-6 0H3v-6"/></svg></span></a>
+<figcaption>With the clock starting at the rival’s launch, the ego car leads by a car length at 59.03 s (circle). The rival regains a car length at 61.33 s (diamond). Each lead lasts at least 0.25 s.</figcaption>
 </figure>
 </section>
+<p class="run-data">The simulation projects acceleration along and across the direction of travel to update speed and sideslip. <a href="runs.csv?v=1aaa93ee" download>All 123 simulation runs (CSV)</a></p>
 </main>
 <footer><div class="wrap"><span>Drift2Race  ·  Closed-loop simulation  ·  1∶10 scale</span><a href="#top">Back to top ↑</a></div></footer>
 <dialog aria-label="Figure viewer">
