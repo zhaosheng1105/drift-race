@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Drift2Race: Learning and Exploiting Embodied Motion Capabilities in Head-to-Head Autonomous Racing</title>
+<meta name="description" content="How can a racing agent discover its own limits and decide when to use a controlled drift to overtake a rival?">
+<meta name="theme-color" content="#ffffff">
+<link rel="icon" href="mark.svg" type="image/svg+xml">
+<link rel="alternate" hreflang="zh-CN" href="zh.html">
+<link rel="stylesheet" href="style.css">
+<script src="site.js" defer></script>
+</head>
+<body id="top">
+<header><nav class="wrap" aria-label="Main">
+<a class="brand" href="#top"><img src="mark.svg" width="35" height="30" alt="">Drift2Race</a>
+<div class="jump"><a href="#method">Method</a><a href="#exp1">Identification</a><a href="#exp2">Overtaking</a><a href="#exp3">Circuit tests</a></div>
+<a class="lang" href="zh.html" hreflang="zh-CN" lang="zh-CN">中文</a>
+</nav></header>
+<main class="wrap">
+<div class="hero">
+<h1 lang="en"><span>Drift2Race:</span> Learning and Exploiting Embodied Motion Capabilities in <span>Head-to-Head</span> Autonomous Racing</h1>
+<p>How can a racing agent discover its own limits and decide when to use a controlled drift to overtake a rival?</p>
+<div class="actions"><a href="#exp2"><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" fill="currentColor"><path d="M5 4a1.5 1.5 0 0 1 2.3-1.2l13 8a1.5 1.5 0 0 1 0 2.4l-13 8A1.5 1.5 0 0 1 5 20z"/></svg>Watch replays</a><a href="https://github.com/zhaosheng1105/drift-race">GitHub<svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a></div>
+</div>
+<section id="method" aria-label="Method">
+<figure class="framework">
+<a class="zoom" href="framework.svg" aria-label="Enlarge · The ego car estimates grip and available drive force, anticipates a rival’s best reply, and tracks a grip or drift trajectory in a combined-slip Fiala simulation."><img src="framework.svg" width="2620" height="1560" alt="The ego car estimates grip and available drive force, anticipates a rival’s best reply, and tracks a grip or drift trajectory in a combined-slip Fiala simulation."><span><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9V3h6m6 0h6v6m0 6v6h-6m-6 0H3v-6"/></svg></span></a>
+<figcaption><strong>Method</strong> A 25 W rear-wheel-drive car briefly applies throttle to estimate tire–road friction. It uses this estimate and the available drive force to decide whether to include drift in its plans. The planner simulates both cars, then updates each car’s plan in turn using iterated best response (IBR). The simulated 18.5 W rival runs its own defensive controller.</figcaption>
+</figure>
+</section>
+<section class="exp" id="exp1">
+<p class="index">01 <span></span> Identification</p>
+<h2>Can the rear tires approach saturation?</h2>
+<p class="intro">The car estimates how likely its maximum drive force is to reach 85% of the nominal rear-axle friction limit. In these two runs, that probability fell on opposite sides of the 0.30 planning threshold.</p>
+<div class="pair">
+<figure class="clip">
+<video controls playsinline preload="none" poster="videos/v1a_probe_low_mu.jpg" width="1280" height="720" aria-label="Low grip · μ = 0.42" aria-describedby="cap00">
+<source src="videos/v1a_probe_low_mu.mp4" type="video/mp4">
+<a href="videos/v1a_probe_low_mu.mp4">Low grip · μ = 0.42</a>
+</video>
+<figcaption id="cap00"><a href="videos/v1a_probe_low_mu.mp4">Low grip · μ = 0.42 <svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a>The fixed dry-road estimate leads to a spin. The adaptive car probes for 0.12 s, then passes with a controlled drift.</figcaption>
+</figure>
+<figure class="clip">
+<video controls playsinline preload="none" poster="videos/v1b_probe_high_mu.jpg" width="1280" height="720" aria-label="High grip · μ = 0.95" aria-describedby="cap01">
+<source src="videos/v1b_probe_high_mu.mp4" type="video/mp4">
+<a href="videos/v1b_probe_high_mu.mp4">High grip · μ = 0.95</a>
+</video>
+<figcaption id="cap01"><a href="videos/v1b_probe_high_mu.mp4">High grip · μ = 0.95 <svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a>At 0.19 s the adaptive car selects grip. The car commanded to drift never countersteers during this run.</figcaption>
+</figure>
+</div>
+<figure class="plots"><div class="pair"><a class="zoom" href="figures/plot-1.svg" aria-label="Enlarge · Friction estimates at the first planning update were 0.429 and 0.742."><img src="figures/plot-1.svg" width="570" height="352" loading="lazy" alt="Friction estimates at the first planning update were 0.429 and 0.742."><span><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9V3h6m6 0h6v6m0 6v6h-6m-6 0H3v-6"/></svg></span></a><a class="zoom" href="figures/plot-2.svg" aria-label="Enlarge · The drive criterion has probability 0.975 at low grip and 0.295 at high grip."><img src="figures/plot-2.svg" width="570" height="352" loading="lazy" alt="The drive criterion has probability 0.975 at low grip and 0.295 at high grip."><span><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9V3h6m6 0h6v6m0 6v6h-6m-6 0H3v-6"/></svg></span></a></div><figcaption>Curves stop at the first planning update. Drift enters the candidate set when P<sub>cap</sub> ≥ 0.30 or the planning friction estimate is ≤ 0.62. The planner then compares the available trajectories.</figcaption></figure>
+</section>
+<section class="exp" id="exp2">
+<p class="index">02 <span></span> Overtaking</p>
+<h2>When does drifting help a pass?</h2>
+<p class="intro">At the T2 hairpin, the two planners face the same rival from 12 initial gaps. On low grip both complete all 12 passes. The adaptive car chooses drift in 10 runs and passes 3.67 s earlier on average across all 12.</p>
+<div class="pair">
+<figure class="clip">
+<video controls playsinline preload="none" poster="videos/v2a_low_mu_drift_vs_grip.jpg" width="1280" height="720" aria-label="Corner or straight? · μ = 0.42" aria-describedby="cap10">
+<source src="videos/v2a_low_mu_drift_vs_grip.mp4" type="video/mp4">
+<a href="videos/v2a_low_mu_drift_vs_grip.mp4">Corner or straight? · μ = 0.42</a>
+</video>
+<figcaption id="cap10"><a href="videos/v2a_low_mu_drift_vs_grip.mp4">Corner or straight? · μ = 0.42 <svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a>The adaptive car passes at 1.72 s in the bend. The grip-only car waits for the straight and passes at 6.00 s.</figcaption>
+</figure>
+<figure class="clip">
+<video controls playsinline preload="none" poster="videos/v2b_high_mu_forced_vs_grip.jpg" width="1280" height="720" aria-label="Forcing drift · μ = 0.95" aria-describedby="cap11">
+<source src="videos/v2b_high_mu_forced_vs_grip.mp4" type="video/mp4">
+<a href="videos/v2b_high_mu_forced_vs_grip.mp4">Forcing drift · μ = 0.95</a>
+</video>
+<figcaption id="cap11"><a href="videos/v2b_high_mu_forced_vs_grip.mp4">Forcing drift · μ = 0.95 <svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a>Revisiting the high-grip run above, the forced command costs 0.63 s at the gate. Across 12 starts the mean cost is 0.39 s.</figcaption>
+</figure>
+</div>
+<figure class="plots"><div class="pair"><a class="zoom" href="figures/plot-3.svg" aria-label="Enlarge · Low-grip pass times across 12 paired starts. The adaptive car chooses grip at initial gaps of 0.72 and 0.78 m."><img src="figures/plot-3.svg" width="570" height="352" loading="lazy" alt="Low-grip pass times across 12 paired starts. The adaptive car chooses grip at initial gaps of 0.72 and 0.78 m."><span><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9V3h6m6 0h6v6m0 6v6h-6m-6 0H3v-6"/></svg></span></a><a class="zoom" href="figures/plot-4.svg" aria-label="Enlarge · High-grip sector times. The adaptive car averages 6.88 s and the forced drift plan averages 7.27 s."><img src="figures/plot-4.svg" width="570" height="352" loading="lazy" alt="High-grip sector times. The adaptive car averages 6.88 s and the forced drift plan averages 7.27 s."><span><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9V3h6m6 0h6v6m0 6v6h-6m-6 0H3v-6"/></svg></span></a></div><figcaption>Each point represents one start. The grip-only baseline receives the true friction coefficient. The adaptive car estimates it online. At high grip, the adaptive car passes in 10 of 12 runs and the forced drift plan in none.</figcaption></figure>
+</section>
+<section class="exp" id="exp3">
+<p class="index">03 <span></span> Circuit tests</p>
+<h2>How does the same controller handle six sectors?</h2>
+<p class="intro">We tested six sectors of the Budapest circuit at two friction levels. The adaptive car finished all 12 sector runs without contact or a track departure. It completed three passes on low grip and one on high grip.</p>
+<div class="pair">
+<figure class="clip">
+<video controls playsinline preload="none" poster="videos/v3a_budapest_c3_right.jpg" width="1280" height="720" aria-label="T3 · Right-hand bend" aria-describedby="cap20">
+<source src="videos/v3a_budapest_c3_right.mp4" type="video/mp4">
+<a href="videos/v3a_budapest_c3_right.mp4">T3 · Right-hand bend</a>
+</video>
+<figcaption id="cap20"><a href="videos/v3a_budapest_c3_right.mp4">T3 · Right-hand bend <svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a>The grip-only car finishes 1.10 m behind. The adaptive car countersteers through the bend and finishes 1.41 m ahead.</figcaption>
+</figure>
+<figure class="clip">
+<video controls playsinline preload="none" poster="videos/v3b_budapest_c6_final_left.jpg" width="1280" height="720" aria-label="T7 · Final left-hand bend" aria-describedby="cap21">
+<source src="videos/v3b_budapest_c6_final_left.mp4" type="video/mp4">
+<a href="videos/v3b_budapest_c6_final_left.mp4">T7 · Final left-hand bend</a>
+</video>
+<figcaption id="cap21"><a href="videos/v3b_budapest_c6_final_left.mp4">T7 · Final left-hand bend <svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a>The car using the fixed dry-road estimate leaves the track. The adaptive car finishes 1.53 m ahead.</figcaption>
+</figure>
+</div>
+<figure class="plots"><div class="pair"><a class="zoom" href="figures/plot-5.svg" aria-label="Enlarge · Map of the Budapest circuit showing the six test sectors, including the T4–T5 S-bend."><img src="figures/plot-5.svg" width="570" height="352" loading="lazy" alt="Map of the Budapest circuit showing the six test sectors, including the T4–T5 S-bend."><span><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9V3h6m6 0h6v6m0 6v6h-6m-6 0H3v-6"/></svg></span></a><a class="zoom" href="figures/plot-6.svg" aria-label="Enlarge · Lead at the low-grip sector gates. The adaptive car leads at T1, T3 and T7."><img src="figures/plot-6.svg" width="570" height="352" loading="lazy" alt="Lead at the low-grip sector gates. The adaptive car leads at T1, T3 and T7."><span><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9V3h6m6 0h6v6m0 6v6h-6m-6 0H3v-6"/></svg></span></a></div><figcaption>Both replays use μ = 0.42. Positive distance means the ego car is ahead. The T2 sector here ends before the long straight used in the overtaking comparison.</figcaption></figure>
+</section>
+</main>
+<footer><div class="wrap"><span>Drift2Race  ·  Closed-loop simulation  ·  1∶10 scale</span><a href="#top">Back to top ↑</a></div></footer>
+<dialog aria-label="Figure viewer">
+<div class="tools"><button type="button" id="fit" data-fit="Fit to screen" data-expand="Actual size"></button>
+<a id="open" target="_blank" rel="noopener">Open SVG <svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+<button type="button" id="close" aria-label="Close" autofocus>×</button></div>
+<div class="viewport"><img alt=""></div>
+</dialog>
+</body>
+</html>

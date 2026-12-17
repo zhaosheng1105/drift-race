@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Drift2Race: Learning and Exploiting Embodied Motion Capabilities in Head-to-Head Autonomous Racing</title>
+<meta name="description" content="赛车如何主动认识自身的极限运动能力，并在与对手竞争时判断何时值得用漂移完成超车？">
+<meta name="theme-color" content="#ffffff">
+<link rel="icon" href="mark.svg" type="image/svg+xml">
+<link rel="alternate" hreflang="en" href="index.html">
+<link rel="stylesheet" href="style.css">
+<script src="site.js" defer></script>
+</head>
+<body id="top">
+<header><nav class="wrap" aria-label="主导航">
+<a class="brand" href="#top"><img src="mark.svg" width="35" height="30" alt="">Drift2Race</a>
+<div class="jump"><a href="#method">方法框架</a><a href="#exp1">能力辨识</a><a href="#exp2">博弈超车</a><a href="#exp3">弯道验证</a></div>
+<a class="lang" href="index.html" hreflang="en" lang="en">English</a>
+</nav></header>
+<main class="wrap">
+<div class="hero">
+<h1 lang="en"><span>Drift2Race:</span> Learning and Exploiting Embodied Motion Capabilities in <span>Head-to-Head</span> Autonomous Racing</h1>
+<p>赛车如何主动认识自身的极限运动能力，并在与对手竞争时判断何时值得用漂移完成超车？</p>
+<div class="actions"><a href="#exp2"><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" fill="currentColor"><path d="M5 4a1.5 1.5 0 0 1 2.3-1.2l13 8a1.5 1.5 0 0 1 0 2.4l-13 8A1.5 1.5 0 0 1 5 20z"/></svg>超车回放</a><a href="https://github.com/zhaosheng1105/drift-race">项目仓库<svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a></div>
+</div>
+<section id="method" aria-label="方法框架">
+<figure class="framework">
+<a class="zoom" href="zh/framework.svg" aria-label="放大查看 · 自车辨识附着及驱动能力，推演对手响应并选择抓地或漂移轨迹，使用 Fiala 联合滑移动力学进行闭环仿真。"><img src="zh/framework.svg" width="2620" height="1560" alt="自车辨识附着及驱动能力，推演对手响应并选择抓地或漂移轨迹，使用 Fiala 联合滑移动力学进行闭环仿真。"><span><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9V3h6m6 0h6v6m0 6v6h-6m-6 0H3v-6"/></svg></span></a>
+<figcaption><strong>研究方法</strong> 25 W 的后驱自车通过短时加速估计路面附着，再结合可用驱动力判断是否将漂移纳入候选。规划器推演双车轨迹，用迭代最优响应（IBR）交替更新自车计划和对手的预测响应。仿真中的 18.5 W 对手车独立运行防守控制器。</figcaption>
+</figure>
+</section>
+<section class="exp" id="exp1">
+<p class="index">01 <span></span> 能力辨识</p>
+<h2>后轮能接近附着极限吗？</h2>
+<p class="intro">自车估计当前最大驱动力达到后轴标称附着极限 85% 的概率。下面两次试探得到的概率分别位于 0.30 规划门槛的两侧。</p>
+<div class="pair">
+<figure class="clip">
+<video controls playsinline preload="none" poster="zh/videos/v1a_probe_low_mu.jpg" width="1280" height="720" aria-label="低附着 · μ = 0.42" aria-describedby="cap00">
+<source src="zh/videos/v1a_probe_low_mu.mp4" type="video/mp4">
+<a href="zh/videos/v1a_probe_low_mu.mp4">低附着 · μ = 0.42</a>
+</video>
+<figcaption id="cap00"><a href="zh/videos/v1a_probe_low_mu.mp4">低附着 · μ = 0.42 <svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a>左侧固定采用干地附着估计，车辆打转出界。右侧自车试探 0.12 s 后选择受控漂移，最终领先 3.82 m。</figcaption>
+</figure>
+<figure class="clip">
+<video controls playsinline preload="none" poster="zh/videos/v1b_probe_high_mu.jpg" width="1280" height="720" aria-label="高附着 · μ = 0.95" aria-describedby="cap01">
+<source src="zh/videos/v1b_probe_high_mu.mp4" type="video/mp4">
+<a href="zh/videos/v1b_probe_high_mu.mp4">高附着 · μ = 0.95</a>
+</video>
+<figcaption id="cap01"><a href="zh/videos/v1b_probe_high_mu.mp4">高附着 · μ = 0.95 <svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a>右侧自车在 0.19 s 时选择抓地。左侧强制执行漂移指令，整个赛段没有出现反打。</figcaption>
+</figure>
+</div>
+<figure class="plots"><div class="pair"><a class="zoom" href="zh/plot-1.svg" aria-label="放大查看 · 首次规划时的附着估计分别为 0.429 和 0.742。"><img src="zh/plot-1.svg" width="570" height="352" loading="lazy" alt="首次规划时的附着估计分别为 0.429 和 0.742。"><span><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9V3h6m6 0h6v6m0 6v6h-6m-6 0H3v-6"/></svg></span></a><a class="zoom" href="zh/plot-2.svg" aria-label="放大查看 · 低附着与高附着下满足驱动条件的概率分别为 0.975 与 0.295。"><img src="zh/plot-2.svg" width="570" height="352" loading="lazy" alt="低附着与高附着下满足驱动条件的概率分别为 0.975 与 0.295。"><span><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9V3h6m6 0h6v6m0 6v6h-6m-6 0H3v-6"/></svg></span></a></div><figcaption>曲线截止于首次规划。P<sub>cap</sub> ≥ 0.30 或规划附着估计 ≤ 0.62 时，漂移进入候选集。规划器随后比较可选轨迹。</figcaption></figure>
+</section>
+<section class="exp" id="exp2">
+<p class="index">02 <span></span> 博弈超车</p>
+<h2>什么时候漂移能帮助超车？</h2>
+<p class="intro">在 T2 发卡弯和出弯长直道上，两种规划器分别从 12 个初始车距出发。低附着下二者均完成全部 12 次超车。自适应规划器在其中 10 次选择漂移，按全部 12 组计算，平均提前 3.67 s 完成超车。</p>
+<div class="pair">
+<figure class="clip">
+<video controls playsinline preload="none" poster="zh/videos/v2a_low_mu_drift_vs_grip.jpg" width="1280" height="720" aria-label="弯中还是直道？ · μ = 0.42" aria-describedby="cap10">
+<source src="zh/videos/v2a_low_mu_drift_vs_grip.mp4" type="video/mp4">
+<a href="zh/videos/v2a_low_mu_drift_vs_grip.mp4">弯中还是直道？ · μ = 0.42</a>
+</video>
+<figcaption id="cap10"><a href="zh/videos/v2a_low_mu_drift_vs_grip.mp4">弯中还是直道？ · μ = 0.42 <svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a>左侧自适应赛车在 1.72 s 弯中超越。右侧仅抓地的赛车等到出弯直道，在 6.00 s 完成超越。</figcaption>
+</figure>
+<figure class="clip">
+<video controls playsinline preload="none" poster="zh/videos/v2b_high_mu_forced_vs_grip.jpg" width="1280" height="720" aria-label="强制漂移 · μ = 0.95" aria-describedby="cap11">
+<source src="zh/videos/v2b_high_mu_forced_vs_grip.mp4" type="video/mp4">
+<a href="zh/videos/v2b_high_mu_forced_vs_grip.mp4">强制漂移 · μ = 0.95</a>
+</video>
+<figcaption id="cap11"><a href="zh/videos/v2b_high_mu_forced_vs_grip.mp4">强制漂移 · μ = 0.95 <svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a>回看实验一的高附着样例，左侧强制漂移比右侧抓地多用 0.63 s。12 组发车的平均差距为 0.39 s。</figcaption>
+</figure>
+</div>
+<figure class="plots"><div class="pair"><a class="zoom" href="zh/plot-3.svg" aria-label="放大查看 · 低附着下 12 组超车时刻，自适应赛车在初始车距 0.72 和 0.78 m 时选择抓地。"><img src="zh/plot-3.svg" width="570" height="352" loading="lazy" alt="低附着下 12 组超车时刻，自适应赛车在初始车距 0.72 和 0.78 m 时选择抓地。"><span><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9V3h6m6 0h6v6m0 6v6h-6m-6 0H3v-6"/></svg></span></a><a class="zoom" href="zh/plot-4.svg" aria-label="放大查看 · 高附着下自适应与强制漂移方案平均用时分别为 6.88 和 7.27 s。"><img src="zh/plot-4.svg" width="570" height="352" loading="lazy" alt="高附着下自适应与强制漂移方案平均用时分别为 6.88 和 7.27 s。"><span><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9V3h6m6 0h6v6m0 6v6h-6m-6 0H3v-6"/></svg></span></a></div><figcaption>每个点对应一次发车。仅抓地基线已知真实附着系数，自适应赛车在线估计。高附着下自适应赛车完成 10 次超车，强制漂移方案未完成超车。</figcaption></figure>
+</section>
+<section class="exp" id="exp3">
+<p class="index">03 <span></span> 弯道验证</p>
+<h2>同一控制器在六个弯段表现如何？</h2>
+<p class="intro">在 Budapest 赛道的六个弯段分别测试两种附着条件。自适应赛车在 12 次分段试验中均无碰撞、无出界，低附着下完成 3 次超车，高附着下完成 1 次。</p>
+<div class="pair">
+<figure class="clip">
+<video controls playsinline preload="none" poster="zh/videos/v3a_budapest_c3_right.jpg" width="1280" height="720" aria-label="T3 · 中速右弯" aria-describedby="cap20">
+<source src="zh/videos/v3a_budapest_c3_right.mp4" type="video/mp4">
+<a href="zh/videos/v3a_budapest_c3_right.mp4">T3 · 中速右弯</a>
+</video>
+<figcaption id="cap20"><a href="zh/videos/v3a_budapest_c3_right.mp4">T3 · 中速右弯 <svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a>左侧仅抓地赛车落后 1.10 m。右侧自适应赛车在弯中反打，最终领先 1.41 m。</figcaption>
+</figure>
+<figure class="clip">
+<video controls playsinline preload="none" poster="zh/videos/v3b_budapest_c6_final_left.jpg" width="1280" height="720" aria-label="T7 · 末段左弯" aria-describedby="cap21">
+<source src="zh/videos/v3b_budapest_c6_final_left.mp4" type="video/mp4">
+<a href="zh/videos/v3b_budapest_c6_final_left.mp4">T7 · 末段左弯</a>
+</video>
+<figcaption id="cap21"><a href="zh/videos/v3b_budapest_c6_final_left.mp4">T7 · 末段左弯 <svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a>左侧固定采用干地估计的赛车冲出赛道。右侧自适应赛车完成超车，最终领先 1.53 m。</figcaption>
+</figure>
+</div>
+<figure class="plots"><div class="pair"><a class="zoom" href="zh/plot-5.svg" aria-label="放大查看 · Budapest 测试赛道和六个测试弯段，T4–5 作为一个连续 S 弯。"><img src="zh/plot-5.svg" width="570" height="352" loading="lazy" alt="Budapest 测试赛道和六个测试弯段，T4–5 作为一个连续 S 弯。"><span><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9V3h6m6 0h6v6m0 6v6h-6m-6 0H3v-6"/></svg></span></a><a class="zoom" href="zh/plot-6.svg" aria-label="放大查看 · 低附着各赛段的终点领先距离。自适应赛车在 T1、T3 和 T7 领先。"><img src="zh/plot-6.svg" width="570" height="352" loading="lazy" alt="低附着各赛段的终点领先距离。自适应赛车在 T1、T3 和 T7 领先。"><span><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9V3h6m6 0h6v6m0 6v6h-6m-6 0H3v-6"/></svg></span></a></div><figcaption>两段回放均采用 μ = 0.42。正值表示自车领先。这里的 T2 弯段在长直道前结束，上一组超车实验则包含长直道。</figcaption></figure>
+</section>
+</main>
+<footer><div class="wrap"><span>Drift2Race  ·  双车闭环仿真  ·  1∶10 后驱赛车</span><a href="#top">回到顶部 ↑</a></div></footer>
+<dialog aria-label="查看大图">
+<div class="tools"><button type="button" id="fit" data-fit="适应窗口" data-expand="原图大小"></button>
+<a id="open" target="_blank" rel="noopener">打开 SVG <svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+<button type="button" id="close" aria-label="关闭" autofocus>×</button></div>
+<div class="viewport"><img alt=""></div>
+</dialog>
+</body>
+</html>
