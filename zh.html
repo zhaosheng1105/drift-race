@@ -8,13 +8,13 @@
 <meta name="theme-color" content="#ffffff">
 <link rel="icon" href="mark.svg" type="image/svg+xml">
 <link rel="alternate" hreflang="en" href="index.html">
-<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="style.css?v=227f9523">
 <script src="site.js" defer></script>
 </head>
 <body id="top">
 <header><nav class="wrap" aria-label="主导航">
 <a class="brand" href="#top"><img src="mark.svg" width="35" height="30" alt="">Drift2Race</a>
-<div class="jump"><a href="#method">方法框架</a><a href="#exp1">能力辨识</a><a href="#exp2">博弈超车</a><a href="#exp3">弯道验证</a></div>
+<div class="jump"><a href="#method">方法框架</a><a href="#exp1">能力辨识</a><a href="#exp2">博弈超车</a><a href="#exp3">整场追逐</a></div>
 <a class="lang" href="index.html" hreflang="en" lang="en">English</a>
 </nav></header>
 <main class="wrap">
@@ -32,7 +32,7 @@
 <section class="exp" id="exp1">
 <p class="index">01 <span></span> 能力辨识</p>
 <h2>后轮能接近附着极限吗？</h2>
-<p class="intro">自车估计当前最大驱动力达到后轴标称附着极限 85% 的概率。下面两次试探得到的概率分别位于 0.30 规划门槛的两侧。</p>
+<p class="intro">赛车先短暂加速，再根据车速和车身姿态的变化，判断电机的驱动力能否让后轮在当前路面上起滑。</p>
 <div class="pair">
 <figure class="clip">
 <video controls playsinline preload="none" poster="zh/videos/v1a_probe_low_mu.jpg?v=e45acf03" width="1600" height="900" aria-label="1A · 低附着 · μ = 0.42 · 先播放左侧对照方法，点评出现后播放右侧本文方法" aria-describedby="cap00">
@@ -49,51 +49,76 @@
 <figcaption id="cap01"><a href="zh/videos/v1b_probe_high_mu.mp4?v=7ea0295c">1B · 高附着 · μ = 0.95 <svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a>左侧强制漂移，受驱动力限制未能起漂。右侧本文方法试探 0.19 s 后选择抓地，成功超车。</figcaption>
 </figure>
 </div>
-<figure class="plots"><div class="pair"><a class="zoom" href="zh/plot-1.svg" aria-label="放大查看 · 首次规划时的附着估计分别为 0.429 和 0.742。"><img src="zh/plot-1.svg" width="570" height="352" loading="lazy" alt="首次规划时的附着估计分别为 0.429 和 0.742。"><span><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9V3h6m6 0h6v6m0 6v6h-6m-6 0H3v-6"/></svg></span></a><a class="zoom" href="zh/plot-2.svg" aria-label="放大查看 · 低附着与高附着下满足驱动条件的概率分别为 0.975 与 0.295。"><img src="zh/plot-2.svg" width="570" height="352" loading="lazy" alt="低附着与高附着下满足驱动条件的概率分别为 0.975 与 0.295。"><span><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9V3h6m6 0h6v6m0 6v6h-6m-6 0H3v-6"/></svg></span></a></div><figcaption>曲线截止于首次规划。P<sub>cap</sub> ≥ 0.30 或规划附着估计 ≤ 0.62 时，漂移进入候选集。规划器随后比较可选轨迹。</figcaption></figure>
+<figure class="plots"><div class="pair"><a class="zoom" href="zh/plot-1.svg" aria-label="放大查看 · 首次规划时的附着估计分别为 0.429 和 0.742。"><img src="zh/plot-1.svg" width="570" height="352" loading="lazy" alt="首次规划时的附着估计分别为 0.429 和 0.742。"><span><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9V3h6m6 0h6v6m0 6v6h-6m-6 0H3v-6"/></svg></span></a><a class="zoom" href="zh/plot-2.svg" aria-label="放大查看 · 低附着与高附着下满足驱动条件的概率分别为 0.975 与 0.295。"><img src="zh/plot-2.svg" width="570" height="352" loading="lazy" alt="低附着与高附着下满足驱动条件的概率分别为 0.975 与 0.295。"><span><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9V3h6m6 0h6v6m0 6v6h-6m-6 0H3v-6"/></svg></span></a></div><figcaption>左图显示赛车怎样估计路面附着，右图显示它有多大把握靠驱动力让后轮接近抓地极限。</figcaption></figure>
 </section>
 <section class="exp" id="exp2">
 <p class="index">02 <span></span> 博弈超车</p>
 <h2>什么时候漂移能帮助超车？</h2>
-<p class="intro">在 T2 发卡弯和出弯长直道上，两种规划器分别从 12 个初始车距出发。低附着下二者均完成全部 12 次超车。自适应规划器在其中 10 次选择漂移，按全部 12 组计算，平均提前 3.67 s 完成超车。</p>
+<p class="intro">Drift2Race 在湿滑弯道利用漂移提前超车，抓地力充足时则沿赛车线过弯，避免强行起漂造成的减速。</p>
+<h3 class="series" id="exp2a"><span>2A</span> 低附着下的超车时机<small>μ = 0.42</small></h3>
 <div class="pair">
 <figure class="clip">
-<video controls playsinline preload="none" poster="zh/videos/v2a_low_mu_drift_vs_grip.jpg?v=b82edad7" width="1600" height="900" aria-label="2A · 弯中还是直道？ · μ = 0.42 · 先播放左侧对照方法，点评出现后播放右侧本文方法" aria-describedby="cap10">
+<video controls playsinline preload="none" poster="zh/videos/v2a_low_mu_drift_vs_grip.jpg?v=b82edad7" width="1600" height="900" aria-label="2A · T2 · 左发卡弯 · 先播放左侧对照方法，点评出现后播放右侧本文方法" aria-describedby="cap-2a">
 <source src="zh/videos/v2a_low_mu_drift_vs_grip.mp4?v=f140059f" type="video/mp4">
-<a href="zh/videos/v2a_low_mu_drift_vs_grip.mp4?v=f140059f">弯中还是直道？ · μ = 0.42</a>
+<a href="zh/videos/v2a_low_mu_drift_vs_grip.mp4?v=f140059f">T2 · 左发卡弯</a>
 </video>
-<figcaption id="cap10"><a href="zh/videos/v2a_low_mu_drift_vs_grip.mp4?v=f140059f">2A · 弯中还是直道？ · μ = 0.42 <svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a>左侧仅靠抓地，在出弯直道上才完成超车，用时 6.00 s。右侧本文方法在弯中漂移超车，用时 1.72 s，提前 4.28 s。</figcaption>
+<figcaption id="cap-2a"><a href="zh/videos/v2a_low_mu_drift_vs_grip.mp4?v=f140059f">T2 · 左发卡弯 <svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a>仅抓地的车等到直道才超过对手，Drift2Race 在弯中就完成了超车。</figcaption>
 </figure>
 <figure class="clip">
-<video controls playsinline preload="none" poster="zh/videos/v2b_high_mu_forced_vs_grip.jpg?v=fefa589b" width="1600" height="900" aria-label="2B · 强制漂移 · μ = 0.95 · 先播放左侧对照方法，点评出现后播放右侧本文方法" aria-describedby="cap11">
-<source src="zh/videos/v2b_high_mu_forced_vs_grip.mp4?v=a9fc1aec" type="video/mp4">
-<a href="zh/videos/v2b_high_mu_forced_vs_grip.mp4?v=a9fc1aec">强制漂移 · μ = 0.95</a>
+<video controls playsinline preload="none" poster="zh/videos/v2a_t7_left.jpg?v=677c70d1" width="1600" height="900" aria-label="2A · T7 · 末段左弯 · 先播放左侧对照方法，点评出现后播放右侧本文方法" aria-describedby="cap-2a-t7">
+<source src="zh/videos/v2a_t7_left.mp4?v=e582c8ba" type="video/mp4">
+<a href="zh/videos/v2a_t7_left.mp4?v=e582c8ba">T7 · 末段左弯</a>
 </video>
-<figcaption id="cap11"><a href="zh/videos/v2b_high_mu_forced_vs_grip.mp4?v=a9fc1aec">2B · 强制漂移 · μ = 0.95 <svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a>同一组高附着试验中，左侧强制漂移用时 7.27 s，右侧本文方法选择抓地，用时 6.64 s。该次相差 0.63 s，12 组平均相差 0.39 s。</figcaption>
+<figcaption id="cap-2a-t7"><a href="zh/videos/v2a_t7_left.mp4?v=e582c8ba">T7 · 末段左弯 <svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a>Drift2Race 从弯道内侧超过对手，出弯时已领先。仅抓地的车在随后的直道上才完成超车。</figcaption>
+</figure>
+<figure class="clip">
+<video controls playsinline preload="none" poster="zh/videos/v2a_t1_hairpin.jpg?v=05be5ed1" width="1600" height="900" aria-label="2A · T1 · 右发卡弯 · 先播放左侧对照方法，点评出现后播放右侧本文方法" aria-describedby="cap-2a-t1">
+<source src="zh/videos/v2a_t1_hairpin.mp4?v=510c6b99" type="video/mp4">
+<a href="zh/videos/v2a_t1_hairpin.mp4?v=510c6b99">T1 · 右发卡弯</a>
+</video>
+<figcaption id="cap-2a-t1"><a href="zh/videos/v2a_t1_hairpin.mp4?v=510c6b99">T1 · 右发卡弯 <svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a>仅抓地的车一路跟在对手身后，Drift2Race 在发卡弯内侧找到了超车空间。</figcaption>
+</figure>
+<figure class="clip">
+<video controls playsinline preload="none" poster="zh/videos/v2a_t3_right.jpg?v=1fea3629" width="1600" height="900" aria-label="2A · T3 · 中速右弯 · 先播放左侧对照方法，点评出现后播放右侧本文方法" aria-describedby="cap-2a-t3">
+<source src="zh/videos/v2a_t3_right.mp4?v=aa30dc26" type="video/mp4">
+<a href="zh/videos/v2a_t3_right.mp4?v=aa30dc26">T3 · 中速右弯</a>
+</video>
+<figcaption id="cap-2a-t3"><a href="zh/videos/v2a_t3_right.mp4?v=aa30dc26">T3 · 中速右弯 <svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a>仅抓地的车未能在本段超车。Drift2Race 在右弯反打方向，完成超越。</figcaption>
 </figure>
 </div>
-<figure class="plots"><div class="pair"><a class="zoom" href="zh/plot-3.svg" aria-label="放大查看 · 低附着下 12 组超车时刻，自适应赛车在初始车距 0.72 和 0.78 m 时选择抓地。"><img src="zh/plot-3.svg" width="570" height="352" loading="lazy" alt="低附着下 12 组超车时刻，自适应赛车在初始车距 0.72 和 0.78 m 时选择抓地。"><span><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9V3h6m6 0h6v6m0 6v6h-6m-6 0H3v-6"/></svg></span></a><a class="zoom" href="zh/plot-4.svg" aria-label="放大查看 · 高附着下自适应与强制漂移方案平均用时分别为 6.88 和 7.27 s。"><img src="zh/plot-4.svg" width="570" height="352" loading="lazy" alt="高附着下自适应与强制漂移方案平均用时分别为 6.88 和 7.27 s。"><span><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9V3h6m6 0h6v6m0 6v6h-6m-6 0H3v-6"/></svg></span></a></div><figcaption>每个点对应一次发车。仅抓地基线已知真实附着系数，自适应赛车在线估计。高附着下自适应赛车完成 10 次超车，强制漂移方案未完成超车。</figcaption></figure>
+<h3 class="series" id="exp2b"><span>2B</span> 高附着下强制漂移的代价<small>μ = 0.95</small></h3>
+<div class="pair">
+<figure class="clip">
+<video controls playsinline preload="none" poster="zh/videos/v2b_high_mu_forced_vs_grip.jpg?v=fefa589b" width="1600" height="900" aria-label="2B · T2 · 左发卡弯 · 先播放左侧对照方法，点评出现后播放右侧本文方法" aria-describedby="cap-2b">
+<source src="zh/videos/v2b_high_mu_forced_vs_grip.mp4?v=a9fc1aec" type="video/mp4">
+<a href="zh/videos/v2b_high_mu_forced_vs_grip.mp4?v=a9fc1aec">T2 · 左发卡弯</a>
+</video>
+<figcaption id="cap-2b"><a href="zh/videos/v2b_high_mu_forced_vs_grip.mp4?v=a9fc1aec">T2 · 左发卡弯 <svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a>回看 1B 的这次过弯，强制起漂让赛车掉速，Drift2Race 保持抓地，更快通过赛段。</figcaption>
+</figure>
+<figure class="clip">
+<video controls playsinline preload="none" poster="zh/videos/v2b_t7_left.jpg?v=18a5fdba" width="1600" height="900" aria-label="2B · T7 · 末段左弯 · 先播放左侧对照方法，点评出现后播放右侧本文方法" aria-describedby="cap-2b-t7">
+<source src="zh/videos/v2b_t7_left.mp4?v=25a83577" type="video/mp4">
+<a href="zh/videos/v2b_t7_left.mp4?v=25a83577">T7 · 末段左弯</a>
+</video>
+<figcaption id="cap-2b-t7"><a href="zh/videos/v2b_t7_left.mp4?v=25a83577">T7 · 末段左弯 <svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a>强制漂移的车到终点仍落后。Drift2Race 保持抓地，出弯后在直道上完成超车。</figcaption>
+</figure>
+</div>
 </section>
 <section class="exp" id="exp3">
-<p class="index">03 <span></span> 弯道验证</p>
-<h2>同一控制器在六个弯段表现如何？</h2>
-<p class="intro">在 Budapest 赛道的六个弯段分别测试两种附着条件。自适应赛车在 12 次分段试验中均无碰撞、无出界，低附着下完成 3 次超车，高附着下完成 1 次。</p>
-<div class="pair">
-<figure class="clip">
-<video controls playsinline preload="none" poster="zh/videos/v3a_budapest_c3_right.jpg?v=086164c5" width="1600" height="900" aria-label="3A · T3 · 中速右弯 · 先播放左侧对照方法，点评出现后播放右侧本文方法" aria-describedby="cap20">
-<source src="zh/videos/v3a_budapest_c3_right.mp4?v=d05c79ed" type="video/mp4">
-<a href="zh/videos/v3a_budapest_c3_right.mp4?v=d05c79ed">T3 · 中速右弯</a>
+<p class="index">03 <span></span> 整场追逐</p>
+<h2>对手先发 5 秒，自车能在哪里追上并超越？</h2>
+<p class="intro">两车从同一条起跑线先后出发，连续跑完两圈。回放先以四倍速展示追赶过程，接近对手后切回原速。</p>
+<figure class="clip pursuit">
+<video controls playsinline preload="none" poster="zh/videos/v3_budapest_pursuit.jpg?v=50f1d36a" width="1600" height="900" aria-label="3 · 布达佩斯 · 两圈追逐赛 · 先播放左侧对照方法，点评出现后播放右侧本文方法" aria-describedby="cap-3">
+<source src="zh/videos/v3_budapest_pursuit.mp4?v=d5cf9f41" type="video/mp4">
+<a href="zh/videos/v3_budapest_pursuit.mp4?v=d5cf9f41">布达佩斯 · 两圈追逐赛</a>
 </video>
-<figcaption id="cap20"><a href="zh/videos/v3a_budapest_c3_right.mp4?v=d05c79ed">3A · T3 · 中速右弯 <svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a>左侧仅靠抓地，最终落后 1.10 m。右侧本文方法在弯中反打方向完成超车，最终领先 1.41 m。</figcaption>
+<figcaption id="cap-3"><a href="zh/videos/v3_budapest_pursuit.mp4?v=d5cf9f41">布达佩斯 · 两圈追逐赛 <svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a>两种方法都在第二圈的 T7 低附着区入口完成超车。仅抓地的车随后一度落后，Drift2Race 在左弯漂移，守住领先，比仅抓地的车早 0.53 秒冲线。</figcaption>
 </figure>
-<figure class="clip">
-<video controls playsinline preload="none" poster="zh/videos/v3b_budapest_c6_final_left.jpg?v=425bdc61" width="1600" height="900" aria-label="3B · T7 · 末段左弯 · 先播放左侧对照方法，点评出现后播放右侧本文方法" aria-describedby="cap21">
-<source src="zh/videos/v3b_budapest_c6_final_left.mp4?v=4e4a6ef2" type="video/mp4">
-<a href="zh/videos/v3b_budapest_c6_final_left.mp4?v=4e4a6ef2">T7 · 末段左弯</a>
-</video>
-<figcaption id="cap21"><a href="zh/videos/v3b_budapest_c6_final_left.mp4?v=4e4a6ef2">3B · T7 · 末段左弯 <svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a>左侧沿用干地附着估计，赛车滑出赛道。右侧本文方法在左弯完成超车，最终领先 1.53 m。</figcaption>
+<figure class="surface-map">
+<a class="zoom" href="zh/chase-map.svg?v=67d667b4" aria-label="放大查看 · 布达佩斯赛道附着分区。T2 的附着系数为 0.64，T7 为 0.42，其余路段为 0.95。圆点为第二圈超车位置，菱形为随后漂移的侧偏角峰值位置。"><img src="zh/chase-map.svg?v=67d667b4" width="1220" height="835" loading="lazy" alt="布达佩斯赛道附着分区。T2 的附着系数为 0.64，T7 为 0.42，其余路段为 0.95。圆点为第二圈超车位置，菱形为随后漂移的侧偏角峰值位置。"><span><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9V3h6m6 0h6v6m0 6v6h-6m-6 0H3v-6"/></svg></span></a>
+<figcaption>从对手发车开始计时。Drift2Race 在 58.51 秒时领先一个车身（圆点），随后在 60.55 秒达到该弯的侧偏角峰值（菱形）。</figcaption>
 </figure>
-</div>
-<figure class="plots"><div class="pair"><a class="zoom" href="zh/plot-5.svg" aria-label="放大查看 · Budapest 测试赛道和六个测试弯段，T4–5 作为一个连续 S 弯。"><img src="zh/plot-5.svg" width="570" height="352" loading="lazy" alt="Budapest 测试赛道和六个测试弯段，T4–5 作为一个连续 S 弯。"><span><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9V3h6m6 0h6v6m0 6v6h-6m-6 0H3v-6"/></svg></span></a><a class="zoom" href="zh/plot-6.svg" aria-label="放大查看 · 低附着各赛段的终点领先距离。自适应赛车在 T1、T3 和 T7 领先。"><img src="zh/plot-6.svg" width="570" height="352" loading="lazy" alt="低附着各赛段的终点领先距离。自适应赛车在 T1、T3 和 T7 领先。"><span><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9V3h6m6 0h6v6m0 6v6h-6m-6 0H3v-6"/></svg></span></a></div><figcaption>两段回放均采用 μ = 0.42。正值表示自车领先。这里的 T2 弯段在长直道前结束，上一组超车实验则包含长直道。</figcaption></figure>
 </section>
 </main>
 <footer><div class="wrap"><span>Drift2Race  ·  双车闭环仿真  ·  1∶10 后驱赛车</span><a href="#top">回到顶部 ↑</a></div></footer>

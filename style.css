@@ -104,3 +104,19 @@ body:has(dialog[open]) { overflow: hidden }
   .framework .zoom span::after { content: 'Enlarge diagram' }
   :lang(zh-CN) .framework .zoom span::after { content: '放大框架图' }
 }
+
+/* Sector comparisons and the continuous Budapest pursuit */
+.series { display:flex; align-items:baseline; gap:12px; margin:34px 0 16px; font-size:clamp(20px,2.1vw,24px); line-height:1.35 }
+.series span { color:var(--teal); font-variant-numeric:tabular-nums }
+.series small { margin-left:auto; font-size:16px; font-weight:550; white-space:nowrap; color:var(--muted) }
+.series + .pair { row-gap:32px }
+.pursuit { margin-inline:auto; max-width:1000px }
+.pursuit figcaption { margin-top:14px }
+.surface-map { max-width:900px; margin:30px auto 0; border-top:1px solid var(--line); padding-top:22px }
+.surface-map img { display:block; width:100% }
+.surface-map figcaption { margin-top:10px; text-align:center }
+@media (max-width:560px) {
+  .series { flex-wrap:wrap; gap:5px 10px; margin:28px 0 14px; font-size:19px }
+  .series small { font-size:15px; margin-left:0 }
+  .surface-map figcaption { text-align:left }
+}
